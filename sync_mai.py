@@ -62,6 +62,53 @@ for h in DST.rglob("*.html"):
     if "mai-theme.css" not in t:
         h.write_text(t.replace("</head>", f'<link rel="stylesheet" href="{rel}mai-theme.css">\n</head>', 1))
 
+# The same menu as the rest of missangelinvestor.com (Angie, 2026-11-21): quiz bar, Home, About, Work with me, Guides,
+# Resources (Pitch decks, Founders Map), Newsletter, Subscribe. Own class names, so the map's styles are not touched.
+MAI_NAV_CSS = """
+.mai-announce{display:block;background:#0d3a1b;color:#fff;text-align:center;text-decoration:none;font-family:Jost,"Plus Jakarta Sans",system-ui,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;line-height:1.4}
+.mai-announce:hover{background:#1a6b30}
+.mai-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e7e9e6;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.mai-nav-in{max-width:1180px;margin:0 auto;padding:12px clamp(20px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative}
+.mai-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;color:#111312}
+.mai-brand img{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+.mai-links{display:flex;align-items:center;gap:4px}
+.mai-links a.l,.mai-drop summary{font-size:13.5px;color:#5d625f;text-decoration:none;padding:6px 12px;border-radius:999px}
+.mai-links a.l:hover,.mai-drop summary:hover,.mai-drop[open] summary,.mai-drop.here summary{color:#111312;background:#f6f7f5}
+.mai-drop{position:relative}.mai-drop summary{list-style:none;cursor:pointer;user-select:none}.mai-drop summary::-webkit-details-marker{display:none}
+.mai-drop summary::after{content:"\\25BE";margin-left:6px;font-size:11px}
+.mai-drop-panel{position:absolute;top:calc(100% + 8px);left:0;min-width:190px;background:#fff;border:1px solid #e7e9e6;border-radius:14px;padding:6px;display:grid;gap:2px;box-shadow:0 12px 30px rgba(0,0,0,.08);z-index:70}
+.mai-drop-panel a{display:block;font-size:13.5px;color:#5d625f;text-decoration:none;border-radius:10px;padding:8px 12px;white-space:nowrap}
+.mai-drop-panel a:hover,.mai-drop-panel a[aria-current]{color:#111312;background:#f6f7f5}
+.mai-sub{margin-left:8px;display:inline-flex;align-items:center;background:#1a6b30;color:#fff!important;font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;text-decoration:none}
+.mai-sub:hover{background:#0d3a1b}
+.mai-menu-btn{display:none;background:none;border:1px solid #e7e9e6;border-radius:999px;font:inherit;font-size:13px;padding:7px 14px;cursor:pointer;color:#111312}
+@media (max-width:860px){.mai-menu-btn{display:inline-block}.mai-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid #e7e9e6;padding:10px clamp(20px,4vw,48px) 16px}.mai-links.open{display:flex}.mai-sub{margin:8px 0 0;justify-content:center}.mai-drop-panel{position:static;border:0;box-shadow:none;padding:0 0 0 12px;min-width:0}}
+"""
+MAI_NAV_HTML = """<a class="mai-announce" href="https://quiz.iangie.com/">Are you investor-ready? Take the free quiz · 90 seconds →</a>
+<header class="mai-nav">
+ <div class="mai-nav-in">
+  <a class="mai-brand" href="/"><img src="/images/angie-portrait.jpg" alt="">Angie Carrillo</a>
+  <button class="mai-menu-btn" type="button" aria-expanded="false" aria-controls="mai-links">Menu</button>
+  <nav class="mai-links" id="mai-links" aria-label="Main">
+   <a class="l" href="/">Home</a> <a class="l" href="/about.html">About</a> <a class="l" href="/work-with-me.html">Work with me</a> <a class="l" href="/guides.html">Guides</a>
+   <details class="mai-drop here"><summary>Resources</summary><div class="mai-drop-panel"><a href="/pitch-decks.html">Pitch decks</a><a href="/map/" aria-current="page">Founders Map</a></div></details>
+   <a class="l" href="https://missangelinvestor.substack.com">Newsletter</a>
+   <a class="mai-sub" href="/#subscribe">Subscribe →</a>
+  </nav>
+ </div>
+</header>
+<script>(function(){var b=document.querySelector(".mai-menu-btn"),n=document.getElementById("mai-links");if(b&&n)b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o);});document.addEventListener("click",function(e){document.querySelectorAll("details.mai-drop[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});})();</script>"""
+(DST / "mai-nav.css").write_text(MAI_NAV_CSS)
+_n = 0
+for h in DST.rglob("*.html"):
+    rel = "../" * (len(h.relative_to(DST).parts) - 1)
+    t = h.read_text()
+    t2, k = re.subn(r'<header class="nav">[\s\S]*?</header>', lambda m: MAI_NAV_HTML, t, count=1)
+    if k:
+        if "mai-nav.css" not in t2: t2 = t2.replace("</head>", f'<link rel="stylesheet" href="{rel}mai-nav.css">\n</head>', 1)
+        h.write_text(t2); _n += 1
+print("site menu added to", _n, "map pages")
+
 # root robots.txt points at the map sitemap
 (MAI / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 print("synced to", DST)
