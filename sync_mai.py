@@ -109,6 +109,6 @@ for h in DST.rglob("*.html"):
         h.write_text(t2); _n += 1
 print("site menu added to", _n, "map pages")
 
-# root robots.txt points at the map sitemap
-(MAI / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+# The site's own build (build_site.py) writes the root robots.txt and the sitemap index that includes map/sitemap.xml.
+# This script used to overwrite robots.txt with the map sitemap only; it no longer touches it. Run build_site.py after this.
 print("synced to", DST)
