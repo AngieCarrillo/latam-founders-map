@@ -163,11 +163,19 @@
     const arrived = st.sel ? vis.filter(p => p.dp === st.sel && p.o !== st.sel) : [];
     h += st.sel ? `<p>${started.length} started here · ${arrived.length} build here today, born elsewhere</p>` : `<p>${vis.length} women founders</p>`;
     // where the founders who started here build today
-    const dests = d3.rollups(started, v => v.length, p => p.dp).sort((a, b) => (a[0] === st.sel) - (b[0] === st.sel) || b[1] - a[1]);
-    h += `<div class="chips f-dests">` + dests.map(([id, n]) => {
-      const lbl = st.sel && id === st.sel ? `${cflag(id)} Stayed in ${esc(cname(id))}` : `${cflag(id)} ${esc(cname(id))}`;
-      return `<button class="chip" data-d="${id}" aria-pressed="${st.dest === id}">${lbl} · ${n}</button>`;
-    }).join("") + `</div>`;
+    if (!st.sel) {
+      // All countries: the chips match the list on the left (started there or builds there) and open that country.
+      const tally = new Map(); vis.forEach(p => new Set([p.o, p.dp]).forEach(id => tally.set(id, (tally.get(id) || 0) + 1)));
+      h += `<div class="chips f-dests">` + [...tally].sort((a, b) => b[1] - a[1]).map(([id, n]) =>
+        `<button class="chip" data-c="${id}">${cflag(id)} ${esc(cname(id))} · ${n}</button>`).join("") + `</div>`;
+    } else {
+      // One country: where the founders who started here build today.
+      const dests = d3.rollups(started, v => v.length, p => p.dp).sort((a, b) => (a[0] === st.sel) - (b[0] === st.sel) || b[1] - a[1]);
+      h += `<p class="f-hint">Where the founders who started here build today:</p><div class="chips f-dests">` + dests.map(([id, n]) => {
+        const lbl = id === st.sel ? `${cflag(id)} Stayed in ${esc(cname(id))}` : `${cflag(id)} ${esc(cname(id))}`;
+        return `<button class="chip" data-d="${id}" aria-pressed="${st.dest === id}">${lbl} · ${n}</button>`;
+      }).join("") + `</div>`;
+    }
     h += `<p class="f-hint">${window.FSLUG ? "Click a name to open her page, with her LinkedIn and investors." : "Click a name to open where she was listed."}</p>`;
     const sList = started.filter(p => !st.dest || p.dp === st.dest);
     if (!st.sel) { if (sList.length) h += `<div class="group"><h4>Founders · ${sList.length}</h4>${sList.map(row).join("")}</div>`; }
@@ -194,7 +202,9 @@
     const toInv = document.getElementById("fToInv"); if (toInv) toInv.onclick = () => { window.setMapMode("inv"); current = cname(st.sel); render(); };
   }
   panel.addEventListener("click", e => {
-    const c = e.target.closest(".f-dests .chip"); if (c) setDest(st.dest === c.dataset.d ? null : c.dataset.d);
+    const c = e.target.closest(".f-dests .chip");
+    if (c && c.dataset.c) select(c.dataset.c);
+    else if (c) setDest(st.dest === c.dataset.d ? null : c.dataset.d);
   });
   panel.addEventListener("mouseover", e => { const r = e.target.closest(".f-row"); hot(r ? +r.dataset.p : null); });
   panel.addEventListener("focusin", e => { const r = e.target.closest(".f-row"); hot(r ? +r.dataset.p : null); });
