@@ -35,6 +35,7 @@ code = (SRC / "build_investors.py").read_text()
 code = re.sub(r'^BASE = .*$', f'BASE = "{BASE}"', code, count=1, flags=re.M)
 code = code.replace("ROOT = Path(__file__).resolve().parent", f"ROOT = Path({str(DST)!r})")
 code = code.replace('HOME_LINK = ""', 'HOME_LINK = "yes"')
+code = code.replace('NOINDEX_THIN = ""', 'NOINDEX_THIN = "yes"')  # thin profiles: noindex on missangelinvestor.com (GEO audit, 2026-12-12)
 exec(compile(code, "build_investors.py", "exec"), {"__name__": "__main__"})
 
 # map header: link back to the MAI home
@@ -108,6 +109,16 @@ for h in DST.rglob("*.html"):
         if "mai-nav.css" not in t2: t2 = t2.replace("</head>", f'<link rel="stylesheet" href="{rel}mai-nav.css">\n</head>', 1)
         h.write_text(t2); _n += 1
 print("site menu added to", _n, "map pages")
+
+# Disclaimer on every map page (Angie, 2026-12-07): the same line as the rest of missangelinvestor.com.
+MAI_FINE = '<small class="mai-fine" style="display:block;margin-top:8px">Educational information only. This is not financial advice, legal advice or tax advice.</small>'
+_f = 0
+for h in DST.rglob("*.html"):
+    t = h.read_text()
+    if "mai-fine" in t: continue
+    t2, k = re.subn(r'(<p class="closing">[^<]*</p>(?:<small>[\s\S]*?</small>)?)', lambda m: m.group(1) + MAI_FINE, t, count=1)
+    if k: h.write_text(t2); _f += 1
+print("disclaimer added to", _f, "map pages")
 
 # The site's own build (build_site.py) writes the root robots.txt and the sitemap index that includes map/sitemap.xml.
 # This script used to overwrite robots.txt with the map sitemap only; it no longer touches it. Run build_site.py after this.

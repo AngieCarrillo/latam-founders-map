@@ -1,8 +1,7 @@
 /* Miss Angel Investor theme for the map copy at missangelinvestor.com/map/.
    Loaded last by sync_mai.py. White page, brand green #1a6b30 as the only accent,
-   Ivy Presto Headline for display, Plus Jakarta Sans for body (same as the MAI site). */
-@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
-@font-face { font-family: "Ivy Presto Headline"; src: local("IvyPrestoHeadline-Thin"), local("Ivy Presto Headline Thin"), url("/fonts/ivyprestoheadline-thin.woff") format("woff"), url("/fonts/ivyprestoheadline-thin.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
+   Instrument Serif for display, Plus Jakarta Sans for body (same as the MAI site). */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap");
 
 :root {
   --color-paper: #ffffff; --color-paper-2: #f6f7f5; --color-paper-3: #fafbf9;
@@ -11,7 +10,7 @@
   --color-accent: #1a6b30; --color-accent-ink: #ffffff; --color-focus: #1a6b30;
   --color-coral-ink: #1a6b30; --color-aurora-blue: #0d3a1b;
   --map-0: #eef0ed; --map-1: #d3e6d8; --map-2: #9ccaa8; --map-3: #4f9a62; --map-4: #1a6b30;
-  --font-display: "Ivy Presto Headline", "IvyPresto Headline", Georgia, "Times New Roman", serif;
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
   --font-body: "Plus Jakarta Sans", "Proxima Nova", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-outlier: var(--font-body);
 }
@@ -62,3 +61,8 @@ svg.map text.on-sel, .i-labels text.on-sel { fill: #ffffff; }
 
 /* no "Made by" line on the MAI site */
 .footer .closing { display: none; }
+
+/* Titles (Angie, 2026-12-07): Plus Jakarta Sans Bold, highlighted words in Instrument Serif Italic, same as the rest of the site. */
+h1, h2, h3 { font-family: var(--font-body); font-weight: 700; letter-spacing: -.045em; }
+h3 { letter-spacing: -.035em; font-size: .86em; }
+h1 em, h2 em, h1 .g, h2 .g { font-family: var(--font-display); font-style: italic; font-weight: 400; letter-spacing: -.01em; }
