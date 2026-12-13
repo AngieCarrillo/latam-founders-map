@@ -30,6 +30,7 @@ SOURCES = {
     1: ("Startupeable’s Diaspora map", "https://www.startupeable.com/diaspora/"),
     2: ("Aurora’s Top 30 Women Founders to Watch in LatAm", "https://www.auroratechaward.com/top-30-women-founders-latam"),
     3: ("Angelica Carrillo’s network and research", None),
+    7: ("the Aurora Tech Award’s 2026 Top 100 and 2025 longlist", "https://www.auroratechaward.com/2026-top-100"),
     6: ("Y Combinator’s Latin America companies", "https://www.ycombinator.com/companies?regions=Latin%20America"),
     5: ("Harlem Capital and Crunchbase’s 2022 Black & Latino Founder Report", "https://airtable.com/appTolMiRbOFudS3O/shrkMKANni00yoPru/tblRVApDjCyG3m028"),
 }
@@ -51,7 +52,7 @@ def cname(cid):
 
 def company_of(r):
     co = r[3]
-    if r[1] == 2:  # Aurora: "Company · Sector · Stage"
+    if r[1] in (2, 7):  # Aurora: "Company · Sector · Stage"
         return co.split(" · ")[0]
     if r[1] == 1 and "," in co:  # wishlist roles: "Co-founder, Nubank"
         return co.split(",")[-1].strip()
@@ -83,8 +84,8 @@ def first_sentence(t):
 def brief(r, company):
     """In short + up to 3 notes, built only from data we hold."""
     name, src, o, dp, city, desc = r[0], r[1], r[2], r[4], r[5], (r[8] if len(r) > 8 else "") or ""
-    builds = city if src == 2 else (f"{city}, {cname(dp)}" if city != cname(dp) else cname(dp))
-    parts = [x.strip() for x in r[3].split(" · ")] if src == 2 else []
+    builds = city if src in (2, 7) else (f"{city}, {cname(dp)}" if city != cname(dp) else cname(dp))
+    parts = [x.strip() for x in r[3].split(" · ")] if src in (2, 7) else []
     notes = []
     if src == 5:  # "Sector · $X raised · Stage"
         bits = [b.strip() for b in desc.split(" · ") if b.strip()]
@@ -101,10 +102,15 @@ def brief(r, company):
         short = f"Founder of {company}, building in {builds}."
     if src == 2 and len(parts) >= 3:
         notes.append(f"{parts[1]} company at {parts[2].lower()} stage, picked for Aurora’s Top 30 Women Founders to Watch in LatAm.")
+    if src == 7 and len(parts) >= 3:
+        lst = "2026 Top 100" if "2026-top-100" in r[7] else "2025 longlist"
+        honor = {"Second place 2026": "Second place at the Aurora Tech Award 2026.", "Finalist 2026": "Finalist at the Aurora Tech Award 2026.",
+                 "Finalist 2025": "Finalist at the Aurora Tech Award 2025."}.get(parts[3] if len(parts) > 3 else "", "")
+        notes.append(f"{parts[1]} company at {parts[2].lower()} stage, on the Aurora Tech Award’s {lst}." + (f" {honor}" if honor else ""))
     if o != dp:
         notes.append(f"Started in {cname(o)}, builds in {builds} today.")
     else:
-        notes.append(f"Started and builds in {builds if src != 2 else cname(dp)}.")
+        notes.append(f"Started and builds in {builds if src not in (2, 7) else cname(dp)}.")
     inv = backers.get(name, [])
     if inv:
         more = f" and {len(inv) - 3} more" if len(inv) > 3 else ""
@@ -122,18 +128,20 @@ def page(f):
     desc_extra = r[8] if len(r) > 8 and r[8] else ""
     short, notes = brief(r, company)
     started = f"{flag(FC[o][1])} {cname(o)}"
-    builds = city if src == 2 else (f"{city}, {cname(dp)}" if city not in (cname(dp),) else cname(dp))
+    builds = city if src in (2, 7) else (f"{city}, {cname(dp)}" if city not in (cname(dp),) else cname(dp))
     moved = o != dp
     li = LI.get(name)
     li_url = li or "https://www.linkedin.com/search/results/people/?keywords=" + urllib.parse.quote(f"{name} {company}")
     li_label = "View her LinkedIn profile" if li else "Find her on LinkedIn"
-    title = f"{name}, founder of {company} | Latina Founders Map"
+    title = f"{name}, founder of {company} | Female Founders Map"
     route = f"from {cname(o)}, building in {builds}" if moved else f"building in {builds}"
-    meta = f"{name}, founder of {company}: {short} See her investors and more Latina founders on the Latina Founders Map."
+    meta = f"{name}, founder of {company}: {short} See her investors and more female founders on the Female Founders Map."
     url = f"{BASE}founders/{f['slug']}/"
     peers = [g for g in founders if g is not f and g["r"][2] == o][:8]
     inv = backers.get(name, [])
     sname, slink = SOURCES.get(src, ("", None))
+    if src == 7:  # say which Aurora list she is on, and link that list
+        sname, slink = ("the Aurora Tech Award’s 2025 longlist", r[7]) if "longlist" in r[7] else ("the Aurora Tech Award’s 2026 Top 100", r[7])
     ld = {
         "@context": "https://schema.org",
         "@type": "Person",
@@ -169,7 +177,7 @@ def page(f):
 <body>
 <header class="nav">
  <div class="container">
-  <a class="wordmark" href="../../">Latina Founders Map</a>
+  <a class="wordmark" href="../../">Female Founders Map</a>
   <nav class="nav-links" aria-label="Main"><a href="../">All founders</a><a class="btn" href="../../">Open the map</a></nav>
  </div>
 </header>
@@ -191,13 +199,13 @@ def page(f):
 {f'''<section class="section tight"><div class="container"><h2 class="fp-h2">Investors on the map who backed her</h2><ul class="fp-list">{"".join(f'<li><a href="../../investors/{ISLUG[i]}/">{e(i)}</a></li>' if i in ISLUG else f"<li>{e(i)}</li>" for i in inv)}</ul></div></section>''' if inv else ''}
 <section class="section tight">
  <div class="container">
-  <h2 class="fp-h2">More Latina founders from {e(cname(o))}</h2>
+  <h2 class="fp-h2">More female founders from {e(cname(o))}</h2>
   <ul class="fp-peers">{"".join(f'<li><a href="../{g["slug"]}/">{e(g["r"][0])}</a><span>{e(company_of(g["r"]))}</span></li>' for g in peers)}</ul>
   <p class="src-note">Listed from {f'<a href="{e(slink)}" rel="noopener">{e(sname)}</a>' if slink else e(sname)}. Corrections or a better LinkedIn link? Message Angelica Carrillo on <a href="https://www.linkedin.com/in/iangie" rel="noopener">LinkedIn</a>.</p>
  </div>
 </section>
 </main>
-<footer class="footer"><div class="container"><div><p class="closing">Made by Angelica Carrillo.</p><small>Part of the Latina Founders Map: where Latina founders started, where they build today, and the investors, programs and prizes that back them.</small></div><nav aria-label="Footer"><a href="../../">The map</a><a href="../">All founders</a><a href="https://www.linkedin.com/in/iangie" rel="noopener">LinkedIn</a></nav></div></footer>
+<footer class="footer"><div class="container"><div><p class="closing">Made by Angelica Carrillo.</p><small>Part of the Female Founders Map: where female founders started, where they build today, and the investors, programs and prizes that back them.</small></div><nav aria-label="Footer"><a href="../../">The map</a><a href="../">All founders</a><a href="https://www.linkedin.com/in/iangie" rel="noopener">LinkedIn</a></nav></div></footer>
 </body>
 </html>
 """
@@ -219,16 +227,16 @@ idx = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>All {len(founders)} Latina founders | Latina Founders Map</title>
-<meta name="description" content="Directory of {len(founders)} Latina founders by country: where they started, where they build today and who backed them.">
+<title>All {len(founders)} female founders | Female Founders Map</title>
+<meta name="description" content="Directory of {len(founders)} female founders by country: where they started, where they build today and who backed them.">
 <link rel="canonical" href="{BASE}founders/">
 <link rel="stylesheet" href="../site.css">
 <link rel="stylesheet" href="../founders.css">
 </head>
 <body>
-<header class="nav"><div class="container"><a class="wordmark" href="../">Latina Founders Map</a><nav class="nav-links" aria-label="Main"><a class="btn" href="../">Open the map</a></nav></div></header>
+<header class="nav"><div class="container"><a class="wordmark" href="../">Female Founders Map</a><nav class="nav-links" aria-label="Main"><a class="btn" href="../">Open the map</a></nav></div></header>
 <main><section class="section"><div class="container">
-<h1 class="fp-h1">All {len(founders)} Latina founders</h1>
+<h1 class="fp-h1">All {len(founders)} female founders</h1>
 <p class="lead">Grouped by where she started. Each name opens her page.</p>
 {"".join(f'<h2 class="fp-h2">{flag(FC[c][1])} {e(cname(c))} · {len(groups[c])}</h2><ul class="fp-peers">' + "".join(f'<li><a href="{g["slug"]}/">{e(g["r"][0])}</a><span>{e(company_of(g["r"]))}</span></li>' for g in sorted(groups[c], key=lambda g: g["r"][0])) + "</ul>" for c in order)}
 </div></section></main>

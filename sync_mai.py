@@ -28,8 +28,8 @@ shutil.copytree(SRC / "fonts", DST / "fonts")
 code = (SRC / "build_pages.py").read_text()
 code = re.sub(r'^BASE = .*$', f'BASE = "{BASE}"', code, count=1, flags=re.M)
 code = code.replace("ROOT = Path(__file__).resolve().parent", f"ROOT = Path({str(DST)!r})")
-code = code.replace("Latina Founders Map</a>\n  <nav class=\"nav-links\" aria-label=\"Main\">",
-                    "Latina Founders Map</a>\n  <nav class=\"nav-links\" aria-label=\"Main\"><a href=\"../../../index.html\">Miss Angel Investor</a>")
+code = code.replace("Female Founders Map</a>\n  <nav class=\"nav-links\" aria-label=\"Main\">",
+                    "Female Founders Map</a>\n  <nav class=\"nav-links\" aria-label=\"Main\"><a href=\"../../../index.html\">Miss Angel Investor</a>")
 exec(compile(code, "build_pages.py", "exec"), {"__name__": "__main__"})
 code = (SRC / "build_investors.py").read_text()
 code = re.sub(r'^BASE = .*$', f'BASE = "{BASE}"', code, count=1, flags=re.M)
@@ -85,7 +85,7 @@ MAI_NAV_CSS = """
 .mai-menu-btn{display:none;background:none;border:1px solid #e7e9e6;border-radius:999px;font:inherit;font-size:13px;padding:7px 14px;cursor:pointer;color:#111312}
 @media (max-width:860px){.mai-menu-btn{display:inline-block}.mai-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid #e7e9e6;padding:10px clamp(20px,4vw,48px) 16px}.mai-links.open{display:flex}.mai-sub{margin:8px 0 0;justify-content:center}.mai-drop-panel{position:static;border:0;box-shadow:none;padding:0 0 0 12px;min-width:0}}
 """
-MAI_NAV_HTML = """<a class="mai-announce" href="https://quiz.iangie.com/">Are you investor-ready? Take the free quiz · 90 seconds →</a>
+MAI_NAV_HTML = """<a class="mai-announce" href="/quiz.html">Are you investor-ready? Take the free quiz · 15 questions →</a>
 <header class="mai-nav">
  <div class="mai-nav-in">
   <a class="mai-brand" href="/"><img src="/images/angie-portrait.jpg" alt="">Angie Carrillo</a>

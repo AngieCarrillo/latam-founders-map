@@ -122,7 +122,7 @@ def lede(i):
 
 css = '<link rel="stylesheet" href="../../site.css">\n<link rel="stylesheet" href="../../founders.css">\n<style>.section.tight{padding-top:40px;padding-bottom:40px}</style>'
 home = lambda depth: f'<a href="{"../" * depth}../index.html">Miss Angel Investor</a>' if HOME_LINK else ""
-FOOT = lambda up: f"""<footer class="footer"><div class="container"><div><p class="closing">Made by Angelica Carrillo.</p><small>Part of the Latina Founders Map: where Latina founders started, where they build today, and the investors, programs and prizes that back them.</small></div><nav aria-label="Footer"><a href="{up}">The map</a><a href="{up}investors/">All investors</a><a href="{up}founders/">All founders</a><a href="https://www.linkedin.com/in/iangie" rel="noopener">LinkedIn</a></nav></div></footer>"""
+FOOT = lambda up: f"""<footer class="footer"><div class="container"><div><p class="closing">Made by Angelica Carrillo.</p><small>Part of the Female Founders Map: where female founders started, where they build today, and the investors, programs and prizes that back them.</small></div><nav aria-label="Footer"><a href="{up}">The map</a><a href="{up}investors/">All investors</a><a href="{up}founders/">All founders</a><a href="https://www.linkedin.com/in/iangie" rel="noopener">LinkedIn</a></nav></div></footer>"""
 
 
 def page(i):
@@ -146,13 +146,13 @@ def page(i):
     thin = bool(NOINDEX_THIN) and real < 3 and not fl
     if thin:
         THIN.add(i["slug"])
-    title = f"{n}: {typ}{'' if k == 'Global' else ' in ' + the(k)} | LATAM Investors Directory"
+    title = f"{n}: {typ}{'' if k == 'Global' else ' in ' + the(k)} | Female Founders Map"
     bits = []
     if people:
         bits.append("who works there")
     if fl:
-        bits.append(f"the Latina founders it backed")
-    meta = f"{n} is a {typ.lower()}{' investing in Latin America' if k == 'Global' else ' in ' + the(k)}. See {', '.join(bits + ['its website and LinkedIn']) if bits else 'its website and LinkedIn'}, on the Latina Founders Map."
+        bits.append(f"the female founders it backed")
+    meta = f"{n} is a {typ.lower()}{' investing in Latin America' if k == 'Global' else ' in ' + the(k)}. See {', '.join(bits + ['its website and LinkedIn']) if bits else 'its website and LinkedIn'}, on the Female Founders Map."
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": n, "description": lede(i), "url": web or url,
           "mainEntityOfPage": url}
     if li:
@@ -167,7 +167,7 @@ def page(i):
         facts.append(("Stages", ", ".join(st)))
     if terms:
         facts.append(("Terms", terms + " (self-reported)"))
-    glance = (f"Backed {len(fl)} Latina founder{'s' if len(fl) != 1 else ''} on the map." if fl else
+    glance = (f"Backed {len(fl)} female founder{'s' if len(fl) != 1 else ''} on the map." if fl else
               f"{'Women-focused ' + typ.lower() if wf else typ}, {'investing across the region' if k == 'Global' else 'based in ' + the(k)}.")
     ppl = "".join(
         f'<li><a href="{e(person_li(n, p) or li_search(p + " " + n))}" rel="noopener" target="_blank">{e(p)}</a><span>{" · ".join(x for x in [e(r), "LinkedIn profile" if person_li(n, p) else "find on LinkedIn"] if x)}</span></li>'
@@ -196,7 +196,7 @@ def page(i):
 <body>
 <header class="nav">
  <div class="container">
-  <a class="wordmark" href="../../">Latina Founders Map</a>
+  <a class="wordmark" href="../../">Female Founders Map</a>
   <nav class="nav-links" aria-label="Main">{home(2)}<a href="../">All investors</a><a class="btn" href="../../">Open the map</a></nav>
  </div>
 </header>
@@ -216,8 +216,8 @@ def page(i):
  </div>
 </section>
 {f'<section class="section tight"><div class="container"><h2 class="fp-h2">People at {e(n)}</h2><ul class="fp-peers">{ppl}</ul></div></section>' if ppl else ''}
-{f'<section class="section tight"><div class="container"><h2 class="fp-h2">Partners who backed Latina founders</h2><ul class="fp-peers">{led}</ul></div></section>' if led else ''}
-{f'<section class="section tight"><div class="container"><h2 class="fp-h2">Latina founders it backed</h2><ul class="fp-peers">{fnd}</ul></div></section>' if fnd else ''}
+{f'<section class="section tight"><div class="container"><h2 class="fp-h2">Partners who backed female founders</h2><ul class="fp-peers">{led}</ul></div></section>' if led else ''}
+{f'<section class="section tight"><div class="container"><h2 class="fp-h2">Female founders it backed</h2><ul class="fp-peers">{fnd}</ul></div></section>' if fnd else ''}
 {f'<section class="section tight"><div class="container"><h2 class="fp-h2">Notes</h2><ul class="fp-list">{"".join(f"<li>{e(x)}</li>" for x in notes)}</ul></div></section>' if notes else ''}
 <section class="section tight">
  <div class="container">
@@ -249,18 +249,18 @@ idx = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{len(inv)} investors backing founders in Latin America | LATAM Investors Directory</title>
-<meta name="description" content="Directory of {len(inv)} VC funds, angels, accelerators, corporate VCs and prizes that invest in Latin American founders, by country, with their people, websites and the Latina founders they backed.">
+<title>{len(inv)} investors backing founders in Latin America | Female Founders Map</title>
+<meta name="description" content="Directory of {len(inv)} VC funds, angels, accelerators, corporate VCs and prizes that invest in Latin American founders, by country, with their people, websites and the female founders they backed.">
 <link rel="canonical" href="{BASE}investors/">
 <link rel="stylesheet" href="../site.css">
 <link rel="stylesheet" href="../founders.css">
 <style>.inv-search{{width:100%;max-width:460px;font:inherit;padding:12px 14px;border:1px solid var(--color-line,#ccc);border-radius:10px;margin:8px 0 4px;background:transparent;color:inherit}}</style>
 </head>
 <body>
-<header class="nav"><div class="container"><a class="wordmark" href="../">Latina Founders Map</a><nav class="nav-links" aria-label="Main">{home(1)}<a href="../founders/">All founders</a><a class="btn" href="../">Open the map</a></nav></div></header>
+<header class="nav"><div class="container"><a class="wordmark" href="../">Female Founders Map</a><nav class="nav-links" aria-label="Main">{home(1)}<a href="../founders/">All founders</a><a class="btn" href="../">Open the map</a></nav></div></header>
 <main><section class="section"><div class="container">
 <h1 class="fp-h1">{len(inv)} investors backing founders in Latin America</h1>
-<p class="lead">VC funds, angels, accelerators, corporate VCs and prizes, grouped by where they are based. Each name opens its page, with the people there, its website and the Latina founders it backed.</p>
+<p class="lead">VC funds, angels, accelerators, corporate VCs and prizes, grouped by where they are based. Each name opens its page, with the people there, its website and the female founders it backed.</p>
 <label class="sr" for="q" style="position:absolute;left:-9999px">Search investors</label>
 <input id="q" class="inv-search" type="search" placeholder="Search a fund, angel group or prize" autocomplete="off">
 {"".join(f'<div class="ig"><h2 class="fp-h2">{e("Global players investing in LATAM" if c == "Global" else c)} · {len(groups[c])}</h2><ul class="fp-peers">' + "".join(f'<li data-n="{e(j["n"].lower())}"><a href="{j["slug"]}/">{e(j["n"])}</a><span>{e(CAT.get(j["t"], ""))}</span></li>' for j in sorted(groups[c], key=lambda j: j["n"].lower())) + "</ul></div>" for c in order)}

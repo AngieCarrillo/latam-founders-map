@@ -7,7 +7,7 @@
 
   const FC = window.FC;
   const P = window.FW.map((r, i) => ({
-    i, n: r[0], src: r[1], aurora: r[1] === 2, inv: r[9] === "I", o: r[2], co: r[3], dp: r[4], c: r[5], ll: r[6], desc: r[8] || "",
+    i, n: r[0], src: r[1], aurora: r[1] === 2 || r[1] === 7, inv: r[9] === "I", o: r[2], co: r[3], dp: r[4], c: r[5], ll: r[6], desc: r[8] || "",
     u: /^https?:/.test(r[7]) ? r[7] : "https://www.startupeable.com" + r[7]
   }));
   const cname = id => FC[id][0];
@@ -58,7 +58,7 @@
           .classed("sel", !!id && id === st.sel)
           .classed("dest", !!id && !!st.dest && id === st.dest && id !== st.sel)
           .attr("tabindex", n ? 0 : null).attr("role", n ? "button" : null)
-          .attr("aria-label", n ? `${cname(id)}: ${n} women founders` : null)
+          .attr("aria-label", n ? `${cname(id)}: ${n} female founders` : null)
           .select("title").text(d.properties.name + (n ? ` · ${n}` : ""));
       });
     const vis = labelled.filter(d => startCount(d.id) && d3.geoDistance(d.ll, c) < Math.PI / 2 - 0.05);
@@ -149,7 +149,7 @@
     const prof = window.FSLUG && window.FSLUG[p.n];
     return `<a class="f-row ${cls(p)}${st.hot === p.i ? " hot" : ""}" href="${esc(prof ? (window.FSLUG_BASE || "founders/") + prof + "/" : p.u)}"${prof && !window.FSLUG_BASE ? "" : ' target="_blank" rel="noopener"'} data-p="${p.i}">
       <span class="f-av" aria-hidden="true">${initials(p.n)}</span>
-      <span class="f-who"><b>${esc(p.n)}<sup class="f-note" title="${["", "Startupeable Diaspora map", "Aurora Top 30", "Added from my network and research", "Forbes México 50 angels", "Harlem Capital Black & Latino Founder Report", "Y Combinator LatAm companies"][p.src]}">${NOTE(p)}</sup>${p.inv ? `<span class="f-role">Investor</span>` : ""}</b><small>${esc(p.co)}</small>${p.desc ? `<span class="f-desc">${esc(p.desc)}</span>` : ""}<span class="f-route">${route}</span></span>
+      <span class="f-who"><b>${esc(p.n)}<sup class="f-note" title="${["", "Startupeable Diaspora map", "Aurora Top 30", "Added from my network and research", "Forbes México 50 angels", "Harlem Capital Black & Latino Founder Report", "Y Combinator LatAm companies", "Aurora Tech Award Top 100 and longlist"][p.src]}">${NOTE(p)}</sup>${p.inv ? `<span class="f-role">Investor</span>` : ""}</b><small>${esc(p.co)}</small>${p.desc ? `<span class="f-desc">${esc(p.desc)}</span>` : ""}<span class="f-route">${route}</span></span>
       <span class="f-go" aria-hidden="true">↗</span></a>`;
   }
   function renderPanel() {
@@ -161,7 +161,7 @@
     h += `<h3>${st.sel ? cflag(st.sel) + " " + esc(cname(st.sel)) : "Where she started, where she builds"}</h3>`;
     const started = st.sel ? vis.filter(p => p.o === st.sel) : vis;
     const arrived = st.sel ? vis.filter(p => p.dp === st.sel && p.o !== st.sel) : [];
-    h += st.sel ? `<p>${started.length} started here · ${arrived.length} build here today, born elsewhere</p>` : `<p>${vis.length} women founders</p>`;
+    h += st.sel ? `<p>${started.length} started here · ${arrived.length} build here today, born elsewhere</p>` : `<p>${vis.length} female founders</p>`;
     // where the founders who started here build today
     if (!st.sel) {
       // All countries: the chips match the list on the left (started there or builds there) and open that country.
@@ -191,6 +191,7 @@
       (notes.has("3") ? `<li value="3">Added from my own network and research. Her name links to her LinkedIn or a profile of her work.</li>` : "") +
       (notes.has("5") ? `<li value="5">From <a href="https://airtable.com/appTolMiRbOFudS3O/shrkMKANni00yoPru/tblRVApDjCyG3m028" target="_blank" rel="noopener">Harlem Capital and Crunchbase’s 2022 Black &amp; Latino Founder Report</a>, Latina founders of US companies. The report gives the US state, not her birthplace: unless I know where she was born, she starts and builds in the US. Her name links to the company on Crunchbase.</li>` : "") +
       (notes.has("6") ? `<li value="6">From Y Combinator’s Latin America companies (dataset of November 2025): women among the active founders listed, with the LinkedIn YC lists for her. Her company links to its YC page.</li>` : "") +
+      (notes.has("7") ? `<li value="7">From the Aurora Tech Award’s <a href="https://www.auroratechaward.com/2026-top-100" target="_blank" rel="noopener">2026 Top 100</a> and <a href="https://www.auroratechaward.com/longlist-2025" target="_blank" rel="noopener">2025 longlist</a>: women tech founders worldwide. The lists give the country she builds in, not a city or birthplace, so she sits in that country.</li>` : "") +
       (notes.has("4") ? `<li value="4">From <a href="https://forbes.com.mx/los-50-angeles-inversionistas-mas-influyentes-de-latinoamerica/" target="_blank" rel="noopener">Forbes México’s 50 most influential angel investors in Latin America</a> (with Pygma, October 2025). The list gives a country, not a city.</li>` : "") +
       `</ol>`;
     // bridge to the investor map
