@@ -20,8 +20,12 @@ if DST.exists():
 DST.mkdir(parents=True)
 for f in ["index.html", "base.css", "site.css", "tokens.css", "founders.css", "founders.js",
           "founders-data.js", "invglobe.js", "founders-linkedin.json", "founders-websites.json",
-          "fund-linkedin.json", "fund-websites.json", "people-linkedin.json", "investors-slugs.js"]:
-    shutil.copy2(SRC / f, DST / f)
+          "fund-linkedin.json", "fund-websites.json", "people-linkedin.json", "investors-slugs.js", "investor-profiles.json"]:
+    if (SRC / f).exists():
+        shutil.copy2(SRC / f, DST / f)
+# researched investor facts: the Spanish map build (map_es.py) reads their Spanish lines from i18n/, which is not deployed
+if (SRC / "investor-profiles.json").exists():
+    shutil.copy2(SRC / "investor-profiles.json", MAI / "i18n" / "map-investor-profiles.json")
 shutil.copytree(SRC / "fonts", DST / "fonts")
 
 # rebuild founder pages, sitemap and slugs inside the copy, with the MAI base URL
@@ -49,7 +53,7 @@ if "<link rel=\"canonical\"" not in s:
     s = s.replace("</title>", f"</title>\n<link rel=\"canonical\" href=\"{BASE}\">", 1)
 p.write_text(s)
 
-for f in ["founders-linkedin.json", "founders-websites.json", "fund-linkedin.json", "fund-websites.json", "people-linkedin.json", "robots.txt"]:
+for f in ["founders-linkedin.json", "founders-websites.json", "fund-linkedin.json", "fund-websites.json", "people-linkedin.json", "investor-profiles.json", "robots.txt"]:
     (DST / f).unlink(missing_ok=True)
 
 # Miss Angel Investor branding: load mai-theme.css last on every page

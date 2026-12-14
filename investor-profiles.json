@@ -1,0 +1,3238 @@
+[
+ {
+  "name": "Agustín Linenberg",
+  "sectors": {
+   "en": "Future of work: HR, edtech and employee benefits",
+   "es": "Futuro del trabajo: recursos humanos, edtech y beneficios para empleados",
+   "src": "https://www.forbesargentina.com/negocios/como-eligen-inversores-angeles-argentinos-donde-volcar-su-capital-n54627"
+  }
+ },
+ {
+  "name": "Claire Diaz-Ortiz",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://www.lavca.org/people/claire-diaz-ortiz/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic",
+   "es": "Sin sector específico",
+   "src": "https://www.lavca.org/people/claire-diaz-ortiz/"
+  },
+  "region": {
+   "en": "Latin America and the US",
+   "es": "Latinoamérica y Estados Unidos",
+   "src": "https://www.lavca.org/people/claire-diaz-ortiz/"
+  }
+ },
+ {
+  "name": "Draper Cygnus",
+  "website": "https://www.drapercygnus.vc/",
+  "stages": {
+   "en": "Early stage, as early as possible",
+   "es": "Etapa temprana, lo más temprano posible",
+   "src": "https://www.drapercygnus.vc/contact"
+  },
+  "sectors": {
+   "en": "Deep tech: AI, space, energy and health",
+   "es": "Deep tech: AI, espacio, energía y salud",
+   "src": "https://www.drapercygnus.vc/"
+  },
+  "check": {
+   "en": "$100K–$1M",
+   "es": "$100K–$1M",
+   "src": "https://www.drapercygnus.vc/contact"
+  },
+  "region": {
+   "en": "Latin American founders anywhere in the world",
+   "es": "Founders latinoamericanos en cualquier parte del mundo",
+   "src": "https://www.bloomberglinea.com/english/tim-draper-invests-in-50m-latam-fund-in-a-search-for-sci-fi-startups/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Form on their website to submit your company and deck",
+   "es": "Formulario en su sitio web para enviar tu empresa y tu deck",
+   "src": "https://www.drapercygnus.vc/contact"
+  },
+  "looks_for": {
+   "en": "Founders who pair deep technical credibility with real industry experience and know what their customers need",
+   "es": "Founders que combinan solidez técnica con experiencia real en la industria y saben lo que necesitan sus clientes",
+   "src": "https://www.drapercygnus.vc/blog/ab-astra-seeing-what-the-earth-hides"
+  },
+  "proof": [
+   {
+    "company": "Ab Astra",
+    "year": "2026",
+    "en": "Led the $2M pre-seed round (announced July 2026)",
+    "es": "Lideró la ronda pre-seed de $2M (anunciada en julio de 2026)",
+    "src": "https://www.drapercygnus.vc/blog/ab-astra-seeing-what-the-earth-hides"
+   },
+   {
+    "company": "Max Space",
+    "year": "2026",
+    "en": "Joined the seed round (announced June 2026)",
+    "es": "Participó en la ronda seed (anunciada en junio de 2026)",
+    "src": "https://www.drapercygnus.vc/blog/max-space-the-infrastructure-behind-the-next-space-economy"
+   },
+   {
+    "company": "Splight",
+    "year": "2024",
+    "en": "Follow-on in the $12M seed round in August 2024, after leading the pre-seed",
+    "es": "Reinvirtió en la ronda seed de $12M en agosto de 2024, tras liderar la pre-seed",
+    "src": "https://www.drapercygnus.vc/blog/splight-raises-12m-seed-round"
+   }
+  ]
+ },
+ {
+  "name": "Marcos Galperin",
+  "proof": [
+   {
+    "company": "Humand",
+    "year": "2026",
+    "en": "Joined the $66M Series A in February 2026",
+    "es": "Participó en la Serie A de $66M en febrero de 2026",
+    "src": "https://www.cronista.com/negocios/una-empresa-argentina-levanto-us-66-millones-marcos-galperin-y-el-fondo-kaskek-sus-principales-inversores"
+   },
+   {
+    "company": "COR",
+    "year": "2021",
+    "en": "Joined a new round announced in May 2021; was one of three early angels in 2017",
+    "es": "Participó en una nueva ronda anunciada en mayo de 2021; fue uno de sus tres primeros ángeles en 2017",
+    "src": "https://www.cronista.com/infotechnology/it-business/galperin-invierte-en-cor-una-empresa-de-tres-argentinos-que-llego-a-eeuu-y-recibio-us-2-m"
+   }
+  ]
+ },
+ {
+  "name": "MrPink VC",
+  "website": "https://mrpink.vc/",
+  "stages": {
+   "en": "Seed, plus Series A follow-ons in its own portfolio",
+   "es": "Seed, y follow-ons en Serie A solo en su portafolio",
+   "src": "https://www.forbesargentina.com/negocios/como-mrpink-nuevo-fondo-capital-riesgo-america-latina-creado-argentina-n11553"
+  },
+  "sectors": {
+   "en": "Startups that strengthen human connection",
+   "es": "Startups que fortalecen la conexión humana",
+   "src": "https://mrpink.vc/"
+  },
+  "check": {
+   "en": "$100K–$300K seed checks; $300K–$750K Series A follow-ons",
+   "es": "Cheques seed de $100K–$300K; follow-ons en Serie A de $300K–$750K",
+   "src": "https://www.forbesargentina.com/negocios/como-mrpink-nuevo-fondo-capital-riesgo-america-latina-creado-argentina-n11553"
+  },
+  "region": {
+   "en": "Chile, Argentina, Peru, Uruguay and Colombia",
+   "es": "Chile, Argentina, Perú, Uruguay y Colombia",
+   "src": "https://www.forbesargentina.com/negocios/como-mrpink-nuevo-fondo-capital-riesgo-america-latina-creado-argentina-n11553"
+  },
+  "looks_for": {
+   "en": "Unproven founders, picked for traits it sees as predictors of success rather than degrees or accelerator pedigree",
+   "es": "Founders sin trayectoria probada, elegidos por rasgos que anticipan el éxito y no por títulos o paso por aceleradoras",
+   "src": "https://www.forbesargentina.com/negocios/como-mrpink-nuevo-fondo-capital-riesgo-america-latina-creado-argentina-n11553"
+  },
+  "proof": [
+   {
+    "company": "Quix",
+    "year": "2025",
+    "en": "Joined the $350K pre-seed round in February 2025",
+    "es": "Participó en la ronda pre-seed de $350K en febrero de 2025",
+    "src": "https://latamlist.com/quix-raises-350k-pre-seed-to-expand-ai-powered-corporate-training/"
+   },
+   {
+    "company": "Nutri Co",
+    "year": "2023",
+    "en": "Co-led the $1M pre-Series A round in July 2023",
+    "es": "Co-lideró la ronda pre-Serie A de $1M en julio de 2023",
+    "src": "https://latamlist.com/nutri-co-raises-1m-pre-series-a-round/"
+   }
+  ]
+ },
+ {
+  "name": "Newtopia VC",
+  "website": "https://newtopia.vc/",
+  "stages": {
+   "en": "Pre-seed and seed, sometimes Series A",
+   "es": "Pre-seed y seed, a veces Serie A",
+   "src": "https://newtopia.vc/"
+  },
+  "check": {
+   "en": "$100K–$1M first checks; follow-ons up to $3M",
+   "es": "Primeros cheques de $100K–$1M; follow-ons de hasta $3M",
+   "src": "https://newtopia.vc/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://newtopia.vc/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Application form on their website",
+   "es": "Formulario de postulación en su sitio web",
+   "src": "https://newtopia.vc/apply"
+  },
+  "proof": [
+   {
+    "company": "Humand",
+    "year": "2026",
+    "en": "Joined the $66M Series A in February 2026",
+    "es": "Participó en la Serie A de $66M en febrero de 2026",
+    "src": "https://siliconangle.com/2026/02/23/humand-secures-66m-scale-ai-powered-operating-system-frontline-workers/"
+   },
+   {
+    "company": "Creditop",
+    "year": "2025",
+    "en": "Joined the $3.7M round in August 2025",
+    "es": "Participó en la ronda de $3.7M en agosto de 2025",
+    "src": "https://latamlist.com/creditop-raises-3-7m-to-expand-point-of-sale-financing/"
+   },
+   {
+    "company": "Inner AI",
+    "year": "2024",
+    "en": "Joined the $2M pre-seed round in April 2024",
+    "es": "Participó en la ronda pre-seed de $2M en abril de 2024",
+    "src": "https://latamlist.com/inner-ai-raises-2m-and-launches-ai-platform/"
+   }
+  ]
+ },
+ {
+  "name": "SF500",
+  "website": "https://sf500.vc/",
+  "stages": {
+   "en": "First investor, from company creation",
+   "es": "Primer inversionista, desde la creación de la empresa",
+   "src": "https://sf500.vc/"
+  },
+  "sectors": {
+   "en": "Life sciences and science-based startups, including biotech",
+   "es": "Ciencias de la vida y startups de base científica, incluida biotecnología",
+   "src": "https://sf500.vc/"
+  },
+  "check": {
+   "en": "$200K for 20% equity",
+   "es": "$200K por el 20% de participación",
+   "src": "https://sf500.vc/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://sf500.vc/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open call for each edition; closed for now, with a sign-up form for the next one",
+   "es": "Convocatoria abierta por edición; por ahora está cerrada y hay un formulario para anotarse a la próxima",
+   "src": "https://sf500.vc/"
+  },
+  "looks_for": {
+   "en": "Science projects with solid foundations that can solve a global problem, plus business people ready to join a science team as co-founders",
+   "es": "Proyectos científicos con bases sólidas que puedan resolver un problema global, y perfiles de negocio dispuestos a sumarse como cofundadores a un equipo científico",
+   "src": "https://sf500.vc/"
+  },
+  "proof": [
+   {
+    "company": "Biometallum",
+    "year": "2023",
+    "en": "Invested $250K in November 2023",
+    "es": "Invirtió $250K en noviembre de 2023",
+    "src": "https://www.lacapital.com.ar/economia/sf500-invierte-una-startup-rosarina-que-desarrolla-una-solucion-la-extraccion-del-litio-forma-sustentable-n10098887.html"
+   }
+  ]
+ },
+ {
+  "name": "39A Ventures, UniAngels",
+  "website": "https://uniangels.com.br/",
+  "stages": {
+   "en": "Seed",
+   "es": "Seed",
+   "src": "https://uniangels.com.br/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Startup application form on their website",
+   "es": "Formulario de postulación para startups en su sitio web",
+   "src": "https://uniangels.com.br/"
+  }
+ },
+ {
+  "name": "ACE Ventures",
+  "website": "https://aceventures.com.br/"
+ },
+ {
+  "name": "Bertha Capital",
+  "website": "https://berthacapital.com.br/",
+  "sectors": {
+   "en": "Fintech, agtech, AI and health, among nine theses",
+   "es": "Fintech, agtech, AI y salud, entre nueve tesis",
+   "src": "https://berthacapital.com.br/"
+  },
+  "region": {
+   "en": "Latin America and other emerging markets",
+   "es": "Latinoamérica y otros mercados emergentes",
+   "src": "https://berthacapital.com.br/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch form on their website",
+   "es": "Formulario de pitch en su sitio web",
+   "src": "https://berthacapital.com.br/"
+  }
+ },
+ {
+  "name": "Bossa Invest",
+  "website": "https://www.bossainvest.com/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://bossainvest.com/receber-investimento/"
+  },
+  "sectors": {
+   "en": "B2B tech, SaaS preferred; no govtech",
+   "es": "Tecnología B2B, de preferencia SaaS; no invierten en govtech",
+   "src": "https://bossainvest.com/receber-investimento/"
+  },
+  "check": {
+   "en": "R$100K–R$1.5M",
+   "es": "R$100K–R$1.5M",
+   "src": "https://bossainvest.com/receber-investimento/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Startup sign-up form on their website",
+   "es": "Formulario de registro de startups en su sitio web",
+   "src": "https://bossainvest.com/receber-investimento/"
+  },
+  "looks_for": {
+   "en": "Businesses already operating, with recurring revenue and a clear path to breakeven",
+   "es": "Negocios ya en operación, con ingresos recurrentes y un camino claro al punto de equilibrio",
+   "src": "https://bossainvest.com/receber-investimento/"
+  },
+  "proof": [
+   {
+    "company": "RevisaPrev",
+    "year": "2025",
+    "en": "Co-led the R$3.8M round with DOMO.vc in September 2025",
+    "es": "Co-lideró con DOMO.vc la ronda de R$3.8M en septiembre de 2025",
+    "src": "https://startupi.com.br/revisaprev-capta-r-3-milhoes-bossa-invest/"
+   },
+   {
+    "company": "PlayBPO",
+    "year": "2024",
+    "en": "Invested in an undisclosed round in February 2024",
+    "es": "Invirtió en una ronda de monto no revelado en febrero de 2024",
+    "src": "https://startups.com.br/negocios/fintech/playbpo-recebe-aporte-da-bossa-invest-com-solucao-de-gestao-financeira/"
+   }
+  ]
+ },
+ {
+  "name": "Canary",
+  "website": "https://www.canary.com.br/",
+  "stages": {
+   "en": "From idea to Series A",
+   "es": "Desde la idea hasta la Serie A",
+   "src": "https://startups.com.br/negocios/venture-capital/canary-lanca-novo-fundo-de-us-150m-para-early-stage/"
+  },
+  "sectors": {
+   "en": "Fintech, climate, health and B2B software",
+   "es": "Fintech, clima, salud y software B2B",
+   "src": "https://startups.com.br/negocios/venture-capital/canary-lanca-novo-fundo-de-us-150m-para-early-stage/"
+  },
+  "region": {
+   "en": "Brazil and Latin America",
+   "es": "Brasil y Latinoamérica",
+   "src": "https://startups.com.br/negocios/venture-capital/canary-lanca-novo-fundo-de-us-150m-para-early-stage/"
+  },
+  "proof": [
+   {
+    "company": "IKKB",
+    "year": "2026",
+    "en": "Led the $3M seed round as sole investor (reported November 2026)",
+    "es": "Lideró la ronda seed de $3M como único inversionista (reportada en noviembre de 2026)",
+    "src": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-kaszek-tem-novo-fundo-avra-ikkb-e-zippy-recebem-aportes/"
+   },
+   {
+    "company": "Inner AI",
+    "year": "2026",
+    "en": "Co-led the R$30M round in April 2026",
+    "es": "Co-lideró la ronda de R$30M en abril de 2026",
+    "src": "https://www.baguete.com.br/noticias/inner-ai-capta-r-30-milhoes"
+   },
+   {
+    "company": "Revena",
+    "year": "2026",
+    "en": "Led the R$40M seed round in January 2026",
+    "es": "Lideró la ronda seed de R$40M en enero de 2026",
+    "src": "https://startups.com.br/negocios/venture-capital/canary-lanca-novo-fundo-de-us-150m-para-early-stage/"
+   },
+   {
+    "company": "Bull",
+    "year": "2025",
+    "en": "Led the R$10M pre-seed round",
+    "es": "Lideró la ronda pre-seed de R$10M",
+    "src": "https://startups.com.br/negocios/venture-capital/canary-lanca-novo-fundo-de-us-150m-para-early-stage/"
+   }
+  ]
+ },
+ {
+  "name": "Caravela Capital",
+  "website": "https://caravela.capital/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://monitormercantil.com.br/fundo-lidera-investimentos-de-us-2-milhoes-na-mottu/"
+  },
+  "looks_for": {
+   "en": "A large market, a product far better than what exists or a new market, and a base that can scale to other cities and countries",
+   "es": "Un mercado grande, un producto mucho mejor que lo existente o un mercado nuevo, y una base que pueda escalar a otras ciudades y países",
+   "src": "https://monitormercantil.com.br/fundo-lidera-investimentos-de-us-2-milhoes-na-mottu/"
+  },
+  "proof": [
+   {
+    "company": "Bull",
+    "year": "2026",
+    "en": "Co-led the R$20M seed round in September 2026",
+    "es": "Co-lideró la ronda seed de R$20M en septiembre de 2026",
+    "src": "https://startups.com.br/negocios/fintech/bull-capta-r-20m-em-rodada-seed-liderada-por-maya-e-caravela/"
+   },
+   {
+    "company": "IKKB",
+    "year": "2025",
+    "en": "Joined a $790K round in October 2025",
+    "es": "Participó en una ronda de $790K en octubre de 2025",
+    "src": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-kaszek-tem-novo-fundo-avra-ikkb-e-zippy-recebem-aportes/"
+   },
+   {
+    "company": "Caju",
+    "year": "2022",
+    "en": "Joined the $25M Series B in August 2022",
+    "es": "Participó en la Serie B de $25M en agosto de 2022",
+    "src": "https://startups.com.br/noticias/caju-beneficios-levanta-serie-b-de-us-25-milhoes/"
+   },
+   {
+    "company": "Mottu",
+    "year": "2020",
+    "en": "Led the $2M round in August 2020",
+    "es": "Lideró la ronda de $2M en agosto de 2020",
+    "src": "https://monitormercantil.com.br/fundo-lidera-investimentos-de-us-2-milhoes-na-mottu/"
+   }
+  ]
+ },
+ {
+  "name": "Darwin Startups",
+  "website": "https://darwinstartups.com/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://darwinstartups.com/startups"
+  },
+  "region": {
+   "en": "Brazil and Latin America",
+   "es": "Brasil y Latinoamérica",
+   "src": "https://darwinstartups.com/startups"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Sign-up form for startups on their website, plus calls for specific programs",
+   "es": "Formulario de registro para startups en su sitio web, además de convocatorias por programa",
+   "src": "https://darwinstartups.com/startups"
+  }
+ },
+ {
+  "name": "David Vélez",
+  "proof": [
+   {
+    "company": "Latitud",
+    "year": "2022",
+    "en": "Joined the $11.5M seed round in March 2022",
+    "es": "Participó en la ronda seed de $11.5M en marzo de 2022",
+    "src": "https://www.contxto.com/en/news/latitud-raises-us11-5-million-to-grow-startups-among-its-investors-are-founders-of-regional-unicorns/"
+   }
+  ]
+ },
+ {
+  "name": "DOMO.vc",
+  "website": "https://domo.vc/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://domo.vc/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://domo.vc/"
+  },
+  "looks_for": {
+   "en": "Disruptive founders with bold ideas",
+   "es": "Founders disruptivos con ideas audaces",
+   "src": "https://domo.vc/"
+  },
+  "proof": [
+   {
+    "company": "RevisaPrev",
+    "year": "2025",
+    "en": "Co-led the R$3.8M round with Bossa Invest in September 2025",
+    "es": "Co-lideró con Bossa Invest la ronda de R$3.8M en septiembre de 2025",
+    "src": "https://startupi.com.br/revisaprev-capta-r-3-milhoes-bossa-invest/"
+   },
+   {
+    "company": "PlayBPO",
+    "year": "2024",
+    "en": "Co-invested in an undisclosed round in February 2024",
+    "es": "Coinvirtió en una ronda de monto no revelado en febrero de 2024",
+    "src": "https://startups.com.br/negocios/fintech/playbpo-recebe-aporte-da-bossa-invest-com-solucao-de-gestao-financeira/"
+   },
+   {
+    "company": "Seazone",
+    "year": "2023",
+    "en": "Invested in 2023 (round not stated)",
+    "es": "Invirtió en 2023 (ronda no indicada)",
+    "src": "https://domo.vc/"
+   },
+   {
+    "company": "Vendah",
+    "year": "2023",
+    "en": "Invested in 2023 (round not stated)",
+    "es": "Invirtió en 2023 (ronda no indicada)",
+    "src": "https://domo.vc/"
+   }
+  ]
+ },
+ {
+  "name": "E3 Negócios",
+  "website": "https://e3negocios.com.br/"
+ },
+ {
+  "name": "Eqwow Ventures",
+  "website": "https://eqwow.ventures/",
+  "stages": {
+   "en": "Seed to Series B",
+   "es": "De seed a Serie B",
+   "src": "https://eqwow.ventures/"
+  },
+  "sectors": {
+   "en": "AI and tech",
+   "es": "AI y tecnología",
+   "src": "https://eqwow.ventures/"
+  },
+  "region": {
+   "en": "Latin America and Europe",
+   "es": "Latinoamérica y Europa",
+   "src": "https://eqwow.ventures/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch form on their website",
+   "es": "Formulario de pitch en su sitio web",
+   "src": "https://eqwow.ventures/"
+  },
+  "looks_for": {
+   "en": "Founders who think global from day one and solve real problems at global scale",
+   "es": "Founders que piensan en global desde el primer día y resuelven problemas reales a escala global",
+   "src": "https://eqwow.ventures/"
+  }
+ },
+ {
+  "name": "FEA Angels",
+  "website": "https://feaangels.com.br/",
+  "sectors": {
+   "en": "Portfolio spans edtech, fintech, foodtech and deep tech",
+   "es": "Su portafolio incluye edtech, fintech, foodtech y deep tech",
+   "src": "https://feaangels.com.br/startups"
+  },
+  "region": {
+   "en": "Brazil",
+   "es": "Brasil",
+   "src": "https://feaangels.com.br/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch form on their website, reviewed within three weeks",
+   "es": "Formulario de pitch en su sitio web, con respuesta en hasta tres semanas",
+   "src": "https://feaangels.com.br/startups"
+  },
+  "looks_for": {
+   "en": "Startups that fit the network's thesis, with priority for teams tied to FEA-USP; the pitch should cover problem, market, team and round terms.",
+   "es": "Startups alineadas con la tesis de la red, con prioridad para equipos vinculados a FEA-USP; el pitch debe cubrir problema, mercado, equipo y condiciones de la ronda.",
+   "src": "https://feaangels.com.br/startups"
+  },
+  "proof": [
+   {
+    "company": "MeEntrega",
+    "year": "June 2022",
+    "en": "Invested in the seed round",
+    "es": "Invirtió en la ronda seed",
+    "src": "https://startups.com.br/negocios/com-aporte-da-fea-angels-meentrega-quer-crescer-pelas-cidadezinhas/"
+   }
+  ]
+ },
+ {
+  "name": "Female Force LATAM",
+  "website": "https://femaleforcelatam.com/",
+  "stages": {
+   "en": "Tech startups that have not yet raised from institutional funds",
+   "es": "Startups de tecnología que aún no levantan capital de fondos institucionales",
+   "src": "https://femaleforcelatam.com/"
+  },
+  "sectors": {
+   "en": "Technology startups",
+   "es": "Startups de tecnología",
+   "src": "https://femaleforcelatam.com/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://femaleforcelatam.com/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications once a year through a form on their website",
+   "es": "Convocatoria abierta una vez al año con formulario en su sitio web",
+   "src": "https://femaleforcelatam.com/"
+  },
+  "looks_for": {
+   "en": "Women founders of tech startups who want to learn how to raise venture capital before their first institutional round.",
+   "es": "Fundadoras de startups de tecnología que quieren aprender a levantar venture capital antes de su primera ronda institucional.",
+   "src": "https://femaleforcelatam.com/"
+  }
+ },
+ {
+  "name": "Female Scale",
+  "stages": {
+   "en": "Pre-operational or operating startups with a product and early revenue (2021 edition)",
+   "es": "Startups en etapa preoperativa u operativa, con producto y primeros ingresos (edición 2021)",
+   "src": "https://www.distrito.me/blog/female-scale"
+  },
+  "region": {
+   "en": "Brazil (2021 edition)",
+   "es": "Brasil (edición 2021)",
+   "src": "https://www.distrito.me/blog/female-scale"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications for the 2021 edition, now closed",
+   "es": "Convocatoria abierta en la edición 2021, ya cerrada",
+   "src": "https://www.distrito.me/blog/female-scale"
+  },
+  "looks_for": {
+   "en": "Startups with a woman founder or co-founder in leadership and a business model already earning revenue (2021).",
+   "es": "Startups con una fundadora o cofundadora en el liderazgo y un modelo de negocio que ya genera ingresos (2021).",
+   "src": "https://www.distrito.me/blog/female-scale"
+  }
+ },
+ {
+  "name": "GRIDS Capital",
+  "website": "https://www.gridscapital.com/",
+  "sectors": {
+   "en": "Deep tech, including AI, robotics, life sciences and advanced materials",
+   "es": "Deep tech, incluidas AI, robótica, ciencias de la vida y materiales avanzados",
+   "src": "https://www.gridscapital.com/"
+  },
+  "proof": [
+   {
+    "company": "Foundation EGI",
+    "year": "July 2025",
+    "en": "Joined the $23M Series A",
+    "es": "Participó en la Serie A de $23M",
+    "src": "https://siliconangle.com/2025/07/10/foundation-egi-raises-23m-series-expand-industrial-ai-platform/"
+   },
+   {
+    "company": "Foundation EGI",
+    "year": "April 2025",
+    "en": "Co-led the $7.6M seed round",
+    "es": "Colideró la ronda seed de $7.6M",
+    "src": "https://siliconangle.com/2025/04/17/foundation-egi-raises-7-6m-transform-manufacturing-engineering-general-intelligence"
+   }
+  ]
+ },
+ {
+  "name": "Grupo Boticário",
+  "website": "https://ventures.grupoboticario.com.br/",
+  "stages": {
+   "en": "Seed and Series A",
+   "es": "Seed y Serie A",
+   "src": "https://ventures.grupoboticario.com.br/investimento"
+  },
+  "sectors": {
+   "en": "Beauty tech, retail tech, fintech and beauty and wellness brands",
+   "es": "Beauty tech, retail tech, fintech y marcas de belleza y bienestar",
+   "src": "https://ventures.grupoboticario.com.br/investimento"
+  },
+  "check": {
+   "en": "About $1M–$2M, flexible case by case, for minority stakes of up to 20%",
+   "es": "Cerca de $1M–$2M, flexible según el caso, por participaciones minoritarias de hasta 20%",
+   "src": "https://ventures.grupoboticario.com.br/investimento"
+  },
+  "region": {
+   "en": "Global, for startups that operate or plan to operate in Brazil",
+   "es": "Global, para startups que operan o planean operar en Brasil",
+   "src": "https://ventures.grupoboticario.com.br/investimento"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Contact form on their website where startups send their pitch",
+   "es": "Formulario de contacto en su sitio web donde las startups envían su pitch",
+   "src": "https://ventures.grupoboticario.com.br/investimento"
+  },
+  "looks_for": {
+   "en": "Startups with a validated product and paying customers that can change beauty and retail; no idea or MVP stage.",
+   "es": "Startups con producto validado y clientes que pagan, capaces de transformar la belleza y el retail; no invierten en ideas ni en etapa de MVP.",
+   "src": "https://ventures.grupoboticario.com.br/investimento"
+  },
+  "proof": [
+   {
+    "company": "Haut.AI",
+    "year": "2023",
+    "en": "Invested alongside Ulta Beauty and Longe VC",
+    "es": "Invirtió junto con Ulta Beauty y Longe VC",
+    "src": "https://ventures.grupoboticario.com.br/investimento"
+   }
+  ]
+ },
+ {
+  "name": "IKJ Capital",
+  "website": "https://www.ikj.capital/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://www.ikj.capital/"
+  },
+  "sectors": {
+   "en": "Health tech: mental health, chronic conditions and longevity",
+   "es": "Salud digital: salud mental, enfermedades crónicas y longevidad",
+   "src": "https://www.ikj.capital/"
+  },
+  "region": {
+   "en": "Brazil and the United States",
+   "es": "Brasil y Estados Unidos",
+   "src": "https://braziljournal.com/ikj-levanta-fundo-focado-em-longevidade-doencas-cronicas-e-saude-mental"
+  },
+  "looks_for": {
+   "en": "Companies with a whole-patient view of care that improve prevention, access, quality or value, and want a hands-on partner.",
+   "es": "Empresas con una visión integral del paciente que mejoran la prevención, el acceso, la calidad o el valor de la atención, y que buscan un socio cercano.",
+   "src": "https://www.ikj.capital/"
+  },
+  "proof": [
+   {
+    "company": "Inulox",
+    "year": "2023",
+    "en": "Invested in the seed round, the first deal of its second fund",
+    "es": "Invirtió en la ronda seed, la primera inversión de su segundo fondo",
+    "src": "https://braziljournal.com/ikj-levanta-fundo-focado-em-longevidade-doencas-cronicas-e-saude-mental"
+   }
+  ]
+ },
+ {
+  "name": "L4 Venture Builder",
+  "website": "https://l4vb.com/",
+  "stages": {
+   "en": "Companies at different stages of maturity",
+   "es": "Empresas en distintas etapas de madurez",
+   "src": "https://l4vb.com/"
+  },
+  "sectors": {
+   "en": "Financial services, cybersecurity, energy and agribusiness, among others",
+   "es": "Servicios financieros, ciberseguridad, energía y agronegocios, entre otros",
+   "src": "https://l4vb.com/"
+  },
+  "region": {
+   "en": "Brazil and abroad",
+   "es": "Brasil y el exterior",
+   "src": "https://l4vb.com/"
+  },
+  "looks_for": {
+   "en": "Companies using technology and innovation to reshape their industries and bring development to Brazil.",
+   "es": "Empresas que usan tecnología e innovación para transformar sus industrias y llevar desarrollo a Brasil.",
+   "src": "https://l4vb.com/"
+  },
+  "proof": [
+   {
+    "company": "trii",
+    "year": "December 2026",
+    "en": "Led the R$50M Series A",
+    "es": "Lideró la Serie A de R$50M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/l4-lidera-rodada-de-r-50m-na-plataforma-de-investimentos-trii/"
+   },
+   {
+    "company": "CAF",
+    "year": "September 2025",
+    "en": "Led the R$50M round",
+    "es": "Lideró la ronda de R$50M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/l4-reforca-tese-de-seguranca-e-lidera-aporte-de-r-50m-na-caf/"
+   },
+   {
+    "company": "Klubi",
+    "year": "December 2024",
+    "en": "Co-led the R$45M Series A",
+    "es": "Colideró la Serie A de R$45M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/klubi-levanta-r-45m-e-traz-fundo-da-b3-para-sua-serie-a/"
+   },
+   {
+    "company": "Data Rudder",
+    "year": "November 2023",
+    "en": "Led the R$10M Series A",
+    "es": "Lideró la Serie A de R$10M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/em-serie-a-data-rudder-levanta-r-10-mi-com-l4-da-b3-e-btg/"
+   }
+  ]
+ },
+ {
+  "name": "Latitud",
+  "website": "https://latitud.com/",
+  "stages": {
+   "en": "Pre-seed, plus seed co-investments",
+   "es": "Pre-seed, más coinversiones en seed",
+   "src": "https://startups.com.br/dealflow/latitud-ventures-conquista-independencia-e-quer-ser-yc-latino/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic, but the startup must be tech-core",
+   "es": "Sin sector específico, pero la startup debe tener la tecnología en el centro",
+   "src": "https://startups.com.br/dealflow/latitud-ventures-conquista-independencia-e-quer-ser-yc-latino/"
+  },
+  "check": {
+   "en": "About $250K pre-seed checks; leads pre-seed rounds",
+   "es": "Cheques pre-seed de unos $250K; lidera rondas pre-seed",
+   "src": "https://www.bloomberglinea.com/english/rounds-of-the-week-latitud-launches-new-fund-with-investments-from-nubank-and-kavak-partners/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://startups.com.br/dealflow/latitud-ventures-conquista-independencia-e-quer-ser-yc-latino/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications for its fellowship through a form on their website",
+   "es": "Convocatoria abierta para su fellowship con formulario en su sitio web",
+   "src": "https://latitud.com/fellowship"
+  },
+  "looks_for": {
+   "en": "Founders obsessed with a problem, aiming big, who can sell and commit full time.",
+   "es": "Founders obsesionados con un problema, con mucha ambición, que saben vender y se dedican de tiempo completo.",
+   "src": "https://latitud.com/fellowship"
+  },
+  "proof": [
+   {
+    "company": "Altis",
+    "year": "April 2025",
+    "en": "Joined the $2.6M equity and debt round",
+    "es": "Participó en la ronda de $2.6M entre capital y deuda",
+    "src": "https://latamlist.com/altis-raises-2-6m-in-equity-and-debt/"
+   },
+   {
+    "company": "Outsmart Education",
+    "year": "November 2024",
+    "en": "Joined the $13M seed round",
+    "es": "Participó en la ronda seed de $13M",
+    "src": "https://latamlist.com/tag/latitud"
+   }
+  ]
+ },
+ {
+  "name": "MAYA Capital",
+  "website": "https://www.maya.capital/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://startups.com.br/dealflow/maya-capital-preferimos-investir-em-founders-apaixonados/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic",
+   "es": "Sin sector específico",
+   "src": "https://startups.com.br/dealflow/maya-capital-preferimos-investir-em-founders-apaixonados/"
+  },
+  "check": {
+   "en": "Leads the first institutional round; check size not stated",
+   "es": "Lidera la primera ronda institucional; no publica el tamaño del cheque",
+   "src": "https://startupi.com.br/maya-capital-levanta-fundo-de-us-100-milhoes-para-investir-em-startups-early-stage-na-america-latina-2/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.maya.capital/about-us.html"
+  },
+  "looks_for": {
+   "en": "Founders deeply passionate about the problem they solve and resilient through hard times.",
+   "es": "Founders apasionados por el problema que resuelven y resilientes en los momentos difíciles.",
+   "src": "https://startups.com.br/dealflow/maya-capital-preferimos-investir-em-founders-apaixonados/"
+  },
+  "proof": [
+   {
+    "company": "Fly Media",
+    "year": "December 2026",
+    "en": "Joined the $10M round",
+    "es": "Participó en la ronda de $10M",
+    "src": "https://startups.com.br/negocios/fly-media-dos-fundadores-do-ng-cash-capta-us-10m/"
+   },
+   {
+    "company": "Lerian",
+    "year": "January 2026",
+    "en": "Led the R$30M seed round",
+    "es": "Lideró la ronda seed de R$30M",
+    "src": "https://www.baguete.com.br/noticias/lerian-capta-r-30-mi-com-maya-capital"
+   },
+   {
+    "company": "Jusfy",
+    "year": "March 2025",
+    "en": "Co-led the pre-Series A round",
+    "es": "Colideró la ronda pre-Serie A",
+    "src": "https://braziljournal.com/jusfy-avaliada-em-r-180-milhoes-em-rodada-liderada-pela-saasholic/"
+   },
+   {
+    "company": "Jota",
+    "year": "January 2025",
+    "en": "Led the $8.9M seed round",
+    "es": "Lideró la ronda seed de $8.9M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/jota-capta-us-89m-para-levar-banco-no-whatsapp-a-pmes/"
+   }
+  ]
+ },
+ {
+  "name": "Mindset Ventures",
+  "website": "https://mindset.ventures/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://startups.com.br/dealflow/mindset-ventures-momento-para-investir-nao-e-o-momento-de-captar/"
+  },
+  "sectors": {
+   "en": "SaaS, fintech, cybersecurity and health",
+   "es": "SaaS, fintech, ciberseguridad y salud",
+   "src": "https://startups.com.br/dealflow/mindset-ventures-momento-para-investir-nao-e-o-momento-de-captar/"
+  },
+  "check": {
+   "en": "Typically $1M–$2M, mostly as a co-investor",
+   "es": "Normalmente $1M–$2M, sobre todo como coinversionista",
+   "src": "https://startups.com.br/dealflow/mindset-ventures-momento-para-investir-nao-e-o-momento-de-captar/"
+  },
+  "region": {
+   "en": "United States and Israel",
+   "es": "Estados Unidos e Israel",
+   "src": "https://startups.com.br/dealflow/mindset-ventures-momento-para-investir-nao-e-o-momento-de-captar/"
+  },
+  "looks_for": {
+   "en": "Experienced founders with customers, revenue and proven commercial traction.",
+   "es": "Founders con experiencia, con clientes, ingresos y tracción comercial comprobada.",
+   "src": "https://startupi.com.br/2021/05/mindset-ventures-capta-us-52-milhoes-em-seu-terceiro-fundo-e-anuncia-primeira-saida/"
+  }
+ },
+ {
+  "name": "Monashees",
+  "website": "https://www.monashees.com/",
+  "stages": {
+   "en": "Seed to Series B",
+   "es": "De seed a Serie B",
+   "src": "https://neofeed.com.br/startups/monashees-avanca-em-seu-11o-fundo-com-alvo-de-chegar-a-r-1-bilhao/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic, with emphasis on fintech, edtech, health tech and SaaS",
+   "es": "Sin sector específico, con énfasis en fintech, edtech, salud digital y SaaS",
+   "src": "https://neofeed.com.br/startups/monashees-avanca-em-seu-11o-fundo-com-alvo-de-chegar-a-r-1-bilhao/"
+  },
+  "check": {
+   "en": "Leads or co-leads rounds; check size not stated",
+   "es": "Lidera o colidera rondas; no publica el tamaño del cheque",
+   "src": "https://neofeed.com.br/startups/monashees-avanca-em-seu-11o-fundo-com-alvo-de-chegar-a-r-1-bilhao/"
+  },
+  "region": {
+   "en": "Latin America, plus Latino founders building in the US",
+   "es": "Latinoamérica, más founders latinos que construyen en Estados Unidos",
+   "src": "https://neofeed.com.br/startups/monashees-avanca-em-seu-11o-fundo-com-alvo-de-chegar-a-r-1-bilhao/"
+  },
+  "looks_for": {
+   "en": "Bold, technology-driven founders building category-defining companies.",
+   "es": "Founders audaces, guiados por la tecnología, que construyen empresas que definen su categoría.",
+   "src": "https://www.monashees.com/"
+  },
+  "proof": [
+   {
+    "company": "Astor",
+    "year": "April 2026",
+    "en": "Led the $5M seed round",
+    "es": "Lideró la ronda seed de $5M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/astor-capta-us-5m-com-monashees-para-dar-conselho-financeiro-aos-henrys/"
+   },
+   {
+    "company": "Shiva",
+    "year": "March 2026",
+    "en": "Led the $10M pre-seed round",
+    "es": "Lideró la ronda pre-seed de $10M",
+    "src": "https://startups.com.br/negocios/shiva-levanta-us-10m-para-apoiar-startups-criadas-com-ia/"
+   },
+   {
+    "company": "Rivio",
+    "year": "December 2025",
+    "en": "Joined the $20M round",
+    "es": "Participó en la ronda de $20M",
+    "src": "https://www.bloomberglinea.com.br/startups/rivio-atrai-positive-ventures-para-melhorar-a-gestao-de-hospitais-com-uso-de-ia/"
+   }
+  ]
+ },
+ {
+  "name": "Norte Ventures",
+  "website": "https://norte.ventures/",
+  "stages": {
+   "en": "Pre-seed, seed and Series A",
+   "es": "Pre-seed, seed y Serie A",
+   "src": "https://startups.com.br/negocios/liga-dos-herois-em-ascensao-os-fundos-novatos-mais-ativos-no-brasil/"
+  },
+  "check": {
+   "en": "$50K–$200K checks (2020)",
+   "es": "Cheques de $50K–$200K (2020)",
+   "src": "https://neofeed.com.br/startups/no-norte-ventures-os-fundadores-de-startups-dao-as-cartas-nos-investimentos"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://norte.ventures/"
+  },
+  "looks_for": {
+   "en": "Very smart founders who are obsessed with their company's core problems.",
+   "es": "Founders muy inteligentes y obsesionados con los problemas centrales de su empresa.",
+   "src": "https://norte.ventures/"
+  },
+  "proof": [
+   {
+    "company": "Fly Media",
+    "year": "December 2026",
+    "en": "Joined the $10M round",
+    "es": "Participó en la ronda de $10M",
+    "src": "https://startups.com.br/negocios/fly-media-dos-fundadores-do-ng-cash-capta-us-10m/"
+   },
+   {
+    "company": "Lerian",
+    "year": "January 2026",
+    "en": "Joined the R$30M seed round",
+    "es": "Participó en la ronda seed de R$30M",
+    "src": "https://www.baguete.com.br/noticias/lerian-capta-r-30-mi-com-maya-capital"
+   },
+   {
+    "company": "Patagon AI",
+    "year": "November 2025",
+    "en": "Joined the R$15M round",
+    "es": "Participó en la ronda de R$15M",
+    "src": "https://www.baguete.com.br/public/noticias/patagonai-capta-r-15-mi-com-fundo-europeu"
+   },
+   {
+    "company": "Jota",
+    "year": "January 2025",
+    "en": "Joined the $8.9M seed round",
+    "es": "Participó en la ronda seed de $8.9M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/jota-capta-us-89m-para-levar-banco-no-whatsapp-a-pmes/"
+   }
+  ]
+ },
+ {
+  "name": "ONEVC",
+  "website": "https://www.onevc.vc/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic, mostly B2B and fintech",
+   "es": "Sin sector específico, en su mayoría B2B y fintech",
+   "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+  },
+  "check": {
+   "en": "$1.5M–$2M checks",
+   "es": "Cheques de $1.5M–$2M",
+   "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+  },
+  "region": {
+   "en": "Mainly Brazil, plus Latin America and Latin American founders in the US",
+   "es": "Principalmente Brasil, además de Latinoamérica y founders latinoamericanos en Estados Unidos",
+   "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+  },
+  "looks_for": {
+   "en": "The team comes first, with more weight on technical skill and execution than on résumés.",
+   "es": "El equipo es lo primero, con más peso en la capacidad técnica y la ejecución que en el currículum.",
+   "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+  },
+  "proof": [
+   {
+    "company": "Fly Media",
+    "year": "December 2026",
+    "en": "Joined the $10M round",
+    "es": "Participó en la ronda de $10M",
+    "src": "https://startups.com.br/negocios/fly-media-dos-fundadores-do-ng-cash-capta-us-10m/"
+   },
+   {
+    "company": "Patagon AI",
+    "year": "November 2025",
+    "en": "Joined the R$15M round",
+    "es": "Participó en la ronda de R$15M",
+    "src": "https://www.baguete.com.br/public/noticias/patagonai-capta-r-15-mi-com-fundo-europeu"
+   },
+   {
+    "company": "Tako",
+    "year": "2025",
+    "en": "Joined the R$100M Series A",
+    "es": "Participó en la Serie A de R$100M",
+    "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+   },
+   {
+    "company": "IORQ",
+    "year": "2025",
+    "en": "Invested in its R$35M raise",
+    "es": "Invirtió en su ronda de R$35M",
+    "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+   }
+  ]
+ },
+ {
+  "name": "Positive Ventures",
+  "website": "https://positive.ventures/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://neofeed.com.br/blog/home/teto-solar-ruuf-e-o-1o-aporte-de-novo-fundo-da-positive-ventures"
+  },
+  "sectors": {
+   "en": "Sector-agnostic impact startups tackling social and environmental problems",
+   "es": "Startups de impacto, sin sector específico, que atacan problemas sociales y ambientales",
+   "src": "https://positive.ventures/"
+  },
+  "check": {
+   "en": "$300K–$500K at pre-seed and $600K–$1M at seed (2022)",
+   "es": "$300K–$500K en pre-seed y $600K–$1M en seed (2022)",
+   "src": "https://neofeed.com.br/blog/home/teto-solar-ruuf-e-o-1o-aporte-de-novo-fundo-da-positive-ventures"
+  },
+  "region": {
+   "en": "Brazil and Latin America",
+   "es": "Brasil y Latinoamérica",
+   "src": "https://techcrunch.com/2021/04/27/brazils-positive-ventures-closes-on-10m-fund-for-impact-investing"
+  },
+  "looks_for": {
+   "en": "Bold, mission-driven founders building technology for hard social and environmental problems.",
+   "es": "Founders audaces y con propósito que construyen tecnología para problemas sociales y ambientales difíciles.",
+   "src": "https://positive.ventures/"
+  },
+  "proof": [
+   {
+    "company": "Rivio",
+    "year": "February 2026",
+    "en": "Invested $1M",
+    "es": "Invirtió $1M",
+    "src": "https://www.bloomberglinea.com.br/startups/rivio-atrai-positive-ventures-para-melhorar-a-gestao-de-hospitais-com-uso-de-ia/"
+   },
+   {
+    "company": "Ruuf",
+    "year": "August 2022",
+    "en": "Joined the pre-seed round, the first deal of its second fund",
+    "es": "Participó en la ronda pre-seed, la primera inversión de su segundo fondo",
+    "src": "https://neofeed.com.br/blog/home/teto-solar-ruuf-e-o-1o-aporte-de-novo-fundo-da-positive-ventures"
+   }
+  ]
+ },
+ {
+  "name": "Romero Rodrigues",
+  "looks_for": {
+   "en": "Strong operators who take feedback, know their blind spots, build good teams and can sell.",
+   "es": "Buenos operadores que aceptan el feedback, conocen sus puntos ciegos, arman buenos equipos y saben vender.",
+   "src": "https://startups.com.br/5-minutos-com/5-minutos-com-romero-rodrigues-buscape-headline-e-redpoint/"
+  }
+ },
+ {
+  "name": "SaaSholic",
+  "website": "https://saasholic.com/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://saasholic.com/founders"
+  },
+  "sectors": {
+   "en": "B2B SaaS and AI software",
+   "es": "SaaS B2B y software con AI",
+   "src": "https://saasholic.com/"
+  },
+  "check": {
+   "en": "$1M–$1.5M first checks from its third fund; leads rounds",
+   "es": "Primeros cheques de $1M–$1.5M desde su tercer fondo; lidera rondas",
+   "src": "https://startups.com.br/dealflow/saasholic-lanca-3o-fundo-e-aposta-no-homem-do-futuro/"
+  },
+  "region": {
+   "en": "Mostly Brazil, with 30% to 40% for Latin American startups selling into the US",
+   "es": "Sobre todo Brasil, con entre 30% y 40% para startups latinoamericanas que venden en Estados Unidos",
+   "src": "https://startups.com.br/dealflow/saasholic-lanca-3o-fundo-e-aposta-no-homem-do-futuro/"
+  },
+  "reach": {
+   "mode": "both",
+   "en": "Apply on their website, though they prefer a warm intro",
+   "es": "Se puede aplicar en su sitio web, aunque prefieren una introducción",
+   "src": "https://saasholic.com/founders"
+  },
+  "looks_for": {
+   "en": "Early revenue, a product ready to sell and fast growth, with at least 10 paying clients; for seed, a clear path to $1M ARR.",
+   "es": "Primeros ingresos, un producto listo para vender y crecimiento rápido, con al menos 10 clientes que pagan; para seed, un camino claro a $1M de ARR.",
+   "src": "https://saasholic.com/founders"
+  },
+  "proof": [
+   {
+    "company": "Ozav",
+    "year": "December 2026",
+    "en": "Led the $3.2M seed round",
+    "es": "Lideró la ronda seed de $3.2M",
+    "src": "https://latamlist.com/tag/saasholic/"
+   },
+   {
+    "company": "hiSofi",
+    "year": "August 2026",
+    "en": "Joined the $1M round",
+    "es": "Participó en la ronda de $1M",
+    "src": "https://latamlist.com/tag/saasholic/"
+   },
+   {
+    "company": "Liquid",
+    "year": "August 2025",
+    "en": "Led the $2.1M seed round",
+    "es": "Lideró la ronda seed de $2.1M",
+    "src": "https://latamlist.com/tag/saasholic/"
+   },
+   {
+    "company": "Jusfy",
+    "year": "March 2025",
+    "en": "Co-led the pre-Series A round",
+    "es": "Colideró la ronda pre-Serie A",
+    "src": "https://braziljournal.com/jusfy-avaliada-em-r-180-milhoes-em-rodada-liderada-pela-saasholic/"
+   }
+  ]
+ },
+ {
+  "name": "SP Ventures",
+  "website": "https://spventures.com.br/",
+  "stages": {
+   "en": "Seed and Series A, with reserves for follow-ons",
+   "es": "Seed y Serie A, con reservas para rondas de seguimiento",
+   "src": "https://spventures.com.br/"
+  },
+  "sectors": {
+   "en": "Agrifood and climate tech: ag fintech, biologicals, supply chain tech and carbon markets",
+   "es": "Agrifood y climate tech: fintech agrícola, biológicos, tecnología para la cadena de suministro y mercados de carbono",
+   "src": "https://spventures.com.br/"
+  },
+  "check": {
+   "en": "$0.5M–$2M at seed and $2M–$4M at Series A",
+   "es": "$0.5M–$2M en seed y $2M–$4M en Serie A",
+   "src": "https://spventures.com.br/"
+  },
+  "region": {
+   "en": "Latin America, mainly Brazil and Mexico",
+   "es": "Latinoamérica, sobre todo Brasil y México",
+   "src": "https://spventures.com.br/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Startup form on their website; send your deck, stage, round size and country",
+   "es": "Formulario para startups en su sitio web; hay que enviar deck, etapa, tamaño de la ronda y país",
+   "src": "https://spventures.com.br/"
+  },
+  "looks_for": {
+   "en": "Startups that put AI at the core of operations, led by founders who can show concrete results.",
+   "es": "Startups con la AI en el centro de su operación, lideradas por founders que pueden mostrar resultados concretos.",
+   "src": "https://www.agnavigator.com/Article/2026/02/10/ai-climate-tech-investing-sp-ventures-raises-50m-for-its-third-fund"
+  },
+  "proof": [
+   {
+    "company": "Produzindo Certo",
+    "year": "October 2025",
+    "en": "Co-led the R$20.7M first round",
+    "es": "Colideró la primera ronda de R$20.7M",
+    "src": "https://agfeed.com.br/agtech/produzindo-certo-colhe-r-207-milhoes-em-rodada-com-grandes-nomes-do-investimento-agtech"
+   },
+   {
+    "company": "Blooms",
+    "year": "May 2025",
+    "en": "Led the $2.6M seed round",
+    "es": "Lideró la ronda seed de $2.6M",
+    "src": "https://www.theagribiz.com/agtechs/venture-capital/sp-ventures-lidera-rodada-na-mexicana-blooms-a-fintech-dos-hortifrutis/"
+   }
+  ]
+ },
+ {
+  "name": "Triaxis Capital",
+  "website": "https://www.triaxiscapital.com/",
+  "stages": {
+   "en": "Early stage, with a growth fund under study",
+   "es": "Etapa temprana, con un fondo de growth en evaluación",
+   "src": "https://startups.com.br/dealflow/triaxis-capital-planeja-fundo-de-growth-e-quer-ampliar-atuacao-no-nordeste/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic, preferring B2B SaaS in fintech, insurtech, health tech and cybersecurity",
+   "es": "Sin sector específico, con preferencia por SaaS B2B en fintech, insurtech, salud digital y ciberseguridad",
+   "src": "https://startups.com.br/dealflow/triaxis-capital-planeja-fundo-de-growth-e-quer-ampliar-atuacao-no-nordeste/"
+  },
+  "region": {
+   "en": "Brazil, with a focus on the Northeast",
+   "es": "Brasil, con foco en el Nordeste",
+   "src": "https://startups.com.br/dealflow/triaxis-capital-planeja-fundo-de-growth-e-quer-ampliar-atuacao-no-nordeste/"
+  },
+  "looks_for": {
+   "en": "Strong founding teams with differentiated tech, large markets, sustainable models and proven execution.",
+   "es": "Equipos fundadores sólidos, con tecnología diferenciada, mercados grandes, modelos sostenibles y capacidad de ejecución comprobada.",
+   "src": "https://startups.com.br/dealflow/triaxis-capital-planeja-fundo-de-growth-e-quer-ampliar-atuacao-no-nordeste/"
+  },
+  "proof": [
+   {
+    "company": "Urbis",
+    "year": "July 2026",
+    "en": "Joined the R$2M pre-seed round through FIP Nordeste",
+    "es": "Participó en la ronda pre-seed de R$2M a través del FIP Nordeste",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/urbis-capta-r-2m-para-personalizar-programas-de-fidelidade-com-ia/"
+   },
+   {
+    "company": "Elephan.AI",
+    "year": "March 2026",
+    "en": "Co-led the R$3M round",
+    "es": "Colideró la ronda de R$3M",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/com-nova-rodada-de-r-3m-elephan-ai-quer-triplicar-em-2026/"
+   }
+  ]
+ },
+ {
+  "name": "Upload Ventures",
+  "stages": {
+   "en": "Early stage (2022)",
+   "es": "Etapa temprana (2022)",
+   "src": "https://startupi.com.br/softbank-faz-spin-off-de-fundo-early-stage-e-lanca-upload-ventures/"
+  },
+  "sectors": {
+   "en": "AI for productivity, especially in banking and health; avoids credit fintech and agtech (2024)",
+   "es": "AI para productividad, sobre todo en banca y salud; evita fintech de crédito y agtech (2024)",
+   "src": "https://www.bloomberglinea.com.br/2024/09/11/upload-ventures-busca-techs-com-potencial-global-ou-em-latam-diz-carlos-simonsen/"
+  },
+  "region": {
+   "en": "Latin America (2022)",
+   "es": "Latinoamérica (2022)",
+   "src": "https://startupi.com.br/softbank-faz-spin-off-de-fundo-early-stage-e-lanca-upload-ventures/"
+  },
+  "looks_for": {
+   "en": "Local tech companies that can go global or build a large presence in Latin America (2024).",
+   "es": "Empresas tecnológicas locales que pueden volverse globales o tener una gran presencia en Latinoamérica (2024).",
+   "src": "https://www.bloomberglinea.com.br/2024/09/11/upload-ventures-busca-techs-com-potencial-global-ou-em-latam-diz-carlos-simonsen/"
+  },
+  "proof": [
+   {
+    "company": "Tipspace",
+    "year": "October 2022",
+    "en": "Led the $3M seed round",
+    "es": "Lideró la ronda seed de $3M",
+    "src": "https://startupi.com.br/tipspace-levanta-us-3-milhoes/"
+   }
+  ]
+ },
+ {
+  "name": "Vox Capital",
+  "website": "https://voxcapital.com.br/",
+  "stages": {
+   "en": "Seed, Series A and B, and growth",
+   "es": "Seed, Serie A y B, y growth",
+   "src": "https://voxcapital.com.br/venture-capital/"
+  },
+  "sectors": {
+   "en": "Impact tech in fintech, health tech, edtech and energy transition",
+   "es": "Tecnología de impacto en fintech, salud digital, edtech y transición energética",
+   "src": "https://voxcapital.com.br/venture-capital/"
+  },
+  "check": {
+   "en": "R$10M–R$25M in Series A from its fourth fund",
+   "es": "R$10M–R$25M en Serie A desde su cuarto fondo",
+   "src": "https://startups.com.br/dealflow/vox-lanca-novo-fundo-e-avanca-na-tese-de-ai-first-dentro-de-casa/"
+  },
+  "region": {
+   "en": "Brazil",
+   "es": "Brasil",
+   "src": "https://voxcapital.com.br/venture-capital/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Startup submission form on their website",
+   "es": "Formulario para presentar startups en su sitio web",
+   "src": "https://voxcapital.com.br/venture-capital/"
+  },
+  "looks_for": {
+   "en": "Exceptional founding teams with long-term vision, building scalable tech with social or environmental impact at the core.",
+   "es": "Equipos fundadores excepcionales con visión de largo plazo, que construyen tecnología escalable con impacto social o ambiental en el centro.",
+   "src": "https://voxcapital.com.br/venture-capital/"
+  },
+  "proof": [
+   {
+    "company": "Agrorobótica",
+    "year": "April 2026",
+    "en": "Invested in the R$10.8M seed round, the first deal of its fourth fund",
+    "es": "Invirtió en la ronda seed de R$10.8M, la primera inversión de su cuarto fondo",
+    "src": "https://startups.com.br/negocios/agtech/vox-aporta-r-108m-em-agtech-que-une-laser-e-ia-para-analisar-solo/"
+   }
+  ]
+ },
+ {
+  "name": "WE Impact",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/we-impact-seleciona-startups-brasileiras-lideradas-por-mulheres-fintechs-de-open-finance-podem-se-inscrever/"
+  },
+  "sectors": {
+   "en": "Tech startups with B2B or B2B2C models",
+   "es": "Startups tecnológicas con modelos B2B o B2B2C",
+   "src": "https://startupi.com.br/2020/11/we-impact-investira-ate-r500-mil-em-startups-fundadas-por-mulheres/"
+  },
+  "check": {
+   "en": "Up to R$500K (2020)",
+   "es": "Hasta R$500K (2020)",
+   "src": "https://startupi.com.br/2020/11/we-impact-investira-ate-r500-mil-em-startups-fundadas-por-mulheres/"
+  },
+  "region": {
+   "en": "Brazil",
+   "es": "Brasil",
+   "src": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/we-impact-seleciona-startups-brasileiras-lideradas-por-mulheres-fintechs-de-open-finance-podem-se-inscrever/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Ran an open call for founders in 2021",
+   "es": "Abrió una convocatoria para founders en 2021",
+   "src": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/we-impact-seleciona-startups-brasileiras-lideradas-por-mulheres-fintechs-de-open-finance-podem-se-inscrever/"
+  },
+  "looks_for": {
+   "en": "Tech startups where women hold at least 20% of the equity and a leadership role (2020 call)",
+   "es": "Startups tecnológicas donde las mujeres tienen al menos 20% de la participación y un cargo de liderazgo (convocatoria de 2020)",
+   "src": "https://startupi.com.br/2020/11/we-impact-investira-ate-r500-mil-em-startups-fundadas-por-mulheres/"
+  },
+  "proof": [
+   {
+    "company": "Pontue",
+    "year": "2021",
+    "en": "Joined the R$500K first round in April 2021",
+    "es": "Participó en la primera ronda de R$500K en abril de 2021",
+    "src": "https://startupi.com.br/2021/04/startup-que-facilita-a-gestao-de-aulas-on-line-recebe-investimento/"
+   }
+  ]
+ },
+ {
+  "name": "WE Ventures",
+  "website": "https://www.we.ventures/",
+  "sectors": {
+   "en": "Tech startups",
+   "es": "Startups de tecnología",
+   "src": "https://news.microsoft.com/pt-br/iniciativa-we-ventures-ja-atingiu-r-47-milhoes-de-reais-captados-no-seu-primeiro-ano-de-criacao-apoiando-startups-fundadas-por-mulheres/"
+  },
+  "check": {
+   "en": "R$1M–R$5M",
+   "es": "Cheques de R$1M–R$5M",
+   "src": "https://news.microsoft.com/pt-br/we-ventures-e-agerio-anunciam-abertura-de-rodada-de-investimento-em-startups-fluminenses-com-mulheres-em-cargos-de-lideranca/"
+  },
+  "region": {
+   "en": "Brazil; its 2023 call was for startups in Rio de Janeiro state",
+   "es": "Brasil; su convocatoria de 2023 fue para startups del estado de Río de Janeiro",
+   "src": "https://news.microsoft.com/pt-br/we-ventures-e-agerio-anunciam-abertura-de-rodada-de-investimento-em-startups-fluminenses-com-mulheres-em-cargos-de-lideranca/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch page on their website; open calls currently show as closed",
+   "es": "Página de pitch en su sitio web; por ahora las convocatorias aparecen cerradas",
+   "src": "https://www.we.ventures/"
+  },
+  "looks_for": {
+   "en": "Women-led tech startups with at least one woman in leadership and women holding at least 20% of the shares",
+   "es": "Startups tecnológicas lideradas por mujeres, con al menos una mujer en un cargo directivo y al menos 20% del capital en manos de mujeres",
+   "src": "https://news.microsoft.com/pt-br/we-ventures-e-agerio-anunciam-abertura-de-rodada-de-investimento-em-startups-fluminenses-com-mulheres-em-cargos-de-lideranca/"
+  },
+  "proof": [
+   {
+    "company": "RadarFit",
+    "year": "2023",
+    "en": "Invested in the R$5M round alongside one other fund",
+    "es": "Invirtió en la ronda de R$5M junto con otro fondo",
+    "src": "https://news.microsoft.com/source/latam/company-news-pt-br/radar-fit-recebe-r-5-milhoes-de-investimento-dos-fundos-we-ventures-e-hiker/?lang=pt-br"
+   },
+   {
+    "company": "Smarkets",
+    "year": "2021",
+    "en": "Invested R$4.6M in November 2021",
+    "es": "Invirtió R$4.6M en noviembre de 2021",
+    "src": "https://news.microsoft.com/pt-br/smarkets-recebe-aporte-do-we-ventures/"
+   },
+   {
+    "company": "Mobees",
+    "year": "2021",
+    "en": "Invested R$5.5M in July 2021",
+    "es": "Invirtió R$5.5M en julio de 2021",
+    "src": "https://www.mobiletime.com.br/noticias/21/07/2021/startup-de-midia-em-carros-de-aplicativos-recebe-aporte-de-r-55-milhoes/"
+   },
+   {
+    "company": "Pack ID",
+    "year": "2020",
+    "en": "Investment announced in March 2020",
+    "es": "Inversión anunciada en marzo de 2020",
+    "src": "https://news.microsoft.com/pt-br/iniciativa-we-ventures-ja-atingiu-r-47-milhoes-de-reais-captados-no-seu-primeiro-ano-de-criacao-apoiando-startups-fundadas-por-mulheres/"
+   }
+  ]
+ },
+ {
+  "name": "WFintech",
+  "stages": {
+   "en": "From idea stage to a validated MVP (2022)",
+   "es": "Desde la etapa de idea hasta un MVP validado (2022)",
+   "src": "https://startups.com.br/negocios/sebrae-e-troposlab-lancam-aceleracao-para-fundadoras-de-fintechs/"
+  },
+  "sectors": {
+   "en": "Fintech",
+   "es": "Fintech",
+   "src": "https://startups.com.br/negocios/sebrae-e-troposlab-lancam-aceleracao-para-fundadoras-de-fintechs/"
+  },
+  "region": {
+   "en": "São Paulo state (2022)",
+   "es": "Estado de São Paulo (2022)",
+   "src": "https://startups.com.br/negocios/sebrae-e-troposlab-lancam-aceleracao-para-fundadoras-de-fintechs/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Free open applications in 2022",
+   "es": "Convocatoria abierta y gratuita en 2022",
+   "src": "https://startups.com.br/negocios/sebrae-e-troposlab-lancam-aceleracao-para-fundadoras-de-fintechs/"
+  },
+  "looks_for": {
+   "en": "Fintechs led by women, with at least one woman as a shareholder and up to R$4.8M in yearly revenue (2022)",
+   "es": "Fintechs lideradas por mujeres, con al menos una socia y ventas anuales de hasta R$4.8M (2022)",
+   "src": "https://startups.com.br/negocios/sebrae-e-troposlab-lancam-aceleracao-para-fundadoras-de-fintechs/"
+  }
+ },
+ {
+  "name": "WOW Aceleradora",
+  "website": "https://wow.ac/",
+  "stages": {
+   "en": "Pre-seed",
+   "es": "Pre-seed",
+   "src": "https://wow.ac/"
+  },
+  "sectors": {
+   "en": "Software and AI",
+   "es": "Software e inteligencia artificial",
+   "src": "https://wow.ac/"
+  },
+  "check": {
+   "en": "Up to R$500K",
+   "es": "Hasta R$500K",
+   "src": "https://wow.ac/"
+  },
+  "region": {
+   "en": "All of Brazil; remote acceleration available",
+   "es": "Todo Brasil; ofrece aceleración remota",
+   "src": "https://wow.ac/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications for each batch",
+   "es": "Convocatoria abierta para cada generación",
+   "src": "https://wow.ac/"
+  },
+  "looks_for": {
+   "en": "Founders tackling large market problems, with a focus on product-market fit",
+   "es": "Founders que atacan problemas de mercado relevantes, con foco en product-market fit",
+   "src": "https://wow.ac/"
+  },
+  "proof": [
+   {
+    "company": "BCS",
+    "year": "2026",
+    "en": "Invested R$200K (September 2026)",
+    "es": "Invirtió R$200K (septiembre de 2026)",
+    "src": "https://startups.com.br/negocios/wow-aceleradora-chega-a-200-startups-investidas-e-traca-proximos-passos/"
+   },
+   {
+    "company": "Sensoriz",
+    "year": "2026",
+    "en": "Invested R$200K (September 2026)",
+    "es": "Invirtió R$200K (septiembre de 2026)",
+    "src": "https://startups.com.br/negocios/wow-aceleradora-chega-a-200-startups-investidas-e-traca-proximos-passos/"
+   },
+   {
+    "company": "Turing DevSecOps",
+    "year": "2026",
+    "en": "Invested R$100K (September 2026)",
+    "es": "Invirtió R$100K (septiembre de 2026)",
+    "src": "https://startups.com.br/negocios/wow-aceleradora-chega-a-200-startups-investidas-e-traca-proximos-passos/"
+   },
+   {
+    "company": "Cheers",
+    "year": "2026",
+    "en": "Invested R$100K (September 2026)",
+    "es": "Invirtió R$100K (septiembre de 2026)",
+    "src": "https://startups.com.br/negocios/wow-aceleradora-chega-a-200-startups-investidas-e-traca-proximos-passos/"
+   }
+  ]
+ },
+ {
+  "name": "Chile Ventures",
+  "website": "https://www.chileventures.vc/",
+  "sectors": {
+   "en": "Tech startups with recurring revenue (SaaS, subscriptions, licenses)",
+   "es": "Startups tecnológicas con ingresos recurrentes (SaaS, suscripciones, licencias)",
+   "src": "https://www.chileventures.vc/"
+  },
+  "check": {
+   "en": "$50K–$1M",
+   "es": "Cheques de $50K–$1M",
+   "src": "https://www.chileventures.vc/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.chileventures.vc/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Send-your-deck button on their website",
+   "es": "Botón para enviar tu deck en su sitio web",
+   "src": "https://www.chileventures.vc/"
+  },
+  "looks_for": {
+   "en": "Tech businesses with recurring revenue; they review KPIs and how well founders know their business",
+   "es": "Negocios tecnológicos con ingresos recurrentes; revisan KPIs y qué tan bien conocen los founders su negocio",
+   "src": "https://www.chileventures.vc/"
+  },
+  "proof": [
+   {
+    "company": "Kapso",
+    "year": "2026",
+    "en": "Joined the $1.4M seed round in August 2026",
+    "es": "Participó en la ronda seed de $1.4M en agosto de 2026",
+    "src": "https://www.descubre.vc/en/news/kapso-raises-1-4m-seed-round-2026-08-24"
+   },
+   {
+    "company": "Vambe",
+    "year": "2025",
+    "en": "Joined the $14M Series A in December 2025 as an existing investor",
+    "es": "Participó en la Serie A de $14M en diciembre de 2025 como inversionista existente",
+    "src": "https://www.bloomberglinea.com/negocios/startup-chilena-vambe-cerro-ronda-de-us14-millones-y-suma-a-ceo-de-rappi-a-su-junta-directiva/"
+   }
+  ]
+ },
+ {
+  "name": "Fen Ventures",
+  "website": "https://www.fenventures.com/",
+  "stages": {
+   "en": "Pre-seed, seed and Series A",
+   "es": "Pre-seed, seed y Serie A",
+   "src": "https://www.fenventures.com/"
+  },
+  "sectors": {
+   "en": "Generalist, with a focus on fintech, SaaS and biotech",
+   "es": "Generalista, con foco en fintech, SaaS y biotecnología",
+   "src": "https://www.fenventures.com/"
+  },
+  "check": {
+   "en": "$200K–$500K first checks, up to $1.5M in follow-ons (new AI fund, 2026)",
+   "es": "Primeros cheques de $200K–$500K y hasta $1.5M en rondas siguientes (nuevo fondo de AI, 2026)",
+   "src": "https://ecosistemastartup.com/fen-ventures-levanta-us50m-para-ia-temprana-en-latam/"
+  },
+  "region": {
+   "en": "Spanish-speaking Latin America (not Brazil); companies abroad qualify if one founder is Latin American",
+   "es": "Latinoamérica hispanohablante (no Brasil); también startups fuera de la región si al menos un founder es latinoamericano",
+   "src": "https://www.fenventures.com/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch form on their website",
+   "es": "Formulario de pitch en su sitio web",
+   "src": "https://www.fenventures.com/"
+  },
+  "looks_for": {
+   "en": "Founders with ideas that can scale globally and create local impact in the region",
+   "es": "Founders con ideas que puedan escalar a nivel global y generar impacto local en la región",
+   "src": "https://www.fenventures.com/"
+  },
+  "proof": [
+   {
+    "company": "Signa",
+    "year": "2026",
+    "en": "Invested in the $1M seed round",
+    "es": "Invirtió en la ronda seed de $1M",
+    "src": "https://ecosistemastartup.com/fen-ventures-levanta-us50m-para-ia-temprana-en-latam/"
+   },
+   {
+    "company": "Kunzapp",
+    "year": "2025",
+    "en": "Joined the $2M seed round in August 2025",
+    "es": "Participó en la ronda seed de $2M en agosto de 2025",
+    "src": "https://latamlist.com/kunzapp-raises-2m-seed-round-from-wollef/"
+   },
+   {
+    "company": "Dapta",
+    "year": "2024",
+    "en": "Co-led the $1.2M pre-seed round in April 2024",
+    "es": "Colideró la ronda pre-seed de $1.2M en abril de 2024",
+    "src": "https://www.contxto.com/en/artificial-intelligence/dapta-secures-1-2m-to-provide-no-code-ai-and-api-integration-solutions-for-smbs/"
+   }
+  ]
+ },
+ {
+  "name": "Option Venture Studio",
+  "website": "https://optionventure.studio/",
+  "stages": {
+   "en": "Early stage, from the idea onward",
+   "es": "Etapa temprana, desde la idea",
+   "src": "https://www.df.cl/el-nuevo-modelo-vc-que-co-crea-startups-de-impacto-global"
+  },
+  "sectors": {
+   "en": "Fintech, blockchain, B2B and B2C digital products, and creative industries",
+   "es": "Fintech, blockchain, productos digitales B2B y B2C, e industrias creativas",
+   "src": "https://www.descubre.vc/option-venture-studio"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://optionventure.studio/"
+  },
+  "looks_for": {
+   "en": "Founders with industry experience who want positive impact and can build complementary teams",
+   "es": "Founders con experiencia en la industria, que buscan impacto positivo y saben armar equipos complementarios",
+   "src": "https://www.df.cl/el-nuevo-modelo-vc-que-co-crea-startups-de-impacto-global"
+  }
+ },
+ {
+  "name": "Platanus",
+  "website": "https://platan.us/",
+  "sectors": {
+   "en": "Fintech, healthtech, AI and SaaS",
+   "es": "Fintech, healthtech, AI y SaaS",
+   "src": "https://platan.us/"
+  },
+  "check": {
+   "en": "$200K for 7% equity",
+   "es": "$200K por el 7% de la empresa",
+   "src": "https://platan.us/"
+  },
+  "region": {
+   "en": "Latin America, Spanish-speaking founders",
+   "es": "Latinoamérica, founders de habla hispana",
+   "src": "https://platan.us/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Application form on their website",
+   "es": "Formulario de postulación en su sitio web",
+   "src": "https://platan.us/"
+  },
+  "looks_for": {
+   "en": "Strong technical founders in Latin America",
+   "es": "Founders técnicos destacados en Latinoamérica",
+   "src": "https://platan.us/"
+  },
+  "proof": [
+   {
+    "company": "Kapso",
+    "year": "2026",
+    "en": "Joined the $1.4M seed round in August 2026",
+    "es": "Participó en la ronda seed de $1.4M en agosto de 2026",
+    "src": "https://www.descubre.vc/en/news/kapso-raises-1-4m-seed-round-2026-08-24"
+   },
+   {
+    "company": "Examedi",
+    "year": "2025",
+    "en": "Led the $750K round in November 2025",
+    "es": "Lideró la ronda de $750K en noviembre de 2025",
+    "src": "https://latamlist.com/examedi-raises-750k-in-a-round-led-by-platanus/"
+   },
+   {
+    "company": "Magnar AI",
+    "year": "2025",
+    "en": "Joined the $300K first round in October 2025",
+    "es": "Participó en la primera ronda de $300K en octubre de 2025",
+    "src": "https://www.descubre.vc/en/news/chilean-legaltech-magnar-ai-closes-first-300-000-round-2025-10-14"
+   }
+  ]
+ },
+ {
+  "name": "Start-Up Chile",
+  "website": "https://startupchile.org/",
+  "stages": {
+   "en": "From idea to growth: Build (idea to prototype), Ignite (MVP seeking product-market fit), Growth (scaling and fundraising)",
+   "es": "De la idea al crecimiento: Build (de la idea al prototipo), Ignite (MVP en busca de product-market fit), Growth (expansión y levantamiento de capital)",
+   "src": "https://www.emol.com/noticias/Economia/2026/11/04/1216042/startup-chile-convocatoria.html"
+  },
+  "sectors": {
+   "en": "Any industry where technology is core",
+   "es": "Cualquier industria donde la tecnología sea central",
+   "src": "https://www.emol.com/noticias/Economia/2026/11/04/1216042/startup-chile-convocatoria.html"
+  },
+  "check": {
+   "en": "Equity-free: CLP 15M (Build), CLP 30M (Ignite), CLP 75M (Growth)",
+   "es": "Sin equity: CLP 15M (Build), CLP 30M (Ignite), CLP 75M (Growth)",
+   "src": "https://www.emol.com/noticias/Economia/2026/11/04/1216042/startup-chile-convocatoria.html"
+  },
+  "region": {
+   "en": "Startups from Chile and abroad that build from Chile",
+   "es": "Startups de Chile y del extranjero que construyan desde Chile",
+   "src": "https://www.emol.com/noticias/Economia/2026/11/04/1216042/startup-chile-convocatoria.html"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open calls for each generation; the latest closed on November 24, 2026",
+   "es": "Convocatorias abiertas para cada generación; la última cerró el 24 de noviembre de 2026",
+   "src": "https://www.emol.com/noticias/Economia/2026/11/04/1216042/startup-chile-convocatoria.html"
+  },
+  "looks_for": {
+   "en": "Committed founders building from Chile, with tech that improves people's quality of life",
+   "es": "Founders comprometidos que construyan desde Chile, con tecnología que mejore la calidad de vida de las personas",
+   "src": "https://www.emol.com/noticias/Economia/2026/11/04/1216042/startup-chile-convocatoria.html"
+  },
+  "proof": [
+   {
+    "company": "E-sponsor",
+    "year": "2022",
+    "en": "Took part in Ignite, which granted $55K per startup",
+    "es": "Participó en Ignite, que otorgó $55K por startup",
+    "src": "https://www.df.cl/df-mas/punto-de-partida/los-seleccionados-por-start-up-chile-y-los-que-destacaron-en-platanus"
+   }
+  ]
+ },
+ {
+  "name": "Alive Ventures",
+  "website": "https://www.alive-ventures.com/",
+  "stages": {
+   "en": "Pre-Series A and Series A (early growth)",
+   "es": "Pre-Serie A y Serie A (crecimiento temprano)",
+   "src": "https://latamlist.com/alive-ventures-closes-55m-fund/"
+  },
+  "sectors": {
+   "en": "Financial inclusion and climate solutions",
+   "es": "Inclusión financiera y soluciones climáticas",
+   "src": "https://latamlist.com/alive-ventures-closes-55m-fund/"
+  },
+  "check": {
+   "en": "Aims to lead rounds; ticket size not published",
+   "es": "Busca liderar rondas; no publica el tamaño del cheque",
+   "src": "https://forbes.co/emprendedores/alive-ventures-completa-fondo-de-us55-millones-para-apostar-por-fintech-y-clima-en-latinoamerica"
+  },
+  "region": {
+   "en": "Colombia and Peru",
+   "es": "Colombia y Perú",
+   "src": "https://latamlist.com/alive-ventures-closes-55m-fund/"
+  },
+  "looks_for": {
+   "en": "Startups serving underserved people, with a validated product, market traction and high social impact",
+   "es": "Startups que atienden a poblaciones desatendidas, con producto validado, tracción y alto impacto social",
+   "src": "https://forbes.co/emprendedores/alive-ventures-completa-fondo-de-us55-millones-para-apostar-por-fintech-y-clima-en-latinoamerica"
+  },
+  "proof": [
+   {
+    "company": "Solfium",
+    "year": "2025",
+    "en": "Co-led the $10M Series A in November 2025",
+    "es": "Colideró la Serie A de $10M en noviembre de 2025",
+    "src": "https://www.accion.org/news/solfium-raises-us10-million-series-a-round-led-by-accion-alive-ventures-to-power-mexicos-businesses-with-solar-energy/"
+   },
+   {
+    "company": "AgriCapital",
+    "year": "2024",
+    "en": "Led the $7.4M round of equity and debt in October 2024",
+    "es": "Lideró la ronda de $7.4M entre capital y deuda en octubre de 2024",
+    "src": "https://www.portafolio.co/negocios/industrias/agricapital-recibe-us-7-4-millones-en-ronda-liderada-por-alive-ventures-616439"
+   }
+  ]
+ },
+ {
+  "name": "Boostart",
+  "sectors": {
+   "en": "Tech and AI startups",
+   "es": "Startups de tecnología e AI",
+   "src": "https://www.portafolio.co/innovacion/buscan-startups-disruptivas-para-conectar-con-angeles-inversionistas-internacionales-618264"
+  },
+  "region": {
+   "en": "Latin America and the United States",
+   "es": "Latinoamérica y Estados Unidos",
+   "src": "https://www.portafolio.co/innovacion/buscan-startups-disruptivas-para-conectar-con-angeles-inversionistas-internacionales-618264"
+  },
+  "looks_for": {
+   "en": "Disruptive startups with potential for regional and global impact (2024)",
+   "es": "Startups disruptivas con potencial de impacto regional y global (2024)",
+   "src": "https://www.portafolio.co/innovacion/buscan-startups-disruptivas-para-conectar-con-angeles-inversionistas-internacionales-618264"
+  }
+ },
+ {
+  "name": "EWA Capital",
+  "website": "https://ewa.capital/",
+  "stages": {
+   "en": "Early stage, with an MVP and validated market fit",
+   "es": "Etapa temprana, con MVP y encaje de mercado validado",
+   "src": "https://forbes.co/2025/03/18/emprendedores/ewa-capital-apunta-a-expandir-su-segundo-fondo-hasta-mas-de-us24-millones/"
+  },
+  "sectors": {
+   "en": "Education, health, financial services and retail",
+   "es": "Educación, salud, servicios financieros y retail",
+   "src": "https://forbes.co/2021/11/18/emprendedores/ewa-capital-el-fondo-de-vc-colombiano-en-el-que-las-mujeres-son-mayoria/"
+  },
+  "check": {
+   "en": "About $700K on average; aims to lead rounds before Series A",
+   "es": "Cerca de $700K en promedio; busca liderar rondas antes de la Serie A",
+   "src": "https://forbes.co/2021/11/18/emprendedores/ewa-capital-el-fondo-de-vc-colombiano-en-el-que-las-mujeres-son-mayoria/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.portafolio.co/negocios/empresas/fondo-ewa-ii-aumenta-sus-compromisos-de-inversion-para-este-ano-626520"
+  },
+  "looks_for": {
+   "en": "Scalable tech companies; about 40% of investments go to companies co-founded or led by women, or whose end customers are women",
+   "es": "Empresas tecnológicas escalables; cerca del 40% de las inversiones va a empresas cofundadas o lideradas por mujeres, o cuyas clientas finales son mujeres",
+   "src": "https://www.portafolio.co/negocios/empresas/fondo-ewa-ii-aumenta-sus-compromisos-de-inversion-para-este-ano-626520"
+  },
+  "proof": [
+   {
+    "company": "UIN",
+    "year": "2026",
+    "en": "Led the $2M seed round in October 2026",
+    "es": "Lideró la ronda seed de $2M en octubre de 2026",
+    "src": "https://latamlist.com/argentine-startup-uin-raises-2m-seed-round/"
+   }
+  ]
+ },
+ {
+  "name": "H20 Capital",
+  "website": "https://htwenty.vc/",
+  "stages": {
+   "en": "Seed",
+   "es": "Seed",
+   "src": "https://htwenty.vc/"
+  },
+  "looks_for": {
+   "en": "Disruptive founders building large, lasting companies, with hands-on support from day one",
+   "es": "Founders disruptivos que construyen empresas grandes y duraderas, con acompañamiento cercano desde el primer día",
+   "src": "https://htwenty.vc/"
+  }
+ },
+ {
+  "name": "Impacta emprendimiento sostenible",
+  "website": "https://impacta.emprendimientosostenible.com.co/",
+  "stages": {
+   "en": "Pre-incubation, incubation and acceleration programs",
+   "es": "Programas de preincubación, incubación y aceleración",
+   "src": "https://impacta.emprendimientosostenible.com.co/"
+  },
+  "sectors": {
+   "en": "Sustainable businesses",
+   "es": "Emprendimientos sostenibles",
+   "src": "https://impacta.emprendimientosostenible.com.co/"
+  },
+  "region": {
+   "en": "Colombia (Bogotá)",
+   "es": "Colombia (Bogotá)",
+   "src": "https://impacta.emprendimientosostenible.com.co/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open calls with an apply link on their website",
+   "es": "Convocatorias con enlace para postularse en su sitio web",
+   "src": "https://impacta.emprendimientosostenible.com.co/"
+  },
+  "looks_for": {
+   "en": "For acceleration: a company legally set up in Colombia with recent sales to several clients",
+   "es": "Para aceleración: una empresa constituida en Colombia con ventas recientes a varios clientes",
+   "src": "https://impacta.emprendimientosostenible.com.co/"
+  }
+ },
+ {
+  "name": "inQlab",
+  "website": "https://inqlab.co/",
+  "stages": {
+   "en": "Seed to Series B, usually after product-market fit",
+   "es": "De seed a Serie B, por lo general después de lograr product-market fit",
+   "src": "https://inqlab.co/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic",
+   "es": "Sin sector específico",
+   "src": "https://inqlab.co/"
+  },
+  "region": {
+   "en": "Latin America, especially companies that see Colombia as a growth market",
+   "es": "Latinoamérica, en especial empresas que ven a Colombia como mercado para crecer",
+   "src": "https://inqlab.co/"
+  },
+  "looks_for": {
+   "en": "A committed, complementary founding team that shows adaptability, resilience and strong execution",
+   "es": "Un equipo fundador comprometido y complementario, con adaptabilidad, resiliencia y buena ejecución",
+   "src": "https://inqlab.co/"
+  },
+  "proof": [
+   {
+    "company": "Chiper",
+    "year": "2021",
+    "en": "Listed in their portfolio",
+    "es": "Aparece en su portafolio",
+    "src": "https://inqlab.co/"
+   },
+   {
+    "company": "Bold",
+    "year": "2020",
+    "en": "Listed in their portfolio",
+    "es": "Aparece en su portafolio",
+    "src": "https://inqlab.co/"
+   }
+  ]
+ },
+ {
+  "name": "Latin Leap",
+  "website": "https://www.latinleap.vc/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://www.latinleap.vc/"
+  },
+  "sectors": {
+   "en": "Tech companies built on AI and data",
+   "es": "Empresas tecnológicas basadas en AI y datos",
+   "src": "https://www.latinleap.vc/"
+  },
+  "check": {
+   "en": "$500K per company (2024)",
+   "es": "$500K por empresa (2024)",
+   "src": "https://www.portafolio.co/economia/finanzas/la-subida-de-tasas-genero-un-mayor-reto-para-la-inversion-en-startups-director-de-latin-leap-609912"
+  },
+  "region": {
+   "en": "Latin America, with a push into Mexico",
+   "es": "Latinoamérica, con énfasis en la expansión a México",
+   "src": "https://www.portafolio.co/economia/finanzas/la-subida-de-tasas-genero-un-mayor-reto-para-la-inversion-en-startups-director-de-latin-leap-609912"
+  },
+  "looks_for": {
+   "en": "A clear value proposition and the ability to execute",
+   "es": "Una propuesta de valor clara y capacidad de ejecución",
+   "src": "https://www.portafolio.co/economia/finanzas/la-subida-de-tasas-genero-un-mayor-reto-para-la-inversion-en-startups-director-de-latin-leap-609912"
+  },
+  "proof": [
+   {
+    "company": "Dapta",
+    "year": "2024",
+    "en": "Co-led the $1.2M pre-seed round in April 2024",
+    "es": "Colideró la ronda pre-seed de $1.2M en abril de 2024",
+    "src": "https://www.contxto.com/en/artificial-intelligence/dapta-secures-1-2m-to-provide-no-code-ai-and-api-integration-solutions-for-smbs/"
+   }
+  ]
+ },
+ {
+  "name": "María Camila Gómez",
+  "sectors": {
+   "en": "Tech, mainly fintech, with impact in financial inclusion, education or climate",
+   "es": "Tecnología, sobre todo fintech, con impacto en inclusión financiera, educación o clima",
+   "src": "https://forbes.com.mx/?p=1343479"
+  },
+  "looks_for": {
+   "en": "Projects led by women or with gender impact, a model that fits the thesis, and transparency with realistic return promises",
+   "es": "Proyectos liderados por mujeres o con impacto de género, un modelo que encaje con su tesis, y transparencia con promesas de retorno realistas",
+   "src": "https://forbes.com.mx/?p=1343479"
+  }
+ },
+ {
+  "name": "Polymath Ventures",
+  "website": "https://www.polymathv.com/",
+  "stages": {
+   "en": "Seed",
+   "es": "Seed",
+   "src": "https://www.polymathv.com/venture-capital"
+  },
+  "sectors": {
+   "en": "Fintech for SMEs and vertical software",
+   "es": "Fintech para pymes y software vertical",
+   "src": "https://www.polymathv.com/venture-capital"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.polymathv.com/studio"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications for their entrepreneur in residence program",
+   "es": "Convocatoria abierta para su programa de emprendedores en residencia",
+   "src": "https://www.polymathv.com/studio"
+  },
+  "looks_for": {
+   "en": "Teams with the drive and ability to build large companies",
+   "es": "Equipos con la ambición y la capacidad de construir empresas grandes",
+   "src": "https://polymathv.substack.com/p/venture-studio-model"
+  },
+  "proof": [
+   {
+    "company": "Monato",
+    "year": "August 2025",
+    "en": "Joined the $13M seed round",
+    "es": "Participó en la ronda seed de $13M",
+    "src": "https://latamlist.com/?p=17436"
+   }
+  ]
+ },
+ {
+  "name": "Rockstart",
+  "website": "https://rockstart.com/latam/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://www.contxto.com/en/startups/rockstart-invest-us6-million-early-stage-latam-startups/"
+  },
+  "sectors": {
+   "en": "Energy, agrifood and emerging tech",
+   "es": "Energía, agroalimentos y tecnologías emergentes",
+   "src": "https://rockstart.com/latam/"
+  },
+  "check": {
+   "en": "$100K initial investment for 6% equity (2023 program)",
+   "es": "Inversión inicial de $100K por 6% de participación (programa 2023)",
+   "src": "https://www.forbesargentina.com/innovacion/como-acceder-us-6-millones-rockstart-invertira-startups-etapa-temprana-n37607/amp"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://rockstart.com/latam/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Application link on their website",
+   "es": "Enlace para aplicar en su sitio web",
+   "src": "https://rockstart.com/latam/"
+  },
+  "looks_for": {
+   "en": "Ambitious founders with a vision for a sustainable future",
+   "es": "Founders con ambición y una visión de futuro sostenible",
+   "src": "https://rockstart.com/latam/"
+  },
+  "proof": [
+   {
+    "company": "Lucro",
+    "year": "December 2023",
+    "en": "Picked for its accelerator with a $100K initial investment",
+    "es": "Seleccionada para su aceleradora con una inversión inicial de $100K",
+    "src": "https://www.contxto.com/en/chile/rockstart-allocates-usd-6-million-to-accelerate-10-startups-in-latin-america/"
+   },
+   {
+    "company": "Linnda",
+    "year": "December 2023",
+    "en": "Picked for its accelerator with a $100K initial investment",
+    "es": "Seleccionada para su aceleradora con una inversión inicial de $100K",
+    "src": "https://www.contxto.com/en/chile/rockstart-allocates-usd-6-million-to-accelerate-10-startups-in-latin-america/"
+   },
+   {
+    "company": "Celes",
+    "year": "August 2023",
+    "en": "Joined the $1M seed round",
+    "es": "Participó en la ronda seed de $1M",
+    "src": "https://ecosistemastartup.com/colombiana-celes-levanta-us1-millon-en-ronda-de-inversion"
+   }
+  ]
+ },
+ {
+  "name": "Start Path Empodera",
+  "stages": {
+   "en": "Early stage (2021–2022 calls)",
+   "es": "Etapa temprana (convocatorias 2021–2022)",
+   "src": "https://vc4a.com/mastercard-and-usaid/start-path-empodera"
+  },
+  "sectors": {
+   "en": "Fintech, financial inclusion and commerce",
+   "es": "Fintech, inclusión financiera y comercio",
+   "src": "https://vc4a.com/mastercard-and-usaid/start-path-empodera"
+  },
+  "check": {
+   "en": "Non-repayable grants of up to $35K per company (2021)",
+   "es": "Capital no reembolsable de hasta $35K por empresa (2021)",
+   "src": "https://newsroom.mastercard.com/news/latin-america/en/newsroom/press-releases/pr-en/2021/july/start-path-empodera-promotes-women-s-entrepreneurship-to-boost-the-economy"
+  },
+  "region": {
+   "en": "Colombia, Ecuador and Peru (2022 call)",
+   "es": "Colombia, Ecuador y Perú (convocatoria 2022)",
+   "src": "https://vc4a.com/mastercard-and-usaid/start-path-empodera"
+  },
+  "looks_for": {
+   "en": "Early-stage startups founded by women, with a scalable model and a large market (2022 call)",
+   "es": "Startups en etapa temprana fundadas por mujeres, con un modelo escalable y un mercado grande (convocatoria 2022)",
+   "src": "https://vc4a.com/mastercard-and-usaid/start-path-empodera"
+  }
+ },
+ {
+  "name": "Atta Impact Capital",
+  "website": "https://www.attaimpact.capital/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://www.attaimpact.capital/"
+  },
+  "sectors": {
+   "en": "Jobs, financial inclusion and climate",
+   "es": "Empleo, inclusión financiera y clima",
+   "src": "https://www.attaimpact.capital/atta-invest-in-jobbi"
+  },
+  "region": {
+   "en": "Central America and southern Mexico",
+   "es": "Centroamérica y el sur de México",
+   "src": "https://www.attaimpact.capital/about-us"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Apply-for-investment form on their website",
+   "es": "Formulario para solicitar inversión en su sitio web",
+   "src": "https://www.attaimpact.capital/"
+  },
+  "looks_for": {
+   "en": "Companies that already have revenue and a clear, measurable case for positive impact in the region",
+   "es": "Empresas que ya generan ingresos y con un impacto positivo claro y medible en la región",
+   "src": "https://www.attaimpact.capital/impact-first-vc-launch"
+  },
+  "proof": [
+   {
+    "company": "Bioplaster",
+    "year": "March 2026",
+    "en": "Invested; amount not disclosed",
+    "es": "Invirtió; monto no revelado",
+    "src": "https://www.attaimpact.capital/atta-invest-in-bioplaster"
+   },
+   {
+    "company": "Jobbi",
+    "year": "March 2025",
+    "en": "Led the round; amount not disclosed",
+    "es": "Lideró la ronda; monto no revelado",
+    "src": "https://www.attaimpact.capital/atta-invest-in-jobbi"
+   },
+   {
+    "company": "Kleantab",
+    "year": "February 2025",
+    "en": "Anchor investor in the pre-seed round",
+    "es": "Inversionista ancla en la ronda pre-seed",
+    "src": "https://www.attaimpact.capital/atta-invest-in-kleantab"
+   }
+  ]
+ },
+ {
+  "name": "Caricaco",
+  "website": "https://caricaco.vc",
+  "stages": {
+   "en": "Pre-seed and seed, with a working MVP",
+   "es": "Pre-seed y seed, con un MVP funcionando",
+   "src": "https://caricaco.vc/nuestra-tesis/"
+  },
+  "sectors": {
+   "en": "Software and AI-native startups",
+   "es": "Startups de software y nativas de AI",
+   "src": "https://caricaco.vc/nuestra-tesis/"
+  },
+  "check": {
+   "en": "$200K or more per startup via SAFE; leads small rounds",
+   "es": "$200K o más por startup vía SAFE; lidera rondas pequeñas",
+   "src": "https://caricaco.vc/nuestra-tesis/"
+  },
+  "region": {
+   "en": "Central America and the Dominican Republic, plus Central American founders abroad",
+   "es": "Centroamérica y República Dominicana, y founders centroamericanos en otros países",
+   "src": "https://caricaco.vc/nuestra-tesis/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Application page on their website",
+   "es": "Página para aplicar en su sitio web",
+   "src": "https://caricaco.vc"
+  },
+  "looks_for": {
+   "en": "Diverse, purpose-driven teams that believe in their vision, listen and adapt fast",
+   "es": "Equipos diversos y con propósito, que creen en su visión, escuchan y se adaptan rápido",
+   "src": "https://caricaco.vc/nuestra-tesis/"
+  },
+  "proof": [
+   {
+    "company": "Ábaco",
+    "year": "July 2026",
+    "en": "Joined a $53M raise mixing equity, debt and tokenization",
+    "es": "Participó en un levantamiento de $53M que combina capital, deuda y tokenización",
+    "src": "https://diario.elmundo.sv/economia/fintech-salvadorena-abaco-capta-53-millones-para-ampliar-financiamiento-a-pymes"
+   },
+   {
+    "company": "Ábaco",
+    "year": "August 2024",
+    "en": "Joined the $4M pre-seed round",
+    "es": "Participó en la ronda pre-seed de $4M",
+    "src": "https://latamlist.com/abaco-raises-4m-pre-seed-round/"
+   },
+   {
+    "company": "Avify",
+    "year": "December 2023",
+    "en": "Joined the $800K pre-seed round",
+    "es": "Participó en la ronda pre-seed de $800K",
+    "src": "https://latamlist.com/avify-secures-800k-in-a-pre-seed-round/"
+   }
+  ]
+ },
+ {
+  "name": "IMPAQTO Capital",
+  "website": "https://www.impaqtocapital.com/",
+  "stages": {
+   "en": "Early stage, with at least $500K in yearly revenue",
+   "es": "Etapa temprana, con ingresos anuales de al menos $500K",
+   "src": "https://www.impaqtocapital.com/"
+  },
+  "check": {
+   "en": "$250K–$2M, mostly revenue-based and mezzanine debt (non-dilutive)",
+   "es": "$250K–$2M, sobre todo deuda basada en ingresos y mezzanine (sin dilución)",
+   "src": "https://www.impaqtocapital.com/investment"
+  },
+  "region": {
+   "en": "Ecuador, Peru, Bolivia and Colombia",
+   "es": "Ecuador, Perú, Bolivia y Colombia",
+   "src": "https://www.impaqtocapital.com/investment"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Contact form for companies that meet their criteria",
+   "es": "Formulario de contacto para empresas que cumplen sus requisitos",
+   "src": "https://www.impaqtocapital.com/investment"
+  },
+  "looks_for": {
+   "en": "For-profit companies with direct, measurable social or environmental impact and diverse teams that include women",
+   "es": "Empresas con fines de lucro, con impacto social o ambiental directo y medible, y equipos diversos que incluyen a mujeres",
+   "src": "https://www.impaqtocapital.com/investment"
+  },
+  "proof": [
+   {
+    "company": "Quipu",
+    "year": "May 2026",
+    "en": "Announced an investment; amount not disclosed",
+    "es": "Anunció una inversión; monto no revelado",
+    "src": "https://www.impaqtocapital.com/news"
+   },
+   {
+    "company": "Zhana Solutions",
+    "year": "March 2026",
+    "en": "Announced an investment; amount not disclosed",
+    "es": "Anunció una inversión; monto no revelado",
+    "src": "https://www.impaqtocapital.com/news"
+   },
+   {
+    "company": "DeltaX",
+    "year": "February 2026",
+    "en": "Announced an investment; amount not disclosed",
+    "es": "Anunció una inversión; monto no revelado",
+    "src": "https://www.impaqtocapital.com/news"
+   },
+   {
+    "company": "Cirkula",
+    "year": "January 2026",
+    "en": "Announced an investment; amount not disclosed",
+    "es": "Anunció una inversión; monto no revelado",
+    "src": "https://www.impaqtocapital.com/news"
+   }
+  ]
+ },
+ {
+  "name": "Invariantes Fund",
+  "website": "https://www.invariantes.com/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://www.invariantes.com/"
+  },
+  "sectors": {
+   "en": "Software-first startups across sectors, such as fintech, AI and deep tech",
+   "es": "Startups centradas en software en varios sectores, como fintech, AI y deep tech",
+   "src": "https://expansion.mx/emprendedores/2023/07/14/invariantes-venture-capital-30-mdd-startups-latinoamerica-eu"
+  },
+  "region": {
+   "en": "United States and Latin America",
+   "es": "Estados Unidos y Latinoamérica",
+   "src": "https://www.invariantes.com/"
+  },
+  "looks_for": {
+   "en": "A large market with urgent, recurring problems and a team with experience in the sector",
+   "es": "Un mercado grande con problemas urgentes y recurrentes, y un equipo con experiencia en el sector",
+   "src": "https://www.bloomberglinea.com/latinoamerica/ecuador/el-venture-capital-basado-en-guatemala-que-invierte-en-latam-y-estados-unidos/"
+  },
+  "proof": [
+   {
+    "company": "Ábaco",
+    "year": "August 2024",
+    "en": "Joined the $4M pre-seed round",
+    "es": "Participó en la ronda pre-seed de $4M",
+    "src": "https://latamlist.com/abaco-raises-4m-pre-seed-round/"
+   }
+  ]
+ },
+ {
+  "name": "Jaime Matus",
+  "proof": [
+   {
+    "company": "Avify",
+    "year": "December 2023",
+    "en": "Joined the $800K pre-seed round as an angel",
+    "es": "Participó como inversionista ángel en la ronda pre-seed de $800K",
+    "src": "https://delfino.cr/2023/12/avify-cierra-ronda-de-inversion-y-consigue-fondos-por-hasta-800-mil"
+   }
+  ]
+ },
+ {
+  "name": "Pomona Impact",
+  "website": "https://pomonaimpact.com/",
+  "stages": {
+   "en": "Growth stage for the fund; early and growth stage for its accelerator programs",
+   "es": "Etapa de crecimiento para el fondo; etapa temprana y de crecimiento para sus programas de aceleración",
+   "src": "https://pomonaimpact.com/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic, with priority on agribusiness, manufacturing, digital economy and basic services",
+   "es": "Sin sector específico, con prioridad en agronegocios, manufactura, economía digital y servicios básicos",
+   "src": "https://www.pomona-growth.com/"
+  },
+  "check": {
+   "en": "$1M–$8M, mostly mezzanine debt",
+   "es": "$1M–$8M, sobre todo deuda mezzanine",
+   "src": "https://www.pomona-growth.com/"
+  },
+  "region": {
+   "en": "Central America, Mexico, Colombia and Ecuador",
+   "es": "Centroamérica, México, Colombia y Ecuador",
+   "src": "https://pomonaimpact.com/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Contact form on their fund's website",
+   "es": "Formulario de contacto en el sitio web de su fondo",
+   "src": "https://www.pomona-growth.com/"
+  },
+  "looks_for": {
+   "en": "Solid management teams with a proven model, a clear expansion plan and measurable social or environmental impact",
+   "es": "Equipos directivos sólidos, con un modelo probado, un plan de expansión claro e impacto social o ambiental medible",
+   "src": "https://www.pomona-growth.com/"
+  },
+  "proof": [
+   {
+    "company": "Teclogi",
+    "year": "2022",
+    "en": "Invested about $1.5M",
+    "es": "Invirtió cerca de $1.5M",
+    "src": "https://www.portafolio.co/contenido-patrocinado/teclogi-transformando-con-tecnologia-el-transporte-de-carga-573357"
+   }
+  ]
+ },
+ {
+  "name": "500 Global (Mexico)",
+  "website": "https://500.co/latam",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://500.co/latam"
+  },
+  "sectors": {
+   "en": "Tech startups, with a focus on AI",
+   "es": "Startups de tecnología, con foco en AI",
+   "src": "https://500.co/latam"
+  },
+  "check": {
+   "en": "$300K through its Latin America accelerator",
+   "es": "$300K a través de su aceleradora para Latinoamérica",
+   "src": "https://500.co/latam"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://500.co/latam"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications for each accelerator cohort",
+   "es": "Convocatoria abierta para cada generación de su aceleradora",
+   "src": "https://latam.aplica.500.co/"
+  },
+  "looks_for": {
+   "en": "Ambitious teams building tech companies that can grow beyond Latin America",
+   "es": "Equipos con ambición que construyen empresas de tecnología capaces de crecer más allá de Latinoamérica",
+   "src": "https://500.co/latam"
+  },
+  "proof": [
+   {
+    "company": "Avify",
+    "year": "December 2023",
+    "en": "Led the $800K pre-seed round",
+    "es": "Lideró la ronda pre-seed de $800K",
+    "src": "https://delfino.cr/2023/12/avify-cierra-ronda-de-inversion-y-consigue-fondos-por-hasta-800-mil"
+   }
+  ]
+ },
+ {
+  "name": "AC Ventures (Arca Continental)",
+  "website": "https://www.arcacontal.com/en/about-us/ac-ventures",
+  "stages": {
+   "en": "Seed to Series A, with early traction",
+   "es": "De seed a Serie A, con tracción temprana",
+   "src": "https://www.arcacontal.com/en/about-us/ac-ventures"
+  },
+  "sectors": {
+   "en": "Retail and sales channels, sustainability, supply chain and talent",
+   "es": "Canales de venta y retail, sostenibilidad, cadena de suministro y talento",
+   "src": "https://www.arcacontal.com/en/about-us/ac-ventures"
+  },
+  "check": {
+   "en": "$50K–$2.5M",
+   "es": "$50K–$2.5M",
+   "src": "https://www.arcacontal.com/en/about-us/ac-ventures"
+  },
+  "region": {
+   "en": "Latin America and the US",
+   "es": "Latinoamérica y Estados Unidos",
+   "src": "https://www.arcacontal.com/en/about-us/ac-ventures"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch deck form on their website",
+   "es": "Formulario en su sitio web para enviar tu pitch deck",
+   "src": "https://www.arcacontal.com/en/about-us/ac-ventures"
+  },
+  "looks_for": {
+   "en": "Startups with early traction that solve one of Arca Continental's business challenges",
+   "es": "Startups con tracción temprana que resuelvan alguno de los retos de negocio de Arca Continental",
+   "src": "https://www.arcacontal.com/en/about-us/ac-ventures"
+  },
+  "proof": [
+   {
+    "company": "Sensify",
+    "year": "April 2025",
+    "en": "Invested in the seed round",
+    "es": "Invirtió en la ronda seed",
+    "src": "https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment"
+   }
+  ]
+ },
+ {
+  "name": "Addem Capital",
+  "website": "https://www.addemcapital.mx/",
+  "sectors": {
+   "en": "Climate and nature-based solutions, health and food security, fintech and real estate",
+   "es": "Clima y soluciones basadas en la naturaleza, salud y seguridad alimentaria, fintech y bienes raíces",
+   "src": "https://www.addemcapital.mx/sectores"
+  },
+  "region": {
+   "en": "Mexico and Colombia",
+   "es": "México y Colombia",
+   "src": "https://www.addemcapital.mx/"
+  },
+  "looks_for": {
+   "en": "Companies with solid business models and an impact purpose",
+   "es": "Empresas con modelos de negocio sólidos y un propósito de impacto",
+   "src": "https://www.addemcapital.mx/"
+  },
+  "proof": [
+   {
+    "company": "Atria",
+    "year": "November 2022",
+    "en": "Provided $3.1M in financing",
+    "es": "Otorgó $3.1M en financiamiento",
+    "src": "https://latamlist.com/atria-secures-3m-to-offer-pre-owned-car-credit-lines-to-mexicans/"
+   }
+  ]
+ },
+ {
+  "name": "Adriel Araujo",
+  "proof": [
+   {
+    "company": "Avify",
+    "year": "December 2023",
+    "en": "Joined the $800K pre-seed round as an angel",
+    "es": "Participó como inversionista ángel en la ronda pre-seed de $800K",
+    "src": "https://delfino.cr/2023/12/avify-cierra-ronda-de-inversion-y-consigue-fondos-por-hasta-800-mil"
+   }
+  ]
+ },
+ {
+  "name": "Agave Lab",
+  "website": "https://agavelab.com/",
+  "stages": {
+   "en": "Builds and funds its own startups from scratch",
+   "es": "Crea y financia sus propias startups desde cero",
+   "src": "https://agavelab.com/fund/"
+  },
+  "sectors": {
+   "en": "Traditional industries with little tech, such as payments, legal services and personal finance",
+   "es": "Industrias tradicionales con poca tecnología, como pagos, servicios legales y finanzas personales",
+   "src": "https://agavelab.com/fund/"
+  },
+  "region": {
+   "en": "Mexico and Latin America",
+   "es": "México y Latinoamérica",
+   "src": "https://agavelab.com/fund/"
+  }
+ },
+ {
+  "name": "Amplifica Capital",
+  "website": "https://www.amplifica.capital/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://vc4a.com/amplifica-capital/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic tech",
+   "es": "Tecnología, sin sector específico",
+   "src": "https://vc4a.com/amplifica-capital/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://techcrunch.com/2023/01/17/amplifica-capital-fund-latin-america/"
+  },
+  "looks_for": {
+   "en": "Teams with women founders or co-founders, or businesses serving women; for other teams, policies that support women leaders",
+   "es": "Equipos con fundadoras o cofundadoras, o negocios enfocados en mujeres; en otros equipos, políticas que apoyen a mujeres en el liderazgo",
+   "src": "https://techcrunch.com/2023/01/17/amplifica-capital-fund-latin-america/"
+  },
+  "proof": [
+   {
+    "company": "Avify",
+    "year": "December 2023",
+    "en": "Joined the $800K pre-seed round",
+    "es": "Participó en la ronda pre-seed de $800K",
+    "src": "https://latamlist.com/avify-secures-800k-in-a-pre-seed-round/"
+   }
+  ]
+ },
+ {
+  "name": "Angel Ventures",
+  "website": "https://www.angelventures.vc/",
+  "stages": {
+   "en": "Seed and Series A",
+   "es": "Seed y Serie A",
+   "src": "https://www.angelventures.vc/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.angelventures.vc/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Project submission form on their website",
+   "es": "Formulario para enviar proyectos en su sitio web",
+   "src": "https://www.angelventures.vc/"
+  },
+  "looks_for": {
+   "en": "Startups with business models built for the Latin American market.",
+   "es": "Startups con modelos de negocio pensados para el mercado latinoamericano.",
+   "src": "https://www.angelventures.vc/"
+  },
+  "proof": [
+   {
+    "company": "Monato",
+    "year": "2025",
+    "en": "Joined the $13M seed round (August 2025)",
+    "es": "Participó en la ronda seed de $13M (agosto de 2025)",
+    "src": "https://latamlist.com/?p=17436"
+   },
+   {
+    "company": "Blooms",
+    "year": "2025",
+    "en": "Joined the $2.6M seed round (May 2025)",
+    "es": "Participó en la ronda seed de $2.6M (mayo de 2025)",
+    "src": "https://www.prnewswire.com/news-releases/blooms-lands-seed-funding-led-by-sp-ventures-to-revolutionize-trade-finance-for-the-produce-food-supply-to-the-us-302459954.html"
+   }
+  ]
+ },
+ {
+  "name": "Angel Ventures – venture builder",
+  "sectors": {
+   "en": "Traditional businesses; first company is in the pet market",
+   "es": "Negocios tradicionales; su primera empresa es del sector de mascotas",
+   "src": "https://expansion.mx/empresas/2026/07/27/angel-ventures-apuesta-club-de-perros-san-pedro-garza"
+  },
+  "region": {
+   "en": "Mexico",
+   "es": "México",
+   "src": "https://expansion.mx/empresas/2026/07/27/angel-ventures-apuesta-club-de-perros-san-pedro-garza"
+  }
+ },
+ {
+  "name": "Claudio Schlegel",
+  "proof": [
+   {
+    "company": "Leracom AI",
+    "year": "2026",
+    "en": "Joined the $1M pre-seed round as an angel (February 2026)",
+    "es": "Participó como inversionista ángel en la ronda pre-seed de $1M (febrero de 2026)",
+    "src": "https://contxto.com/en/funding/mexican-company-leracom-ai-raises-1-million-to-boost-the-development-of-its-product-through-ai/"
+   }
+  ]
+ },
+ {
+  "name": "CoCapital",
+  "website": "https://cosystemic.com/co_capital/",
+  "sectors": {
+   "en": "Biodiversity and regenerative food systems (current focus)",
+   "es": "Biodiversidad y sistemas alimentarios regenerativos (enfoque actual)",
+   "src": "https://cosystemic.com/co_capital/"
+  },
+  "region": {
+   "en": "Latin America (direct investments)",
+   "es": "Latinoamérica (inversiones directas)",
+   "src": "https://cosystemic.com/co_capital/"
+  },
+  "proof": [
+   {
+    "company": "Verqor",
+    "year": "2023",
+    "en": "Co-provided $3.5M in debt financing (October 2023)",
+    "es": "Coaportó $3.5M en financiamiento de deuda (octubre de 2023)",
+    "src": "https://contxto.com/en/news/verqor-raises-usd7-5-million-to-digitize-agricultural-sector/"
+   }
+  ]
+ },
+ {
+  "name": "Dalus Capital",
+  "website": "https://www.daluscapital.com/",
+  "stages": {
+   "en": "Seed, Series A and Series B",
+   "es": "Seed, Serie A y Serie B",
+   "src": "https://www.daluscapital.com/about"
+  },
+  "sectors": {
+   "en": "Fintech, health and education; business software and AI; climate",
+   "es": "Fintech, salud y educación; software para empresas e AI; clima",
+   "src": "https://www.df.cl/df-lab/innovacion-y-startups/fondo-mexicano-de-capital-de-riesgo-para-startups-alista-su-cuarta"
+  },
+  "check": {
+   "en": "$500K–$5M first checks",
+   "es": "Primeros cheques de $500K–$5M",
+   "src": "https://www.daluscapital.com/about"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.daluscapital.com/about"
+  },
+  "looks_for": {
+   "en": "In 2026, AI-native startups and top founders with a clear plan to expand across the region.",
+   "es": "En 2026, startups nativas de AI y founders sólidos con un plan claro para crecer en la región.",
+   "src": "https://www.df.cl/df-lab/innovacion-y-startups/fondo-mexicano-de-capital-de-riesgo-para-startups-alista-su-cuarta"
+  },
+  "proof": [
+   {
+    "company": "Pulpos",
+    "year": "2026",
+    "en": "Led the $5M seed round (April 2026)",
+    "es": "Lideró la ronda seed de $5M (abril de 2026)",
+    "src": "https://www.cronista.com/mexico/finanzas-economia/pulpos-recauda-5-millones-de-dolares-para-revolucionar-pymes-mexicanas-con-ia-en-whatsapp"
+   },
+   {
+    "company": "Reuse",
+    "year": "2024",
+    "en": "Invested; round not stated",
+    "es": "Invirtió; ronda no especificada",
+    "src": "https://www.df.cl/df-lab/innovacion-y-startups/fondo-mexicano-de-capital-de-riesgo-para-startups-alista-su-cuarta"
+   },
+   {
+    "company": "Galgo",
+    "year": "2023",
+    "en": "Invested; round not stated",
+    "es": "Invirtió; ronda no especificada",
+    "src": "https://www.df.cl/df-lab/innovacion-y-startups/fondo-mexicano-de-capital-de-riesgo-para-startups-alista-su-cuarta"
+   }
+  ]
+ },
+ {
+  "name": "G2 Momentum Capital",
+  "website": "https://g2momentum.capital/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://g2momentum.capital/"
+  },
+  "sectors": {
+   "en": "Several sectors, with a dedicated fintech fund",
+   "es": "Varios sectores, con un fondo dedicado a fintech",
+   "src": "https://g2momentum.capital/"
+  },
+  "region": {
+   "en": "Spanish-speaking Latin America",
+   "es": "Latinoamérica de habla hispana",
+   "src": "https://g2momentum.capital/"
+  },
+  "looks_for": {
+   "en": "Passionate, talented founders with new, disruptive business ideas.",
+   "es": "Founders apasionados y talentosos con ideas de negocio nuevas y disruptivas.",
+   "src": "https://g2momentum.capital/"
+  },
+  "proof": [
+   {
+    "company": "Mutuus",
+    "year": "2025",
+    "en": "Joined the $3.2M round",
+    "es": "Participó en la ronda de $3.2M",
+    "src": "https://www.contxto.com/en/news/mexicos-mutuus-gets-3-2-million-to-grow-its-digital-health-membership/"
+   }
+  ]
+ },
+ {
+  "name": "Hi Ventures",
+  "website": "https://www.hi.vc/",
+  "stages": {
+   "en": "Pre-seed, seed and Series A",
+   "es": "Pre-seed, seed y Serie A",
+   "src": "https://www.hi.vc/faq"
+  },
+  "sectors": {
+   "en": "Fintech, commerce, foodtech and human capital (HR, education, health)",
+   "es": "Fintech, comercio, foodtech y capital humano (RR. HH., educación, salud)",
+   "src": "https://www.hi.vc/faq"
+  },
+  "check": {
+   "en": "$1M–$5M; leads or co-leads rounds",
+   "es": "$1M–$5M; lidera o colidera rondas",
+   "src": "https://www.hi.vc/faq"
+  },
+  "region": {
+   "en": "Latin America, with Mexico as a core market",
+   "es": "Latinoamérica, con México como mercado clave",
+   "src": "https://www.hi.vc/faq"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "A pitch email on their website",
+   "es": "Un correo para pitches en su sitio web",
+   "src": "https://www.hi.vc/faq"
+  },
+  "looks_for": {
+   "en": "Strong teams (scored on leadership, technical skill, business sense and drive) in large, growing markets with a path to a $1B+ exit.",
+   "es": "Equipos sólidos (evalúan liderazgo, habilidad técnica, visión de negocio y determinación) en mercados grandes y en crecimiento, con camino a una salida de más de $1B.",
+   "src": "https://www.hi.vc/faq"
+  },
+  "proof": [
+   {
+    "company": "Konko AI",
+    "year": "2026",
+    "en": "Led the $6M round (September 2026)",
+    "es": "Lideró la ronda de $6M (septiembre de 2026)",
+    "src": "https://pulse2.com/konko-ai-raises-6-million-led-by-hi-ventures-to-scale-ai-platform-for-healthcare-providers/"
+   },
+   {
+    "company": "Trinio",
+    "year": "2026",
+    "en": "Led the R$32M seed round (May 2026)",
+    "es": "Lideró la ronda seed de R$32M (mayo de 2026)",
+    "src": "https://startups.com.br/negocios/rodada-de-investimento/trinio-levanta-r-32m-para-expandir-ia-no-varejo-multicanal/"
+   },
+   {
+    "company": "Tess AI",
+    "year": "2026",
+    "en": "Led the R$25M seed round (March 2026)",
+    "es": "Lideró la ronda seed de R$25M (marzo de 2026)",
+    "src": "https://braziljournal.com/a-tese-da-tess-ai-um-llm-ajuda-muita-gente-varios-llms-ajudam-muito-mais/"
+   },
+   {
+    "company": "Melian",
+    "year": "2025",
+    "en": "Led the $2M seed round (June 2025)",
+    "es": "Lideró la ronda seed de $2M (junio de 2025)",
+    "src": "https://www.bloomberglinea.com/latinoamerica/argentina/startup-argentina-de-inteligencia-artificial-levanta-us2m-en-ronda-liderada-por-fondo-mexicano/"
+   }
+  ]
+ },
+ {
+  "name": "Impact Ventures PSM",
+  "website": "https://ivpsm.org.mx/",
+  "stages": {
+   "en": "Pre-seed and seed (seed fund)",
+   "es": "Pre-seed y seed (fondo seed)",
+   "src": "https://latamlist.com/promotora-social-mexico-and-impacta-vc-launch-5m-seed-fund/"
+  },
+  "sectors": {
+   "en": "Education, health, financial inclusion and climate",
+   "es": "Educación, salud, inclusión financiera y clima",
+   "src": "https://latamlist.com/promotora-social-mexico-and-impacta-vc-launch-5m-seed-fund/"
+  },
+  "check": {
+   "en": "$100K–$300K (seed fund)",
+   "es": "$100K–$300K (fondo seed)",
+   "src": "https://latamlist.com/promotora-social-mexico-and-impacta-vc-launch-5m-seed-fund/"
+  },
+  "region": {
+   "en": "Mexico and Latin America",
+   "es": "México y Latinoamérica",
+   "src": "https://ivpsm.org.mx/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Application pages for each fund on their website",
+   "es": "Páginas de aplicación para cada fondo en su sitio web",
+   "src": "https://ivpsm.org.mx/"
+  },
+  "looks_for": {
+   "en": "Scalable, sustainable business models that improve life for people in vulnerable situations in Mexico and Latin America.",
+   "es": "Modelos de negocio escalables y sostenibles que mejoren la vida de personas en situación vulnerable en México y Latinoamérica.",
+   "src": "https://ivpsm.org.mx/"
+  },
+  "proof": [
+   {
+    "company": "Preventix",
+    "year": "2025",
+    "en": "Anchor investor in its first seed round (June 2025)",
+    "es": "Inversionista ancla en su primera ronda seed (junio de 2025)",
+    "src": "https://www.fundssociety.com/es/noticias/alternativos/el-fondo-impact-ventures-psm-seed-entra-en-la-ronda-semilla-de-la-mexicana-preventix/"
+   }
+  ]
+ },
+ {
+  "name": "Karla Berman",
+  "looks_for": {
+   "en": "Experienced founders who know their industry and their numbers: market size, competition and unit economics.",
+   "es": "Founders con experiencia que conocen su industria y sus números: tamaño de mercado, competencia y economía del negocio.",
+   "src": "https://emprendedor.com/conoce-a-karla-berman-la-nueva-tiburon-de-shark-tank-mexico/"
+  }
+ },
+ {
+  "name": "Maaike Doyer",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://forbes.co/2025/11/10/emprendedores/maaike-doyer-inversionista-de-epic-angels-se-considera-aliada-global-para-emprendedores-colombianos/"
+  },
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://forbes.co/2025/11/10/emprendedores/maaike-doyer-inversionista-de-epic-angels-se-considera-aliada-global-para-emprendedores-colombianos/"
+  },
+  "looks_for": {
+   "en": "Businesses that can grow 10x, led by founders who solve real user needs and pair technical skill with financial vision and a global mindset.",
+   "es": "Negocios que puedan crecer 10x, con founders que resuelven necesidades reales y combinan conocimiento técnico, visión financiera y mentalidad global.",
+   "src": "https://forbes.co/2025/11/10/emprendedores/maaike-doyer-inversionista-de-epic-angels-se-considera-aliada-global-para-emprendedores-colombianos/"
+  }
+ },
+ {
+  "name": "Money Albarrán",
+  "looks_for": {
+   "en": "Realistic, reachable plans, founders who can handle setbacks and stay steady, and a clear problem to solve.",
+   "es": "Planes realistas y alcanzables, founders que aguanten los tropiezos con estabilidad y un problema claro por resolver.",
+   "src": "https://forbes.com.mx/?p=1343180"
+  }
+ },
+ {
+  "name": "Nazca",
+  "website": "https://www.nazca.vc/",
+  "stages": {
+   "en": "Seed to Series B",
+   "es": "De seed a Serie B",
+   "src": "https://www.nazca.vc/connect/pitch"
+  },
+  "sectors": {
+   "en": "Sector-agnostic",
+   "es": "Sin sector específico",
+   "src": "https://www.nazca.vc/venture-capital"
+  },
+  "region": {
+   "en": "Spanish-speaking Latin America",
+   "es": "Latinoamérica hispanohablante",
+   "src": "https://www.nazca.vc/venture-capital"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Pitch page on their website",
+   "es": "Página de pitch en su sitio web",
+   "src": "https://www.nazca.vc/connect/pitch"
+  },
+  "looks_for": {
+   "en": "Founders with deep industry knowledge and a bold vision, building scalable tech companies, ideally with network effects or data advantages.",
+   "es": "Founders con conocimiento profundo de su industria y una visión ambiciosa, que construyen empresas tecnológicas escalables, idealmente con efectos de red o ventajas de datos.",
+   "src": "https://www.nazca.vc/connect/pitch"
+  },
+  "proof": [
+   {
+    "company": "Xepelin",
+    "year": "January 2026",
+    "en": "Led the $20M bridge round",
+    "es": "Lideró la ronda puente de $20M",
+    "src": "https://latamlist.com/xepelin-raises-20m-bridge-round-led-by-nazca-ventures/"
+   },
+   {
+    "company": "VMetrix",
+    "year": "May 2025",
+    "en": "Joined the $3.2M seed round",
+    "es": "Participó en la ronda seed de $3.2M",
+    "src": "https://latamlist.com/vmetrix-raises-3-2m-seed-round/"
+   },
+   {
+    "company": "Prima",
+    "year": "December 2024",
+    "en": "Joined the $23M Series A",
+    "es": "Participó en la Serie A de $23M",
+    "src": "https://latamlist.com/prima-raises-23m-series-a/"
+   },
+   {
+    "company": "Vambe",
+    "year": "December 2024",
+    "en": "Joined the $3.85M round",
+    "es": "Participó en la ronda de $3.85M",
+    "src": "https://latamlist.com/vambe-raises-3-85m-in-a-round-led-by-monashees/"
+   }
+  ]
+ },
+ {
+  "name": "Orchestra HER",
+  "website": "https://www.orchestraher.com/",
+  "region": {
+   "en": "Latin America",
+   "es": "Latinoamérica",
+   "src": "https://www.orchestraher.com/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Apply button in the call for proposals on their website",
+   "es": "Botón para aplicar en la convocatoria de su sitio web",
+   "src": "https://www.orchestraher.com/"
+  },
+  "looks_for": {
+   "en": "Women-led startups in Latin America that already have revenue and want fast growth, ideally after an accelerator or incubator.",
+   "es": "Startups lideradas por mujeres en Latinoamérica que ya facturan y buscan crecer rápido, de preferencia después de pasar por una aceleradora o incubadora.",
+   "src": "https://www.orchestraher.com/"
+  }
+ },
+ {
+  "name": "Rafael Barroso",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://forbes.com.mx/?p=1343477"
+  },
+  "sectors": {
+   "en": "Tech and product startups",
+   "es": "Startups de tecnología y producto",
+   "src": "https://forbes.com.mx/?p=1343477"
+  },
+  "region": {
+   "en": "United States, Latin America, Asia and Europe",
+   "es": "Estados Unidos, Latinoamérica, Asia y Europa",
+   "src": "https://forbes.com.mx/?p=1343477"
+  },
+  "looks_for": {
+   "en": "Builds a relationship first, then looks at how founders make decisions and how well they understand the problem.",
+   "es": "Primero construye una relación; luego mira cómo deciden los founders y qué tan bien entienden el problema.",
+   "src": "https://forbes.com.mx/?p=1343477"
+  }
+ },
+ {
+  "name": "Ricardo Weder",
+  "region": {
+   "en": "Mainly Mexico",
+   "es": "Principalmente México",
+   "src": "https://www.bloomberglinea.com/english/seasoned-entrepreneurs-emerge-as-angel-investors-for-latin-american-startups/"
+  },
+  "looks_for": {
+   "en": "Startups where the investor can add operating experience and understands the problem being solved.",
+   "es": "Startups donde puede aportar experiencia operativa y entiende bien el problema que resuelven.",
+   "src": "https://www.bloomberglinea.com/english/seasoned-entrepreneurs-emerge-as-angel-investors-for-latin-american-startups/"
+  },
+  "proof": [
+   {
+    "company": "Clivi",
+    "year": "June 2023",
+    "en": "Joined the $10M seed round as an angel",
+    "es": "Participó como ángel en la ronda seed de $10M",
+    "src": "https://www.descubre.vc/noticia/clivi-levant-us-10m-en-su-ronda-semilla-2023-06-20"
+   },
+   {
+    "company": "Reworth",
+    "year": "October 2022",
+    "en": "Joined the $2.8M seed round as an angel",
+    "es": "Participó como ángel en la ronda seed de $2.8M",
+    "src": "https://www.descubre.vc/noticia/reworth-ampli-su-ronda-semilla-a-de-us-2-8m-a-us-6-6m-2022-10-17"
+   },
+   {
+    "company": "Cargamos",
+    "year": "September 2021",
+    "en": "Joined the seed round, which reached $11M",
+    "es": "Participó en la ronda seed, que llegó a $11M",
+    "src": "https://www.descubre.vc/noticia/cargamos-levant-us-11m-en-su-ronda-semilla-2021-09-23"
+   }
+  ]
+ },
+ {
+  "name": "Simón Borrero",
+  "proof": [
+   {
+    "company": "Leona Health",
+    "year": "December 2025",
+    "en": "Joined the $14M seed round",
+    "es": "Participó en la ronda seed de $14M",
+    "src": "https://techcrunch.com/2025/12/16/uber-eats-alum-lands-14m-seed-from-a16z-to-fix-whatsapp-chaos-for-latams-doctors"
+   },
+   {
+    "company": "Nauta",
+    "year": "August 2025",
+    "en": "Joined the $7M seed round as an angel",
+    "es": "Participó como ángel en la ronda seed de $7M",
+    "src": "https://theaiinsider.tech/2025/08/28/nauta-raises-7m-to-modernize-global-logistics-with-ai/"
+   },
+   {
+    "company": "Chowdeck",
+    "year": "April 2024",
+    "en": "Joined the $2.5M seed round",
+    "es": "Participó en la ronda seed de $2.5M",
+    "src": "https://techcrunch.com/2024/04/30/chowdeck-hopes-to-scale-notoriously-tough-food-delivery-market"
+   }
+  ]
+ },
+ {
+  "name": "VIWALA",
+  "website": "https://www.viwala.com/",
+  "region": {
+   "en": "Mexico and Latin America",
+   "es": "México y Latinoamérica",
+   "src": "https://www.viwala.com/somos-viwala.html"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Credit application on their website",
+   "es": "Solicitud de crédito en su sitio web",
+   "src": "https://www.viwala.com/productos-viwala.html"
+  },
+  "looks_for": {
+   "en": "Small and midsize businesses willing to add social or environmental impact goals; each goal met lowers the loan cost.",
+   "es": "Pymes dispuestas a sumar metas de impacto social o ambiental; cada meta cumplida baja el costo del crédito.",
+   "src": "https://www.viwala.com/productos-viwala.html"
+  }
+ },
+ {
+  "name": "Women in Ocean Food",
+  "website": "https://www.hatch.blue/programs/women-in-ocean-food-latin-america-caribbean",
+  "sectors": {
+   "en": "Aquaculture, marine biotech, seafood value chains and blue carbon",
+   "es": "Acuicultura, biotecnología marina, cadenas de valor de productos del mar y carbono azul",
+   "src": "https://www.hatch.blue/programs/women-in-ocean-food-latin-america-caribbean"
+  },
+  "check": {
+   "en": "Equity-free program; no investment during the studio",
+   "es": "Programa sin equity; no invierte durante el estudio",
+   "src": "https://www.hatch.blue/programs/women-in-ocean-food-latin-america-caribbean"
+  },
+  "region": {
+   "en": "Latin America and the Caribbean; studio held in La Paz, Mexico",
+   "es": "Latinoamérica y el Caribe; el estudio se hace en La Paz, México",
+   "src": "https://www.hatch.blue/programs/women-in-ocean-food-latin-america-caribbean"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Open applications for each cohort",
+   "es": "Convocatoria abierta para cada generación",
+   "src": "https://www.hatch.blue/programs/women-in-ocean-food-latin-america-caribbean"
+  },
+  "looks_for": {
+   "en": "Blue economy teams led, founded or co-founded by women, or where women make the real decisions; two co-founders attending is preferred.",
+   "es": "Equipos de la economía azul liderados, fundados o cofundados por mujeres, o donde ellas toman las decisiones; se prefiere que asistan dos personas del equipo fundador.",
+   "src": "https://www.hatch.blue/programs/women-in-ocean-food-latin-america-caribbean"
+  }
+ },
+ {
+  "name": "iThink VC",
+  "website": "https://www.ithink.vc/",
+  "stages": {
+   "en": "Pre-seed and seed",
+   "es": "Pre-seed y seed",
+   "src": "https://www.ithink.vc/"
+  },
+  "sectors": {
+   "en": "Sector-agnostic",
+   "es": "Sin sector específico",
+   "src": "https://www.ithink.vc/"
+  },
+  "check": {
+   "en": "$200K–$500K checks",
+   "es": "Cheques de $200K–$500K",
+   "src": "https://www.ithink.vc/"
+  },
+  "region": {
+   "en": "Latin America, with a focus on Paraguay, Peru, Ecuador, Bolivia and Uruguay",
+   "es": "Latinoamérica, con foco en Paraguay, Perú, Ecuador, Bolivia y Uruguay",
+   "src": "https://www.ithink.vc/"
+  },
+  "reach": {
+   "mode": "cold",
+   "en": "Application page on their website",
+   "es": "Página para aplicar en su sitio web",
+   "src": "https://www.ithink.vc/apply"
+  },
+  "looks_for": {
+   "en": "Exceptional companies using technology to solve Latin America's structural problems.",
+   "es": "Empresas excepcionales que usan tecnología para resolver problemas estructurales de Latinoamérica.",
+   "src": "https://www.ithink.vc/"
+  },
+  "proof": [
+   {
+    "company": "Ainwater",
+    "year": "November 2026",
+    "en": "Led the $1.34M round",
+    "es": "Lideró la ronda de $1.34M",
+    "src": "https://latamlist.com/chilean-startup-ainwater-raises-1-34m-to-expand-in-brazil/"
+   },
+   {
+    "company": "ReForest Latam",
+    "year": "October 2025",
+    "en": "Led the $1M pre-seed round",
+    "es": "Lideró la ronda pre-seed de $1M",
+    "src": "https://latamlist.com/reforest-latam-raises-1m-pre-seed-round/"
+   },
+   {
+    "company": "Yavendió",
+    "year": "February 2025",
+    "en": "Co-led the $850K pre-seed round",
+    "es": "Colideró la ronda pre-seed de $850K",
+    "src": "https://latamlist.com/yavendio-raises-850k-pre-seed-round/"
+   },
+   {
+    "company": "Xeptiva",
+    "year": "October 2024",
+    "en": "Joined the $2.5M seed round",
+    "es": "Participó en la ronda seed de $2.5M",
+    "src": "https://latamlist.com/biotech-xeptiva-raises-2-5m-to-develop-veterinary-vaccines/"
+   }
+  ]
+ },
+ {
+  "name": "Ataria Ventures",
+  "website": "https://www.atariavc.com/",
+  "stages": {
+   "en": "Early stage",
+   "es": "Etapa temprana",
+   "src": "https://www.compasslist.com/investors/Ataria"
+  },
+  "sectors": {
+   "en": "AI, agritech, foodtech and health",
+   "es": "AI, agritech, foodtech y salud",
+   "src": "https://www.compasslist.com/investors/Ataria"
+  },
+  "region": {
+   "en": "Startups in Israel and Silicon Valley, for Latin American investors",
+   "es": "Startups de Israel y Silicon Valley, para inversionistas latinoamericanos",
+   "src": "https://www.compasslist.com/investors/Ataria"
+  },
+  "looks_for": {
+   "en": "New products, and also new business models.",
+   "es": "Nuevos productos y también nuevos modelos de negocio.",
+   "src": "https://www.atariavc.com/"
+  }
+ },
+ {
+  "name": "COFIDE Launchpad",
+  "website": "https://www.cofide.com.pe/",
+  "check": {
+   "en": "Does not invest; prepares startups to raise and connects them with investors",
+   "es": "No invierte; prepara a las startups para levantar capital y las conecta con inversionistas",
+   "src": "https://www.revistaeconomia.com/cofide-launchpad-culmina-su-primera-edicion-tras-conectar-a-21-startups-con-el-ecosistema-de-inversion/"
+  },
+  "region": {
+   "en": "Peru, including startups from regions like Piura and Arequipa",
+   "es": "Perú, incluidas startups de regiones como Piura y Arequipa",
+   "src": "https://www.revistaeconomia.com/cofide-launchpad-culmina-su-primera-edicion-tras-conectar-a-21-startups-con-el-ecosistema-de-inversion/"
+  }
+ },
+ {
+  "name": "Enzo Cavalie",
+  "proof": [
+   {
+    "company": "Lara AI",
+    "year": "October 2022",
+    "en": "Joined the $1.1M seed round as an angel",
+    "es": "Participó como ángel en la ronda seed de $1.1M",
+    "src": "https://www.descubre.vc/noticia/lara-ai-levant-us-1-1m-en-su-ronda-semilla-2022-10-24"
+   }
+  ]
+ }
+]

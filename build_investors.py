@@ -29,6 +29,10 @@ WOMEN = set(json.loads(re.search(r"const WOMEN=new Set\((\[.*?\])\)", INDEX).gro
 FSLUG = json.loads(re.search(r"window\.FSLUG=(\{.*?\});", (ROOT / "founders-slugs.js").read_text()).group(1))
 load = lambda f: json.loads((ROOT / f).read_text()) if (ROOT / f).exists() else {}
 FLI, FWEB, PLI = load("fund-linkedin.json"), load("fund-websites.json"), load("people-linkedin.json")
+# Researched profile facts (2026-12-13, Angie: what they invest in, proof with dates, how to reach them).
+# investor name -> {website, stages, sectors, check, region, proof[], reach, looks_for}; every fact has en, es and its source URL.
+PROF = {p["name"]: p for p in (load("investor-profiles.json") or [])}
+REACH = {"cold": "Cold pitches welcome", "warm": "Warm intro preferred", "both": "Warm intro or cold pitch"}
 e = lambda s: html.escape(str(s), quote=True)
 
 GENERAL = [
@@ -112,7 +116,7 @@ def stages(n):
 def lede(i):
     typ = CAT.get(i["t"], "Investor")
     where = "investing across Latin America from several regions" if i["k"] == "Global" else f"in {the(i['k'])}"
-    st = stages(i["n"])
+    st = [] if (PROF.get(i["n"]) or {}).get("stages") else stages(i["n"])  # a sourced stage shows below; don't repeat the map's older tag
     s = f"{typ} {where}"
     if st:
         low = [x[0].lower() + x[1:] for x in st]
@@ -130,7 +134,8 @@ def page(i):
     typ = CAT.get(i["t"], "Investor")
     people, backed, notes = split_people(n)
     leads = LEADS.get(n, [])
-    web = FWEB.get(n)
+    pr = PROF.get(n, {})
+    web = pr.get("website") or FWEB.get(n)  # research confirmed it against the name and country; some older links were parked or moved
     li = FLI.get(n)
     li_url = li or li_search(n, "companies")
     url = f"{BASE}investors/{i['slug']}/"
@@ -142,7 +147,50 @@ def page(i):
         m = re.match(r"(.+?) \((.+)\)", x["f"])
         if m and m.group(1) not in [f[0] for f in fl]:
             fl.append((m.group(1), m.group(2)))
-    real = sum(map(bool, [web, FLI.get(n), people, leads, fl, notes, st, terms]))
+    # numbered sources: one number per URL, in order of first use on the page
+    srcs = {}
+
+    def fn(u):
+        if not u:
+            return ""
+        k = srcs.setdefault(u, len(srcs) + 1)
+        return f'<a class="fn" href="#src-{k}" aria-label="Source {k}">{k}</a>'
+
+    def fact(key):
+        x = pr.get(key)
+        return (x["en"], x.get("src")) if isinstance(x, dict) and x.get("en") else (None, None)
+
+    invest = []
+    v, u = fact("stages")
+    if v:
+        invest.append(("Stage", v, u))
+    elif st:
+        invest.append(("Stage", ", ".join(st), None))
+    v, u = fact("sectors")
+    if v:
+        invest.append(("Sectors", v, u))
+    v, u = fact("check")
+    if v:
+        invest.append(("Check size", v, u))
+    elif terms:
+        invest.append(("Check size", terms.replace("Check ", "", 1) + " (self-reported)", None))
+    v, u = fact("region")
+    if v:
+        invest.append(("Region", v, u))
+    proof = [x for x in (pr.get("proof") or []) if x.get("company") and x.get("year") and x.get("en") and x.get("src")]
+    reach = []
+    rc = pr.get("reach")
+    if isinstance(rc, dict) and rc.get("mode") in REACH and rc.get("en"):
+        reach.append(("Pitch", REACH[rc["mode"]], rc["en"], rc.get("src")))
+    v, u = fact("looks_for")
+    if v:
+        reach.append(("What they look for", None, v, u))
+    invest_html = "".join(f'<li><b>{e(a)}</b><span>{e(b)}{fn(c)}</span></li>' for a, b, c in invest)
+    proof_html = "".join(f'<li><b>{e(x["company"])}</b><span class="when">{e(x["year"])}</span><span>{e(x["en"])}{fn(x["src"])}</span></li>' for x in proof)
+    reach_html = "".join(f'<li><b>{e(a)}</b>{f"<span>{e(m)}</span>" if m else ""}<span>{e(b)}{fn(c)}</span></li>' for a, m, b, c in reach)
+    src_html = "".join(f'<li id="src-{k}"><a href="{e(u)}" rel="noopener" target="_blank">{e(re.sub(r"^https?://(www\.)?", "", u).rstrip("/")[:90])}</a></li>' for u, k in srcs.items())
+
+    real = sum(map(bool, [web, FLI.get(n), people, leads, fl, notes, st, terms])) + sum(1 for x in invest if x[2]) + len(proof) + len(reach)  # researched facts only; map stage and terms are counted above
     thin = bool(NOINDEX_THIN) and real < 3 and not fl
     if thin:
         THIN.add(i["slug"])
@@ -163,10 +211,6 @@ def page(i):
         ld["member"] = [{"@type": "Person", "name": p, **({"jobTitle": r} if r else {}), **({"sameAs": [person_li(n, p)]} if person_li(n, p) else {})} for p, r in people]
     wf = women and "women" not in typ.lower()  # a type like "Women-focused VC" already says it once
     facts = [("Type", typ + (" · women-focused" if wf and i["t"] != "GL" else "")), ("Based in", "Several regions, invests in Latin America" if k == "Global" else k)]
-    if st:
-        facts.append(("Stages", ", ".join(st)))
-    if terms:
-        facts.append(("Terms", terms + " (self-reported)"))
     glance = (f"Backed {len(fl)} female founder{'s' if len(fl) != 1 else ''} on the map." if fl else
               f"{'Women-focused ' + typ.lower() if wf else typ}, {'investing across the region' if k == 'Global' else 'based in ' + the(k)}.")
     ppl = "".join(
@@ -215,6 +259,9 @@ def page(i):
   </div>
  </div>
 </section>
+{f'<section class="section tight"><div class="container"><h2 class="fp-h2">What they invest in</h2><ul class="fp-facts">{invest_html}</ul></div></section>' if invest_html else ''}
+{f'<section class="section tight"><div class="container"><h2 class="fp-h2">Proof: companies it invested in</h2><ul class="fp-facts">{proof_html}</ul></div></section>' if proof_html else ''}
+{f'<section class="section tight"><div class="container"><h2 class="fp-h2">How to reach them</h2><ul class="fp-facts">{reach_html}</ul></div></section>' if reach_html else ''}
 {f'<section class="section tight"><div class="container"><h2 class="fp-h2">People at {e(n)}</h2><ul class="fp-peers">{ppl}</ul></div></section>' if ppl else ''}
 {f'<section class="section tight"><div class="container"><h2 class="fp-h2">Partners who backed female founders</h2><ul class="fp-peers">{led}</ul></div></section>' if led else ''}
 {f'<section class="section tight"><div class="container"><h2 class="fp-h2">Female founders it backed</h2><ul class="fp-peers">{fnd}</ul></div></section>' if fnd else ''}
@@ -223,6 +270,7 @@ def page(i):
  <div class="container">
   <h2 class="fp-h2">More investors {'investing across the region' if k == 'Global' else 'in ' + e(k)}</h2>
   <ul class="fp-peers">{"".join(f'<li><a href="../{j["slug"]}/">{e(j["n"])}</a><span>{e(CAT.get(j["t"], ""))}</span></li>' for j in peers)}</ul>
+  {f'<h2 class="fp-h2">Sources</h2><ol class="fp-sources">{src_html}</ol>' if src_html else ''}
   <p class="src-note">Listed from {", ".join(f'<a href="{e(u)}" rel="noopener">{e(s)}</a>' if u else e(s) for s, u in GENERAL)} and Angelica Carrillo’s research. Website and LinkedIn links are added only once verified. Work here, or see a correction? Message Angelica Carrillo on <a href="https://www.linkedin.com/in/iangie" rel="noopener">LinkedIn</a>.</p>
  </div>
 </section>
@@ -263,7 +311,7 @@ idx = f"""<!doctype html>
 <p class="lead">VC funds, angels, accelerators, corporate VCs and prizes, grouped by where they are based. Each name opens its page, with the people there, its website and the female founders it backed.</p>
 <label class="sr" for="q" style="position:absolute;left:-9999px">Search investors</label>
 <input id="q" class="inv-search" type="search" placeholder="Search a fund, angel group or prize" autocomplete="off">
-{"".join(f'<div class="ig"><h2 class="fp-h2">{e("Global players investing in LATAM" if c == "Global" else c)} · {len(groups[c])}</h2><ul class="fp-peers">' + "".join(f'<li data-n="{e(j["n"].lower())}"><a href="{j["slug"]}/">{e(j["n"])}</a><span>{e(CAT.get(j["t"], ""))}</span></li>' for j in sorted(groups[c], key=lambda j: j["n"].lower())) + "</ul></div>" for c in order)}
+{"".join(f'<div class="ig" id="{slugify(c)}"><h2 class="fp-h2">{e("Global players investing in LATAM" if c == "Global" else c)} · {len(groups[c])}</h2><ul class="fp-peers">' + "".join(f'<li data-n="{e(j["n"].lower())}"><a href="{j["slug"]}/">{e(j["n"])}</a><span>{e(CAT.get(j["t"], ""))}</span></li>' for j in sorted(groups[c], key=lambda j: j["n"].lower())) + "</ul></div>" for c in order)}
 </div></section></main>
 {FOOT("../")}
 <script>document.getElementById("q").addEventListener("input",function(){{var q=this.value.trim().toLowerCase();document.querySelectorAll(".ig").forEach(function(g){{var any=0;g.querySelectorAll("li").forEach(function(li){{var ok=!q||li.dataset.n.indexOf(q)>-1;li.style.display=ok?"":"none";any+=ok}});g.style.display=any?"":"none"}})}});</script>
