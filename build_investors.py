@@ -59,6 +59,7 @@ ISLUG = {i["n"]: i["slug"] for i in inv}
 
 PART = {"de", "da", "do", "dos", "das", "del", "la", "los", "las", "van", "von", "der", "y", "e", "di", "le"}
 SKIP = re.compile(r"^(Backed:|LAVCA|Harlem|Open|No |No-|Idea|Pre|Seed|Series|\$|Check|Leads|Up to|Equity|Grant|Prize|Programs?|Applications?|Up )")
+low = lambda t: " ".join(w if w.isupper() else w.lower() for w in t.split())  # "VC fund" stays "VC fund", "Corporate VC" -> "corporate VC"
 norm = lambda s: re.sub(r"[^a-z]", "", unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower())
 
 
@@ -195,12 +196,12 @@ def page(i):
     if thin:
         THIN.add(i["slug"])
     title = f"{n}: {typ}{'' if k == 'Global' else ' in ' + the(k)} | Female Founders Map"
-    bits = []
+    bits = ["what it invests in"] if any(x[2] for x in invest) or proof else []  # researched facts first (investor-profiles.json)
     if people:
         bits.append("who works there")
     if fl:
         bits.append(f"the female founders it backed")
-    meta = f"{n} is a {typ.lower()}{' investing in Latin America' if k == 'Global' else ' in ' + the(k)}. See {', '.join(bits + ['its website and LinkedIn']) if bits else 'its website and LinkedIn'}, on the Female Founders Map."
+    meta = f"{n} is a {low(typ)}{' investing in Latin America' if k == 'Global' else ' in ' + the(k)}. See {', '.join(bits + ['its website and LinkedIn']) if bits else 'its website and LinkedIn'}, on the Female Founders Map."
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": n, "description": lede(i), "url": web or url,
           "mainEntityOfPage": url}
     if li:
@@ -212,7 +213,7 @@ def page(i):
     wf = women and "women" not in typ.lower()  # a type like "Women-focused VC" already says it once
     facts = [("Type", typ + (" · women-focused" if wf and i["t"] != "GL" else "")), ("Based in", "Several regions, invests in Latin America" if k == "Global" else k)]
     glance = (f"Backed {len(fl)} female founder{'s' if len(fl) != 1 else ''} on the map." if fl else
-              f"{'Women-focused ' + typ.lower() if wf else typ}, {'investing across the region' if k == 'Global' else 'based in ' + the(k)}.")
+              f"{'Women-focused ' + low(typ) if wf else typ}, {'investing across the region' if k == 'Global' else 'based in ' + the(k)}.")
     ppl = "".join(
         f'<li><a href="{e(person_li(n, p) or li_search(p + " " + n))}" rel="noopener" target="_blank">{e(p)}</a><span>{" · ".join(x for x in [e(r), "LinkedIn profile" if person_li(n, p) else "find on LinkedIn"] if x)}</span></li>'
         for p, r in people)
