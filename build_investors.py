@@ -38,6 +38,7 @@ e = lambda s: html.escape(str(s), quote=True)
 GENERAL = [
     ("Aurora’s 100-VC list", "https://www.auroratechaward.com/vc-list"),
     ("LAVCA’s Top & Emerging Women Investors in Latin America", "https://www.lavca.org/"),
+    ("descubre.vc’s directory of Latin American funds", "https://www.descubre.vc/fondos?origen=latam"),
     ("public funding announcements", None),
 ]
 
@@ -49,12 +50,12 @@ def slugify(name):
 
 inv, used = [], set()
 for row in D:
-    n, t, k = row[0], row[1], row[2]
+    n, t, ks = row[0], row[1], row[2].split(";")  # several countries when a fund has several hubs (Angie, 2026-12-15); the first is the main one
     slug = slugify(n) or "investor"
     while slug in used:
         slug += "-2"
     used.add(slug)
-    inv.append({"n": n, "t": t, "k": k, "slug": slug})
+    inv.append({"n": n, "t": t, "k": ks[0], "ks": ks, "slug": slug})
 ISLUG = {i["n"]: i["slug"] for i in inv}
 
 PART = {"de", "da", "do", "dos", "das", "del", "la", "los", "las", "van", "von", "der", "y", "e", "di", "le"}
@@ -107,7 +108,13 @@ def li_search(q, kind="people"):
 
 
 def the(k):
-    return "the United States" if k == "United States" else k
+    return "the " + k if k in ("United States", "Cayman Islands") else k
+
+
+def where(ks, art=True):
+    """'Mexico', or 'Mexico and the United States', or 'Argentina, Brazil, Mexico and Chile'."""
+    w = [the(k) if art else k for k in ks]
+    return w[0] if len(w) == 1 else ", ".join(w[:-1]) + " and " + w[-1]
 
 
 def stages(n):
@@ -116,9 +123,9 @@ def stages(n):
 
 def lede(i):
     typ = CAT.get(i["t"], "Investor")
-    where = "investing across Latin America from several regions" if i["k"] == "Global" else f"in {the(i['k'])}"
+    where_ = "investing across Latin America from several regions" if i["k"] == "Global" else f"in {where(i['ks'])}"
     st = [] if (PROF.get(i["n"]) or {}).get("stages") else stages(i["n"])  # a sourced stage shows below; don't repeat the map's older tag
-    s = f"{typ} {where}"
+    s = f"{typ} {where_}"
     if st:
         low = [x[0].lower() + x[1:] for x in st]
         s += ", backing " + (", ".join(low[:-1]) + " and " + low[-1] if len(low) > 1 else low[0]) + " rounds"
@@ -131,7 +138,7 @@ FOOT = lambda up: f"""<footer class="footer"><div class="container"><div><p clas
 
 
 def page(i):
-    n, k = i["n"], i["k"]
+    n, k, ks = i["n"], i["k"], i["ks"]
     typ = CAT.get(i["t"], "Investor")
     people, backed, notes = split_people(n)
     leads = LEADS.get(n, [])
@@ -179,6 +186,7 @@ def page(i):
     if v:
         invest.append(("Region", v, u))
     proof = [x for x in (pr.get("proof") or []) if x.get("company") and x.get("year") and x.get("en") and x.get("src")]
+    tr = pr.get("track") if isinstance(pr.get("track"), dict) and pr["track"].get("en") and pr["track"].get("src") else None  # descubre.vc counts and two portfolio names (2026-12-15)
     reach = []
     rc = pr.get("reach")
     if isinstance(rc, dict) and rc.get("mode") in REACH and rc.get("en"):
@@ -187,33 +195,36 @@ def page(i):
     if v:
         reach.append(("What they look for", None, v, u))
     invest_html = "".join(f'<li><b>{e(a)}</b><span>{e(b)}{fn(c)}</span></li>' for a, b, c in invest)
-    proof_html = "".join(f'<li><b>{e(x["company"])}</b><span class="when">{e(x["year"])}</span><span>{e(x["en"])}{fn(x["src"])}</span></li>' for x in proof)
+    proof_html = (f'<li><b>Track record</b><span>{e(tr["en"])}{fn(tr["src"])}</span></li>' if tr else "") + "".join(
+        f'<li><b>{e(x["company"])}</b><span class="when">{e(x["year"])}</span><span>{e(x["en"])}{fn(x["src"])}</span></li>' for x in proof)
     reach_html = "".join(f'<li><b>{e(a)}</b>{f"<span>{e(m)}</span>" if m else ""}<span>{e(b)}{fn(c)}</span></li>' for a, m, b, c in reach)
     src_html = "".join(f'<li id="src-{k}"><a href="{e(u)}" rel="noopener" target="_blank">{e(re.sub(r"^https?://(www\.)?", "", u).rstrip("/")[:90])}</a></li>' for u, k in srcs.items())
 
-    real = sum(map(bool, [web, FLI.get(n), people, leads, fl, notes, st, terms])) + sum(1 for x in invest if x[2]) + len(proof) + len(reach)  # researched facts only; map stage and terms are counted above
+    real = sum(map(bool, [web, FLI.get(n), people, leads, fl, notes, st, terms])) + sum(1 for x in invest if x[2]) + len(proof) + bool(tr) + len(reach)  # researched facts only; map stage and terms are counted above
     thin = bool(NOINDEX_THIN) and real < 3 and not fl
     if thin:
         THIN.add(i["slug"])
-    title = f"{n}: {typ}{'' if k == 'Global' else ' in ' + the(k)} | Female Founders Map"
-    bits = ["what it invests in"] if any(x[2] for x in invest) or proof else []  # researched facts first (investor-profiles.json)
+    title = f"{n}: {typ}{'' if k == 'Global' else ' in ' + where(ks)} | Female Founders Map"
+    bits = ["what it invests in"] if any(x[2] for x in invest) or proof or tr else []  # researched facts first (investor-profiles.json)
     if people:
         bits.append("who works there")
     if fl:
         bits.append(f"the female founders it backed")
-    meta = f"{n} is a {low(typ)}{' investing in Latin America' if k == 'Global' else ' in ' + the(k)}. See {', '.join(bits + ['its website and LinkedIn']) if bits else 'its website and LinkedIn'}, on the Female Founders Map."
+    meta = f"{n} is a {low(typ)}{' investing in Latin America' if k == 'Global' else ' in ' + where(ks)}. See {', '.join(bits + ['its website and LinkedIn']) if bits else 'its website and LinkedIn'}, on the Female Founders Map."
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": n, "description": lede(i), "url": web or url,
           "mainEntityOfPage": url}
+    if tr and tr.get("founded"):
+        ld["foundingDate"] = tr["founded"]
     if li:
         ld["sameAs"] = [li]
     if k not in ("Global",):
-        ld["location"] = {"@type": "Place", "name": k}
+        ld["location"] = {"@type": "Place", "name": k} if len(ks) == 1 else [{"@type": "Place", "name": x} for x in ks]
     if people:
         ld["member"] = [{"@type": "Person", "name": p, **({"jobTitle": r} if r else {}), **({"sameAs": [person_li(n, p)]} if person_li(n, p) else {})} for p, r in people]
     wf = women and "women" not in typ.lower()  # a type like "Women-focused VC" already says it once
-    facts = [("Type", typ + (" · women-focused" if wf and i["t"] != "GL" else "")), ("Based in", "Several regions, invests in Latin America" if k == "Global" else k)]
+    facts = [("Type", typ + (" · women-focused" if wf and i["t"] != "GL" else "")), ("Based in", "Several regions, invests in Latin America" if k == "Global" else ", ".join(ks))]
     glance = (f"Backed {len(fl)} female founder{'s' if len(fl) != 1 else ''} on the map." if fl else
-              f"{'Women-focused ' + low(typ) if wf else typ}, {'investing across the region' if k == 'Global' else 'based in ' + the(k)}.")
+              f"{'Women-focused ' + low(typ) if wf else typ}, {'investing across the region' if k == 'Global' else 'based in ' + where(ks)}.")
     ppl = "".join(
         f'<li><a href="{e(person_li(n, p) or li_search(p + " " + n))}" rel="noopener" target="_blank">{e(p)}</a><span>{" · ".join(x for x in [e(r), "LinkedIn profile" if person_li(n, p) else "find on LinkedIn"] if x)}</span></li>'
         for p, r in people)
@@ -222,7 +233,7 @@ def page(i):
         for x in leads)
     fnd = "".join(
         f'<li>{f"<a href=\"../../founders/{FSLUG[f]}/\">{e(f)}</a>" if f in FSLUG else e(f)}<span>{e(c)}</span></li>' for f, c in fl)
-    peers = [j for j in inv if j["k"] == k and j is not i][:10]
+    peers = [j for j in inv if k in j["ks"] and j is not i][:10]  # "More investors in" the main country
     body = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -231,7 +242,7 @@ def page(i):
 <title>{e(title)}</title>
 <meta name="description" content="{e(meta)}">
 <link rel="canonical" href="{e(url)}">
-{'<meta name="robots" content="noindex, follow">' + chr(10) if thin else ''}<meta property="og:title" content="{e(n)}: {e(typ)}{'' if k == 'Global' else ' in ' + e(k)}">
+{'<meta name="robots" content="noindex, follow">' + chr(10) if thin else ''}<meta property="og:title" content="{e(n)}: {e(typ)}{'' if k == 'Global' else ' in ' + e(where(ks, art=False))}">
 <meta property="og:description" content="{e(meta)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{e(url)}">
@@ -249,7 +260,7 @@ def page(i):
 <section class="page-hero fp-hero">
  <div class="container">
   <div>
-   <p class="eyebrow-task">{e(typ)} · {e('Global' if k == 'Global' else k)}</p>
+   <p class="eyebrow-task">{e(typ)} · {e('Global' if k == 'Global' else ', '.join(ks))}</p>
    <h1>{e(n)}</h1>
    <p class="lead">{e(lede(i))}</p>
    <div class="actions">{f'<a class="btn" href="{e(web)}" rel="noopener" target="_blank">Visit the website</a>' if web else ''}<a class="btn{' btn-alt' if web else ''}" href="{e(li_url)}" rel="noopener" target="_blank">{'LinkedIn page' if li else 'Find on LinkedIn'}</a><a class="textlink" href="../../">See it on the map</a></div>
@@ -291,7 +302,8 @@ for i in inv:
 
 groups = {}
 for i in inv:
-    groups.setdefault(i["k"], []).append(i)
+    for c in i["ks"]:  # listed under each country it is based in
+        groups.setdefault(c, []).append(i)
 order = sorted(groups, key=lambda c: (c == "Global", -len(groups[c]), c))
 idx = f"""<!doctype html>
 <html lang="en">

@@ -81,7 +81,13 @@
     "es": "Reinvirtió en la ronda seed de $12M en agosto de 2024, tras liderar la pre-seed",
     "src": "https://www.drapercygnus.vc/blog/splight-raises-12m-seed-round"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2017. 29 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Lemon Cash and Egg Cooperation.",
+   "es": "Año de fundación: 2017. 29 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Lemon Cash y Egg Cooperation.",
+   "src": "https://www.descubre.vc/draper-cygnus",
+   "founded": "2017"
+  }
  },
  {
   "name": "Marcos Galperin",
@@ -145,7 +151,13 @@
     "es": "Co-lideró la ronda pre-Serie A de $1M en julio de 2023",
     "src": "https://latamlist.com/nutri-co-raises-1m-pre-series-a-round/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2020. 25 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Talently and Lara.",
+   "es": "Año de fundación: 2020. 25 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Talently y Lara.",
+   "src": "https://www.descubre.vc/mrpink",
+   "founded": "2020"
+  }
  },
  {
   "name": "Newtopia VC",
@@ -193,7 +205,13 @@
     "es": "Participó en la ronda pre-seed de $2M en abril de 2024",
     "src": "https://latamlist.com/inner-ai-raises-2m-and-launches-ai-platform/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2021. 66 investments as of December 2026, 7 of them in the last 18 months. Portfolio includes Yuno and Kigüi.",
+   "es": "Año de fundación: 2021. 66 inversiones a diciembre de 2026, 7 en los últimos 18 meses. Su portafolio incluye Yuno y Kigüi.",
+   "src": "https://www.descubre.vc/newtopia",
+   "founded": "2021"
+  }
  },
  {
   "name": "SF500",
@@ -371,7 +389,13 @@
     "es": "Lideró la ronda pre-seed de R$10M",
     "src": "https://startups.com.br/negocios/venture-capital/canary-lanca-novo-fundo-de-us-150m-para-early-stage/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2017. 33 investments as of December 2026, 20 of them in the last 18 months. Portfolio includes Plenna and Cobre.",
+   "es": "Año de fundación: 2017. 33 inversiones a diciembre de 2026, 20 en los últimos 18 meses. Su portafolio incluye Plenna y Cobre.",
+   "src": "https://www.descubre.vc/canary",
+   "founded": "2017"
+  }
  },
  {
   "name": "Caravela Capital",
@@ -415,7 +439,13 @@
     "es": "Lideró la ronda de $2M en agosto de 2020",
     "src": "https://monitormercantil.com.br/fundo-lidera-investimentos-de-us-2-milhoes-na-mottu/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2019. 9 investments as of December 2026, 5 of them in the last 18 months. Portfolio includes OneCarNow and Aviva.",
+   "es": "Año de fundación: 2019. 9 inversiones a diciembre de 2026, 5 en los últimos 18 meses. Su portafolio incluye OneCarNow y Aviva.",
+   "src": "https://www.descubre.vc/caravela-capital",
+   "founded": "2019"
+  }
  },
  {
   "name": "Darwin Startups",
@@ -496,7 +526,12 @@
     "es": "Invirtió en 2023 (ronda no indicada)",
     "src": "https://domo.vc/"
    }
-  ]
+  ],
+  "track": {
+   "en": "104 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Turbi and Dinie.",
+   "es": "104 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Turbi y Dinie.",
+   "src": "https://www.descubre.vc/domovc"
+  }
  },
  {
   "name": "E3 Negócios",
@@ -774,7 +809,13 @@
     "es": "Lideró la Serie A de R$10M",
     "src": "https://startups.com.br/negocios/rodada-de-investimento/em-serie-a-data-rudder-levanta-r-10-mi-com-l4-da-b3-e-btg/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2023. 2 investments as of December 2026, all in the last 18 months. Portfolio includes Trii and Certta.",
+   "es": "Año de fundación: 2023. 2 inversiones a diciembre de 2026, todas en los últimos 18 meses. Su portafolio incluye Trii y Certta.",
+   "src": "https://www.descubre.vc/l4",
+   "founded": "2023"
+  }
  },
  {
   "name": "Latitud",
@@ -825,7 +866,13 @@
     "es": "Participó en la ronda seed de $13M",
     "src": "https://latamlist.com/tag/latitud/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2020. 106 investments as of December 2026, 7 of them in the last 18 months. Portfolio includes Pomelo and Xepelin.",
+   "es": "Año de fundación: 2020. 106 inversiones a diciembre de 2026, 7 en los últimos 18 meses. Su portafolio incluye Pomelo y Xepelin.",
+   "src": "https://www.descubre.vc/latitud",
+   "founded": "2020"
+  }
  },
  {
   "name": "MAYA Capital",
@@ -884,7 +931,13 @@
     "es": "Lideró la ronda seed de $8.9M",
     "src": "https://startups.com.br/negocios/rodada-de-investimento/jota-capta-us-89m-para-levar-banco-no-whatsapp-a-pmes/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2018. 10 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Nuvocargo and Finkargo.",
+   "es": "Año de fundación: 2018. 10 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Nuvocargo y Finkargo.",
+   "src": "https://www.descubre.vc/maya-capital",
+   "founded": "2018"
+  }
  },
  {
   "name": "Mindset Ventures",
@@ -965,7 +1018,13 @@
     "es": "Participó en la ronda de $20M",
     "src": "https://www.bloomberglinea.com.br/startups/rivio-atrai-positive-ventures-para-melhorar-a-gestao-de-hospitais-com-uso-de-ia/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2005. 43 investments as of December 2026, 14 of them in the last 18 months. Portfolio includes Rappi and Clara.",
+   "es": "Año de fundación: 2005. 43 inversiones a diciembre de 2026, 14 en los últimos 18 meses. Su portafolio incluye Rappi y Clara.",
+   "src": "https://www.descubre.vc/monashees",
+   "founded": "2005"
+  }
  },
  {
   "name": "Norte Ventures",
@@ -1019,7 +1078,13 @@
     "es": "Participó en la ronda seed de $8.9M",
     "src": "https://startups.com.br/negocios/rodada-de-investimento/jota-capta-us-89m-para-levar-banco-no-whatsapp-a-pmes/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2020. 14 investments as of December 2026, 10 of them in the last 18 months. Portfolio includes Tractian and Palomma.",
+   "es": "Año de fundación: 2020. 14 inversiones a diciembre de 2026, 10 en los últimos 18 meses. Su portafolio incluye Tractian y Palomma.",
+   "src": "https://www.descubre.vc/norte-ventures",
+   "founded": "2020"
+  }
  },
  {
   "name": "ONEVC",
@@ -1078,7 +1143,13 @@
     "es": "Invirtió en su ronda de R$35M",
     "src": "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2017. 34 investments as of December 2026, 6 of them in the last 18 months. Portfolio includes Rappi and Yuno.",
+   "es": "Año de fundación: 2017. 34 inversiones a diciembre de 2026, 6 en los últimos 18 meses. Su portafolio incluye Rappi y Yuno.",
+   "src": "https://www.descubre.vc/one-vc",
+   "founded": "2017"
+  }
  },
  {
   "name": "Positive Ventures",
@@ -1123,7 +1194,13 @@
     "es": "Participó en la ronda pre-seed, la primera inversión de su segundo fondo",
     "src": "https://neofeed.com.br/startups/teto-solar-ruuf-e-o-1o-aporte-de-novo-fundo-da-positive-ventures/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2016. 3 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Yuna and Praso.",
+   "es": "Año de fundación: 2016. 3 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Yuna y Praso.",
+   "src": "https://www.descubre.vc/positive-ventures",
+   "founded": "2016"
+  }
  },
  {
   "name": "Romero Rodrigues",
@@ -1196,7 +1273,12 @@
     "es": "Colideró la ronda pre-Serie A",
     "src": "https://braziljournal.com/jusfy-avaliada-em-r-180-milhoes-em-rodada-liderada-pela-saasholic"
    }
-  ]
+  ],
+  "track": {
+   "en": "2 investments as of December 2026, all in the last 18 months. Portfolio includes Jusfy and OZAV.",
+   "es": "2 inversiones a diciembre de 2026, todas en los últimos 18 meses. Su portafolio incluye Jusfy y OZAV.",
+   "src": "https://www.descubre.vc/saasholic"
+  }
  },
  {
   "name": "SP Ventures",
@@ -1247,7 +1329,13 @@
     "es": "Lideró la ronda seed de $2.6M",
     "src": "https://www.theagribiz.com/agtechs/venture-capital/sp-ventures-lidera-rodada-na-mexicana-blooms-a-fintech-dos-hortifrutis/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2007. 27 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Verqor and Celes.",
+   "es": "Año de fundación: 2007. 27 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Verqor y Celes.",
+   "src": "https://www.descubre.vc/sp-ventures",
+   "founded": "2007"
+  }
  },
  {
   "name": "Triaxis Capital",
@@ -1319,7 +1407,13 @@
     "es": "Lideró la ronda seed de $3M",
     "src": "https://startupi.com.br/tipspace-levanta-us-3-milhoes/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2022. 8 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Simetrik and Plerk.",
+   "es": "Año de fundación: 2022. 8 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Simetrik y Plerk.",
+   "src": "https://www.descubre.vc/upload-ventures",
+   "founded": "2022"
+  }
  },
  {
   "name": "Vox Capital",
@@ -1363,7 +1457,12 @@
     "es": "Invirtió en la ronda seed de R$10.8M, la primera inversión de su cuarto fondo",
     "src": "https://startups.com.br/negocios/agtech/vox-aporta-r-108m-em-agtech-que-une-laser-e-ia-para-analisar-solo/"
    }
-  ]
+  ],
+  "track": {
+   "en": "2 investments as of December 2026, all in the last 18 months. Portfolio includes Agrotoken and Makasí.",
+   "es": "2 inversiones a diciembre de 2026, todas en los últimos 18 meses. Su portafolio incluye Agrotoken y Makasí.",
+   "src": "https://www.descubre.vc/vox-capital"
+  }
  },
  {
   "name": "WE Impact",
@@ -1560,7 +1659,12 @@
     "es": "Invirtió R$100K (septiembre de 2026)",
     "src": "https://startups.com.br/negocios/wow-aceleradora-chega-a-200-startups-investidas-e-traca-proximos-passos/"
    }
-  ]
+  ],
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Grana.ai.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Grana.ai.",
+   "src": "https://www.descubre.vc/wow-aceleradora"
+  }
  },
  {
   "name": "Chile Ventures",
@@ -1606,7 +1710,13 @@
     "es": "Participó en la Serie A de $14M en diciembre de 2025 como inversionista existente",
     "src": "https://www.bloomberglinea.com/negocios/startup-chilena-vambe-cerro-ronda-de-us14-millones-y-suma-a-ceo-de-rappi-a-su-junta-directiva/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2015. 24 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Fintual and Xepelin.",
+   "es": "Año de fundación: 2015. 24 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Fintual y Xepelin.",
+   "src": "https://www.descubre.vc/chile-ventures",
+   "founded": "2015"
+  }
  },
  {
   "name": "Fen Ventures",
@@ -1664,7 +1774,13 @@
     "es": "Colideró la ronda pre-seed de $1.2M en abril de 2024",
     "src": "https://www.contxto.com/en/artificial-intelligence/dapta-secures-1-2m-to-provide-no-code-ai-and-api-integration-solutions-for-smbs/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2012. 48 investments as of December 2026, 6 of them in the last 18 months. Portfolio includes Fintual and GetOnBoard.",
+   "es": "Año de fundación: 2012. 48 inversiones a diciembre de 2026, 6 en los últimos 18 meses. Su portafolio incluye Fintual y GetOnBoard.",
+   "src": "https://www.descubre.vc/fen-ventures",
+   "founded": "2012"
+  }
  },
  {
   "name": "Option Venture Studio",
@@ -1741,7 +1857,13 @@
     "es": "Participó en la primera ronda de $300K en octubre de 2025",
     "src": "https://www.descubre.vc/en/news/chilean-legaltech-magnar-ai-closes-first-300-000-round-2025-10-14"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2020. 37 investments as of December 2026, 7 of them in the last 18 months. Portfolio includes Examedi and Toku.",
+   "es": "Año de fundación: 2020. 37 inversiones a diciembre de 2026, 7 en los últimos 18 meses. Su portafolio incluye Examedi y Toku.",
+   "src": "https://www.descubre.vc/platanus-ventures",
+   "founded": "2020"
+  }
  },
  {
   "name": "Start-Up Chile",
@@ -1830,7 +1952,12 @@
     "es": "Lideró la ronda de $7.4M entre capital y deuda en octubre de 2024",
     "src": "https://www.portafolio.co/negocios/industrias/agricapital-recibe-us-7-4-millones-en-ronda-liderada-por-alive-ventures-616439"
    }
-  ]
+  ],
+  "track": {
+   "en": "14 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Crehana and FinMaq.",
+   "es": "14 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Crehana y FinMaq.",
+   "src": "https://www.descubre.vc/alive-ventures"
+  }
  },
  {
   "name": "Boostart",
@@ -1886,7 +2013,13 @@
     "es": "Lideró la ronda seed de $2M en octubre de 2026",
     "src": "https://latamlist.com/argentine-startup-uin-raises-2m-seed-round/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2015. 9 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Platzi and Merqueo.",
+   "es": "Año de fundación: 2015. 9 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Platzi y Merqueo.",
+   "src": "https://www.descubre.vc/ewa-capital",
+   "founded": "2015"
+  }
  },
  {
   "name": "H20 Capital",
@@ -1970,7 +2103,12 @@
     "es": "Aparece en su portafolio",
     "src": "https://www.inqlab.co/"
    }
-  ]
+  ],
+  "track": {
+   "en": "14 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Bold and Laika.",
+   "es": "14 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Bold y Laika.",
+   "src": "https://www.descubre.vc/inqlab"
+  }
  },
  {
   "name": "Latin Leap",
@@ -2008,7 +2146,13 @@
     "es": "Colideró la ronda pre-seed de $1.2M en abril de 2024",
     "src": "https://www.contxto.com/en/artificial-intelligence/dapta-secures-1-2m-to-provide-no-code-ai-and-api-integration-solutions-for-smbs/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2019. 25 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Talently and Dapta.",
+   "es": "Año de fundación: 2019. 25 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Talently y Dapta.",
+   "src": "https://www.descubre.vc/latin-leap",
+   "founded": "2019"
+  }
  },
  {
   "name": "María Camila Gómez",
@@ -2060,7 +2204,13 @@
     "es": "Participó en la ronda seed de $13M",
     "src": "https://latamlist.com/monato-raises-13m-to-expand-services/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2011. 6 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Elenas and Pacto.",
+   "es": "Año de fundación: 2011. 6 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Elenas y Pacto.",
+   "src": "https://www.descubre.vc/polymath-ventures",
+   "founded": "2011"
+  }
  },
  {
   "name": "Rockstart",
@@ -2257,7 +2407,13 @@
     "es": "Participó en la ronda pre-seed de $800K",
     "src": "https://latamlist.com/avify-secures-800k-in-a-pre-seed-round/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2015. 27 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Avify and Snap Compliance.",
+   "es": "Año de fundación: 2015. 27 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Avify y Snap Compliance.",
+   "src": "https://www.descubre.vc/caricaco",
+   "founded": "2015"
+  }
  },
  {
   "name": "IMPAQTO Capital",
@@ -2317,7 +2473,13 @@
     "es": "Anunció una inversión; monto no revelado",
     "src": "https://www.impaqtocapital.com/news"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2014. 12 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes tuGerente and Monnet Payments.",
+   "es": "Año de fundación: 2014. 12 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye tuGerente y Monnet Payments.",
+   "src": "https://www.descubre.vc/impaqto-capital",
+   "founded": "2014"
+  }
  },
  {
   "name": "Invariantes Fund",
@@ -2450,7 +2612,13 @@
     "es": "Lideró la ronda pre-seed de $800K",
     "src": "https://delfino.cr/2023/12/avify-cierra-ronda-de-inversion-y-consigue-fondos-por-hasta-800-mil"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2011. 185 investments as of December 2026, 11 of them in the last 18 months. Portfolio includes Jüsto and Platzi.",
+   "es": "Año de fundación: 2011. 185 inversiones a diciembre de 2026, 11 en los últimos 18 meses. Su portafolio incluye Jüsto y Platzi.",
+   "src": "https://www.descubre.vc/500-latam",
+   "founded": "2011"
+  }
  },
  {
   "name": "AC Ventures (Arca Continental)",
@@ -2522,7 +2690,13 @@
     "es": "Otorgó $3.1M en financiamiento",
     "src": "https://latamlist.com/atria-secures-3m-to-offer-pre-owned-car-credit-lines-to-mexicans/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2020. 15 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Graviti and Koltin.",
+   "es": "Año de fundación: 2020. 15 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Graviti y Koltin.",
+   "src": "https://www.descubre.vc/addem-capital",
+   "founded": "2020"
+  }
  },
  {
   "name": "Adriel Araujo",
@@ -2586,7 +2760,12 @@
     "es": "Participó en la ronda pre-seed de $800K",
     "src": "https://latamlist.com/avify-secures-800k-in-a-pre-seed-round/"
    }
-  ]
+  ],
+  "track": {
+   "en": "30 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Mujer Financiera and Yana.",
+   "es": "30 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Mujer Financiera y Yana.",
+   "src": "https://www.descubre.vc/amplifica-capital"
+  }
  },
  {
   "name": "Angel Ventures",
@@ -2627,7 +2806,13 @@
     "es": "Participó en la ronda seed de $2.6M (mayo de 2025)",
     "src": "https://www.prnewswire.com/news-releases/blooms-lands-seed-funding-led-by-sp-ventures-to-revolutionize-trade-finance-for-the-produce-food-supply-to-the-us-302459954.html"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2008. 68 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Clip and Algramo.",
+   "es": "Año de fundación: 2008. 68 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Clip y Algramo.",
+   "src": "https://www.descubre.vc/angel-ventures",
+   "founded": "2008"
+  }
  },
  {
   "name": "Angel Ventures – venture builder",
@@ -2727,7 +2912,13 @@
     "es": "Invirtió; ronda no especificada",
     "src": "https://www.df.cl/df-lab/innovacion-y-startups/fondo-mexicano-de-capital-de-riesgo-para-startups-alista-su-cuarta"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2015. 37 investments as of December 2026, 6 of them in the last 18 months. Portfolio includes Clip and Algramo.",
+   "es": "Año de fundación: 2015. 37 inversiones a diciembre de 2026, 6 en los últimos 18 meses. Su portafolio incluye Clip y Algramo.",
+   "src": "https://www.descubre.vc/dalus-capital",
+   "founded": "2015"
+  }
  },
  {
   "name": "G2 Momentum Capital",
@@ -2760,7 +2951,13 @@
     "es": "Participó en la ronda de $3.2M",
     "src": "https://www.contxto.com/en/news/mexicos-mutuus-gets-3-2-million-to-grow-its-digital-health-membership/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2011. 8 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Baubap and Albo.",
+   "es": "Año de fundación: 2011. 8 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Baubap y Albo.",
+   "src": "https://www.descubre.vc/g2-momentum-capital",
+   "founded": "2011"
+  }
  },
  {
   "name": "Hi Ventures",
@@ -2825,7 +3022,13 @@
     "es": "Lideró la ronda seed de $2M (junio de 2025)",
     "src": "https://www.bloomberglinea.com/latinoamerica/argentina/startup-argentina-de-inteligencia-artificial-levanta-us2m-en-ronda-liderada-por-fondo-mexicano/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2012. 41 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Fintual and Clau.",
+   "es": "Año de fundación: 2012. 41 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Fintual y Clau.",
+   "src": "https://www.descubre.vc/hi-ventures",
+   "founded": "2012"
+  }
  },
  {
   "name": "Impact Ventures PSM",
@@ -2869,7 +3072,13 @@
     "es": "Inversionista ancla en su primera ronda seed (junio de 2025)",
     "src": "https://www.fundssociety.com/es/noticias/alternativos/el-fondo-impact-ventures-psm-seed-entra-en-la-ronda-semilla-de-la-mexicana-preventix/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2022. 22 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Xepelin and Minu.",
+   "es": "Año de fundación: 2022. 22 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Xepelin y Minu.",
+   "src": "https://www.descubre.vc/impact-ventures-psm",
+   "founded": "2022"
+  }
  },
  {
   "name": "Karla Berman",
@@ -2963,7 +3172,13 @@
     "es": "Participó en la ronda de $3.85M",
     "src": "https://latamlist.com/vambe-raises-3-85m-in-a-round-led-by-monashees/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2014. 90 investments as of December 2026, 5 of them in the last 18 months. Portfolio includes Jüsto and Kavak.",
+   "es": "Año de fundación: 2014. 90 inversiones a diciembre de 2026, 5 en los últimos 18 meses. Su portafolio incluye Jüsto y Kavak.",
+   "src": "https://www.descubre.vc/nazca",
+   "founded": "2014"
+  }
  },
  {
   "name": "Orchestra HER",
@@ -3183,7 +3398,13 @@
     "es": "Participó en la ronda seed de $2.5M",
     "src": "https://latamlist.com/biotech-xeptiva-raises-2-5m-to-develop-veterinary-vaccines/"
    }
-  ]
+  ],
+  "track": {
+   "en": "Founded in 2021. 13 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Kilimo and Moova.",
+   "es": "Año de fundación: 2021. 13 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Kilimo y Moova.",
+   "src": "https://www.descubre.vc/ithink-vc",
+   "founded": "2021"
+  }
  },
  {
   "name": "Ataria Ventures",
@@ -3234,5 +3455,918 @@
     "src": "https://www.descubre.vc/noticia/lara-ai-levant-us-1-1m-en-su-ronda-semilla-2022-10-24"
    }
   ]
+ },
+ {
+  "name": "Kaszek",
+  "website": "https://www.kaszek.com/",
+  "region": {
+   "en": "Latin America, with offices in Buenos Aires, Mexico City, Montevideo and São Paulo",
+   "es": "Latinoamérica, con oficinas en Buenos Aires, Ciudad de México, Montevideo y São Paulo",
+   "src": "https://www.kaszek.com/"
+  },
+  "track": {
+   "en": "Founded in 2011. 119 investments as of December 2026, 27 of them in the last 18 months. Portfolio includes Nubank and NotCo.",
+   "es": "Año de fundación: 2011. 119 inversiones a diciembre de 2026, 27 en los últimos 18 meses. Su portafolio incluye Nubank y NotCo.",
+   "src": "https://www.descubre.vc/kaszek-ventures",
+   "founded": "2011"
+  }
+ },
+ {
+  "name": "Alaya Capital",
+  "track": {
+   "en": "Founded in 2010. 38 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Betterfly and Lemon Cash.",
+   "es": "Año de fundación: 2010. 38 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Betterfly y Lemon Cash.",
+   "src": "https://www.descubre.vc/alaya-capital",
+   "founded": "2010"
+  }
+ },
+ {
+  "name": "IGNIA",
+  "track": {
+   "en": "Founded in 2007. 48 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Konfio and Tiendanube.",
+   "es": "Año de fundación: 2007. 48 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Konfio y Tiendanube.",
+   "src": "https://www.descubre.vc/ignia",
+   "founded": "2007"
+  }
+ },
+ {
+  "name": "Kayyak Ventures",
+  "region": {
+   "en": "Latin America, and Latin founders in other places like the US or Europe",
+   "es": "Latinoamérica, y founders latinos en otros lugares como EE. UU. o Europa",
+   "src": "https://www.kayyakventures.com/"
+  },
+  "track": {
+   "en": "27 investments as of December 2026, 6 of them in the last 18 months. Portfolio includes Xepelin and Foodology.",
+   "es": "27 inversiones a diciembre de 2026, 6 en los últimos 18 meses. Su portafolio incluye Xepelin y Foodology.",
+   "src": "https://www.descubre.vc/kayyak-ventures"
+  }
+ },
+ {
+  "name": "NXTP Ventures",
+  "track": {
+   "en": "Founded in 2010. 68 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Pomelo and Betterfly.",
+   "es": "Año de fundación: 2010. 68 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Pomelo y Betterfly.",
+   "src": "https://www.descubre.vc/nxtp",
+   "founded": "2010"
+  }
+ },
+ {
+  "name": "Cometa",
+  "track": {
+   "en": "Founded in 2012. 38 investments as of December 2026, 6 of them in the last 18 months. Portfolio includes Bitso and Conekta.",
+   "es": "Año de fundación: 2012. 38 inversiones a diciembre de 2026, 6 en los últimos 18 meses. Su portafolio incluye Bitso y Conekta.",
+   "src": "https://www.descubre.vc/cometa",
+   "founded": "2012"
+  }
+ },
+ {
+  "name": "Wollef Ventures",
+  "track": {
+   "en": "Founded in 2013. 46 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Nubank and Konfio.",
+   "es": "Año de fundación: 2013. 46 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Nubank y Konfio.",
+   "src": "https://www.descubre.vc/wollef",
+   "founded": "2013"
+  }
+ },
+ {
+  "name": "GRIDX",
+  "track": {
+   "en": "84 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Aquit and Puna Bio.",
+   "es": "84 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Aquit y Puna Bio.",
+   "src": "https://www.descubre.vc/grid-x"
+  }
+ },
+ {
+  "name": "Krealo (Credicorp)",
+  "track": {
+   "en": "Founded in 2018. 16 investments as of December 2026, 7 of them in the last 18 months. Portfolio includes Finerio Connect and Tenpo.",
+   "es": "Año de fundación: 2018. 16 inversiones a diciembre de 2026, 7 en los últimos 18 meses. Su portafolio incluye Finerio Connect y Tenpo.",
+   "src": "https://www.descubre.vc/krealo",
+   "founded": "2018"
+  }
+ },
+ {
+  "name": "Innogen Capital",
+  "track": {
+   "en": "Founded in 2018. 16 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Yana and Foodology.",
+   "es": "Año de fundación: 2018. 16 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Yana y Foodology.",
+   "src": "https://www.descubre.vc/innogen-capital",
+   "founded": "2018"
+  }
+ },
+ {
+  "name": "Amador",
+  "track": {
+   "en": "39 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Platzi and Bold.",
+   "es": "39 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Platzi y Bold.",
+   "src": "https://www.descubre.vc/amador-holdings"
+  }
+ },
+ {
+  "name": "Magma Partners",
+  "track": {
+   "en": "Founded in 2014. 125 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Kushki and Truora.",
+   "es": "Año de fundación: 2014. 125 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Kushki y Truora.",
+   "src": "https://www.descubre.vc/magma-partners",
+   "founded": "2014"
+  }
+ },
+ {
+  "name": "Magical",
+  "region": {
+   "en": "Latin America, from Santiago de Chile",
+   "es": "Latinoamérica, desde Santiago de Chile",
+   "src": "https://magicalstartups.com/"
+  },
+  "track": {
+   "en": "Founded in 2013. 36 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes SimpliRoute and Instacrops.",
+   "es": "Año de fundación: 2013. 36 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye SimpliRoute y Instacrops.",
+   "src": "https://www.descubre.vc/magical",
+   "founded": "2013"
+  }
+ },
+ {
+  "name": "Nido Ventures",
+  "track": {
+   "en": "24 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Cheaf and Yuno.",
+   "es": "24 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Cheaf y Yuno.",
+   "src": "https://www.descubre.vc/nido-ventures"
+  }
+ },
+ {
+  "name": "Brazil Venture Capital",
+  "track": {
+   "en": "Founded in 2014. 39 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Mono and Lara.",
+   "es": "Año de fundación: 2014. 39 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Mono y Lara.",
+   "src": "https://www.descubre.vc/brazil-venturesvc",
+   "founded": "2014"
+  }
+ },
+ {
+  "name": "DILA Capital",
+  "track": {
+   "en": "Founded in 2010. 19 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Kushki and Crehana.",
+   "es": "Año de fundación: 2010. 19 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Kushki y Crehana.",
+   "src": "https://www.descubre.vc/dila-capital",
+   "founded": "2010"
+  }
+ },
+ {
+  "name": "Semilla Ventures",
+  "track": {
+   "en": "26 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Nufi and Llamada Pro.",
+   "es": "26 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Nufi y Llamada Pro.",
+   "src": "https://www.descubre.vc/semilla"
+  }
+ },
+ {
+  "name": "99 Startups",
+  "track": {
+   "en": "Founded in 2016. 80 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Fintual and Baubap.",
+   "es": "Año de fundación: 2016. 80 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Fintual y Baubap.",
+   "src": "https://www.descubre.vc/99-startups",
+   "founded": "2016"
+  }
+ },
+ {
+  "name": "Redwood Ventures",
+  "track": {
+   "en": "11 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Minu and Syscap.",
+   "es": "11 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Minu y Syscap.",
+   "src": "https://www.descubre.vc/redwood-ventures"
+  }
+ },
+ {
+  "name": "Impacta VC",
+  "track": {
+   "en": "Founded in 2021. 16 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Betterfly and CORFO.",
+   "es": "Año de fundación: 2021. 16 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Betterfly y CORFO.",
+   "src": "https://www.descubre.vc/impacta-vc",
+   "founded": "2021"
+  }
+ },
+ {
+  "name": "Angelhub Ventures",
+  "track": {
+   "en": "14 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Nowports and Leadsales.",
+   "es": "14 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Nowports y Leadsales.",
+   "src": "https://www.descubre.vc/angelhub-ventures"
+  }
+ },
+ {
+  "name": "BuenTrip Ventures",
+  "track": {
+   "en": "Founded in 2019. 39 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Taxo and Altscore.",
+   "es": "Año de fundación: 2019. 39 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Taxo y Altscore.",
+   "src": "https://www.descubre.vc/buentrip-ventures",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "17Sigma",
+  "track": {
+   "en": "15 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Buk and Jeeves.",
+   "es": "15 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Buk y Jeeves.",
+   "src": "https://www.descubre.vc/17-sigma"
+  }
+ },
+ {
+  "name": "Tantauco Ventures",
+  "track": {
+   "en": "Founded in 2022. 29 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Foodology and Wareclouds.",
+   "es": "Año de fundación: 2022. 29 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Foodology y Wareclouds.",
+   "src": "https://www.descubre.vc/tantauco-ventures",
+   "founded": "2022"
+  }
+ },
+ {
+  "name": "Salkantay Ventures",
+  "track": {
+   "en": "Founded in 2012. 22 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Kilimo and Talently.",
+   "es": "Año de fundación: 2012. 22 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Kilimo y Talently.",
+   "src": "https://www.descubre.vc/salkantay-ventures",
+   "founded": "2012"
+  }
+ },
+ {
+  "name": "ChileGlobal Ventures",
+  "track": {
+   "en": "Founded in 2008. 65 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes SimpliRoute and Rocketfy.",
+   "es": "Año de fundación: 2008. 65 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye SimpliRoute y Rocketfy.",
+   "src": "https://www.descubre.vc/chileglobal-ventures",
+   "founded": "2008"
+  }
+ },
+ {
+  "name": "Carao Ventures",
+  "track": {
+   "en": "Founded in 2012. 40 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes ClicOh and WeKall.",
+   "es": "Año de fundación: 2012. 40 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye ClicOh y WeKall.",
+   "src": "https://www.descubre.vc/carao-ventures",
+   "founded": "2012"
+  }
+ },
+ {
+  "name": "Invexor",
+  "track": {
+   "en": "Founded in 2015. 25 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Poliglota and Yourney.",
+   "es": "Año de fundación: 2015. 25 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Poliglota y Yourney.",
+   "src": "https://www.descubre.vc/invexor-venture-partners",
+   "founded": "2015"
+  }
+ },
+ {
+  "name": "Kamay Ventures",
+  "track": {
+   "en": "Founded in 2019. 13 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Kilimo and Ruedata.",
+   "es": "Año de fundación: 2019. 13 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Kilimo y Ruedata.",
+   "src": "https://www.descubre.vc/kamay-ventures",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Innventure",
+  "track": {
+   "en": "Founded in 2022. 6 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes TraceStory and Sylvarum.",
+   "es": "Año de fundación: 2022. 6 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye TraceStory y Sylvarum.",
+   "src": "https://www.descubre.vc/innventure",
+   "founded": "2022"
+  }
+ },
+ {
+  "name": "Honey Island Capital",
+  "track": {
+   "en": "Founded in 2015. 27 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Toku and Vaas.",
+   "es": "Año de fundación: 2015. 27 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Toku y Vaas.",
+   "src": "https://www.descubre.vc/honey-island",
+   "founded": "2015"
+  }
+ },
+ {
+  "name": "Proeza Ventures",
+  "track": {
+   "en": "Founded in 2019. 17 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Solvento and AUTOLAB.",
+   "es": "Año de fundación: 2019. 17 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Solvento y AUTOLAB.",
+   "src": "https://www.descubre.vc/proeza-ventures",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Abseed Ventures",
+  "track": {
+   "en": "5 investments as of December 2026, 4 of them in the last 18 months. Portfolio includes Vaas and Clinia.",
+   "es": "5 inversiones a diciembre de 2026, 4 en los últimos 18 meses. Su portafolio incluye Vaas y Clinia.",
+   "src": "https://www.descubre.vc/abseed"
+  }
+ },
+ {
+  "name": "Imagine Ventures",
+  "track": {
+   "en": "Founded in 2022. 15 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Yana and WeKall.",
+   "es": "Año de fundación: 2022. 15 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Yana y WeKall.",
+   "src": "https://www.descubre.vc/imagine-ventures",
+   "founded": "2022"
+  }
+ },
+ {
+  "name": "Weboost",
+  "track": {
+   "en": "Founded in 2021. 16 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes ClicOh and Wheel The World.",
+   "es": "Año de fundación: 2021. 16 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye ClicOh y Wheel The World.",
+   "src": "https://www.descubre.vc/weboost",
+   "founded": "2021"
+  }
+ },
+ {
+  "name": "Taram Capital",
+  "track": {
+   "en": "Founded in 2019. 16 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes SimpliRoute and Celes.",
+   "es": "Año de fundación: 2019. 16 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye SimpliRoute y Celes.",
+   "src": "https://www.descubre.vc/taram-capital",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Amarena",
+  "track": {
+   "en": "Founded in 2018. 21 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Betterfly and Xepelin.",
+   "es": "Año de fundación: 2018. 21 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Betterfly y Xepelin.",
+   "src": "https://www.descubre.vc/amarena",
+   "founded": "2018"
+  }
+ },
+ {
+  "name": "Zentynel",
+  "track": {
+   "en": "15 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Microterra and Biomakers.",
+   "es": "15 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Microterra y Biomakers.",
+   "src": "https://www.descubre.vc/zentynel"
+  }
+ },
+ {
+  "name": "Patria Investments",
+  "track": {
+   "en": "4 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Duppla and Kanastra.",
+   "es": "4 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Duppla y Kanastra.",
+   "src": "https://www.descubre.vc/patria-investments-ltd"
+  }
+ },
+ {
+  "name": "Seaya Cathay Latam",
+  "track": {
+   "en": "7 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Xepelin and Henry.",
+   "es": "7 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Xepelin y Henry.",
+   "src": "https://www.descubre.vc/seaya-cathay-latam"
+  }
+ },
+ {
+  "name": "Vertical Partners",
+  "track": {
+   "en": "Founded in 2020. 43 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Unergy and Velocity-X.",
+   "es": "Año de fundación: 2020. 43 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Unergy y Velocity-X.",
+   "src": "https://www.descubre.vc/vertical-partners",
+   "founded": "2020"
+  }
+ },
+ {
+  "name": "Volpe Capital",
+  "track": {
+   "en": "4 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Welbe Care and Palomma.",
+   "es": "4 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Welbe Care y Palomma.",
+   "src": "https://www.descubre.vc/volpe-capital"
+  }
+ },
+ {
+  "name": "Boost VC",
+  "track": {
+   "en": "216 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Ripio and Abra.",
+   "es": "216 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Ripio y Abra.",
+   "src": "https://www.descubre.vc/boost-vc"
+  }
+ },
+ {
+  "name": "30N Ventures",
+  "track": {
+   "en": "Founded in 2023. 7 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Foodology and Celes.",
+   "es": "Año de fundación: 2023. 7 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Foodology y Celes.",
+   "src": "https://www.descubre.vc/30n-ventures",
+   "founded": "2023"
+  }
+ },
+ {
+  "name": "Simma Capital",
+  "track": {
+   "en": "Founded in 2019. 5 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Melonn and Kravata.",
+   "es": "Año de fundación: 2019. 5 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Melonn y Kravata.",
+   "src": "https://www.descubre.vc/simma-capital",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Kalei Ventures",
+  "region": {
+   "en": "Portfolio companies in Argentina, Mexico, Colombia, Chile, Brazil, Uruguay and the United States, from Buenos Aires",
+   "es": "Empresas en su portafolio en Argentina, México, Colombia, Chile, Brasil, Uruguay y Estados Unidos, desde Buenos Aires",
+   "src": "https://www.kaleiventures.com/"
+  },
+  "track": {
+   "en": "12 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Belo and Nilus.",
+   "es": "12 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Belo y Nilus.",
+   "src": "https://www.descubre.vc/kalei-ventures"
+  }
+ },
+ {
+  "name": "Atlantico",
+  "track": {
+   "en": "4 investments as of December 2026, 3 of them in the last 18 months. Portfolio includes Cobre and Vambe.",
+   "es": "4 inversiones a diciembre de 2026, 3 en los últimos 18 meses. Su portafolio incluye Cobre y Vambe.",
+   "src": "https://www.descubre.vc/atlantico-partners"
+  }
+ },
+ {
+  "name": "Kuiper",
+  "track": {
+   "en": "Founded in 2022. 8 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Dapta and Macondo.",
+   "es": "Año de fundación: 2022. 8 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Dapta y Macondo.",
+   "src": "https://www.descubre.vc/kuiper",
+   "founded": "2022"
+  }
+ },
+ {
+  "name": "New Ventures Capital",
+  "region": {
+   "en": "Has invested in 9 countries: Mexico, Guatemala, Belize, Honduras, Colombia, Ecuador, Argentina, Brazil and the US, with an office in Bogotá",
+   "es": "Ha invertido en 9 países: México, Guatemala, Belice, Honduras, Colombia, Ecuador, Argentina, Brasil y EE. UU., con oficina en Bogotá",
+   "src": "https://nvcapital.vc/"
+  },
+  "track": {
+   "en": "Founded in 2004. 5 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Plenna and Tpaga.",
+   "es": "Año de fundación: 2004. 5 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Plenna y Tpaga.",
+   "src": "https://www.descubre.vc/new-ventures",
+   "founded": "2004"
+  }
+ },
+ {
+  "name": "Aster Aceleradora",
+  "track": {
+   "en": "23 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Pignus and ObraLink.",
+   "es": "23 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Pignus y ObraLink.",
+   "src": "https://www.descubre.vc/aster-aceleradora"
+  }
+ },
+ {
+  "name": "Avalancha Ventures",
+  "track": {
+   "en": "27 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Talently and Arcus.",
+   "es": "27 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Talently y Arcus.",
+   "src": "https://www.descubre.vc/avalancha-ventures"
+  }
+ },
+ {
+  "name": "GLOCAL",
+  "track": {
+   "en": "Founded in 2015. 15 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Kilimo and Verqor.",
+   "es": "Año de fundación: 2015. 15 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Kilimo y Verqor.",
+   "src": "https://www.descubre.vc/glocal",
+   "founded": "2015"
+  }
+ },
+ {
+  "name": "The Ganesha Lab",
+  "track": {
+   "en": "32 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes ArcomedLab and Aquit.",
+   "es": "32 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye ArcomedLab y Aquit.",
+   "src": "https://www.descubre.vc/the-ganesha-lab"
+  }
+ },
+ {
+  "name": "First Check Ventures",
+  "track": {
+   "en": "Founded in 2020. 17 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Treinta and Plerk.",
+   "es": "Año de fundación: 2020. 17 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Treinta y Plerk.",
+   "src": "https://www.descubre.vc/first-check-ventures",
+   "founded": "2020"
+  }
+ },
+ {
+  "name": "Embarca",
+  "track": {
+   "en": "Founded in 2017. 10 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Egg Cooperation and Cárbula.",
+   "es": "Año de fundación: 2017. 10 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Egg Cooperation y Cárbula.",
+   "src": "https://www.descubre.vc/embarca",
+   "founded": "2017"
+  }
+ },
+ {
+  "name": "Vulcano",
+  "track": {
+   "en": "Founded in 2018. 19 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes PleIQ and Wheel The World.",
+   "es": "Año de fundación: 2018. 19 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye PleIQ y Wheel The World.",
+   "src": "https://www.descubre.vc/vulcano",
+   "founded": "2018"
+  }
+ },
+ {
+  "name": "Cencosud Ventures",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Vopero.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Vopero.",
+   "src": "https://www.descubre.vc/cencosud-ventures"
+  }
+ },
+ {
+  "name": "Cracks Fund",
+  "track": {
+   "en": "Founded in 2022. 4 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Pulpo and Spakio.",
+   "es": "Año de fundación: 2022. 4 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Pulpo y Spakio.",
+   "src": "https://www.descubre.vc/cracks-fund",
+   "founded": "2022"
+  }
+ },
+ {
+  "name": "The Yield Lab LATAM",
+  "region": {
+   "en": "Latin America, with offices in Argentina, Brazil, Mexico and Chile",
+   "es": "Latinoamérica, con oficinas en Argentina, Brasil, México y Chile",
+   "src": "https://theyieldlablatam.com/"
+  },
+  "track": {
+   "en": "8 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Kilimo and Kigüi.",
+   "es": "8 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Kilimo y Kigüi.",
+   "src": "https://www.descubre.vc/the-yield-lab-latam"
+  }
+ },
+ {
+  "name": "CAF",
+  "track": {
+   "en": "Founded in 1968. 7 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Cívica Digital and Nuqlea.",
+   "es": "Año de fundación: 1968. 7 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Cívica Digital y Nuqlea.",
+   "src": "https://www.descubre.vc/caf",
+   "founded": "1968"
+  }
+ },
+ {
+  "name": "Morro Ventures",
+  "track": {
+   "en": "4 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Wift and Toteat.",
+   "es": "4 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Wift y Toteat.",
+   "src": "https://www.descubre.vc/morro-ventures"
+  }
+ },
+ {
+  "name": "ADN.vc",
+  "track": {
+   "en": "8 investments as of December 2026. Portfolio includes Konvex and Nufi.",
+   "es": "8 inversiones a diciembre de 2026. Su portafolio incluye Konvex y Nufi.",
+   "src": "https://www.descubre.vc/adn-vc"
+  }
+ },
+ {
+  "name": "Karman Ventures",
+  "track": {
+   "en": "6 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Palenca and JOKR.",
+   "es": "6 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Palenca y JOKR.",
+   "src": "https://www.descubre.vc/moving-capital"
+  }
+ },
+ {
+  "name": "Wayra Hispam (Telefónica)",
+  "track": {
+   "en": "Founded in 2011. 10 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes WherEX and Moova.",
+   "es": "Año de fundación: 2011. 10 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye WherEX y Moova.",
+   "src": "https://www.descubre.vc/wayra-hispam",
+   "founded": "2011"
+  }
+ },
+ {
+  "name": "Blustone Capital",
+  "track": {
+   "en": "Founded in 2020. 3 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Cubbo and Lerian.",
+   "es": "Año de fundación: 2020. 3 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Cubbo y Lerian.",
+   "src": "https://www.descubre.vc/blustone-capital",
+   "founded": "2020"
+  }
+ },
+ {
+  "name": "Natan Ventures",
+  "track": {
+   "en": "5 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Rentennials and MeCubro.",
+   "es": "5 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Rentennials y MeCubro.",
+   "src": "https://www.descubre.vc/natan-ventures"
+  }
+ },
+ {
+  "name": "Manutara Ventures",
+  "track": {
+   "en": "10 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Xepelin and Rocketbot.",
+   "es": "10 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Xepelin y Rocketbot.",
+   "src": "https://www.descubre.vc/manutara-ventures"
+  }
+ },
+ {
+  "name": "Polígono Capital",
+  "track": {
+   "en": "3 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes YoTePresto and Zenfi.",
+   "es": "3 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye YoTePresto y Zenfi.",
+   "src": "https://www.descubre.vc/pol%C3%ADgono-capital"
+  }
+ },
+ {
+  "name": "Alexia Ventures",
+  "track": {
+   "en": "Founded in 2019. 4 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes N5 and CUB.",
+   "es": "Año de fundación: 2019. 4 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye N5 y CUB.",
+   "src": "https://www.descubre.vc/alexia-ventures",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "SRM Ventures",
+  "track": {
+   "en": "12 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Oxpay and Noodle.",
+   "es": "12 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Oxpay y Noodle.",
+   "src": "https://www.descubre.vc/srm-ventures"
+  }
+ },
+ {
+  "name": "Carozzi",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Neocrop Technologies.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Neocrop Technologies.",
+   "src": "https://www.descubre.vc/carozzi"
+  }
+ },
+ {
+  "name": "Lotux VC",
+  "track": {
+   "en": "Founded in 2019.",
+   "es": "Año de fundación: 2019.",
+   "src": "https://www.descubre.vc/lotux-vc",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Addventure Club",
+  "track": {
+   "en": "Founded in 2020. 1 investment as of December 2026, made in the last 18 months.",
+   "es": "Año de fundación: 2020. 1 inversión a diciembre de 2026, hecha en los últimos 18 meses.",
+   "src": "https://www.descubre.vc/addventure-club",
+   "founded": "2020"
+  }
+ },
+ {
+  "name": "Alina VC",
+  "track": {
+   "en": "Founded in 2023. 4 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Lara and Maslow.",
+   "es": "Año de fundación: 2023. 4 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Lara y Maslow.",
+   "src": "https://www.descubre.vc/alinavc",
+   "founded": "2023"
+  }
+ },
+ {
+  "name": "Sancor Seguros Ventures",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Gangkhar.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Gangkhar.",
+   "src": "https://www.descubre.vc/sancor-ventures"
+  }
+ },
+ {
+  "name": "Bancoldex SA",
+  "track": {
+   "en": "Founded in 1992. 2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Tu Habi and Sempli.",
+   "es": "Año de fundación: 1992. 2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Tu Habi y Sempli.",
+   "src": "https://www.descubre.vc/bancoldex",
+   "founded": "1992"
+  }
+ },
+ {
+  "name": "Grupo Inder",
+  "track": {
+   "en": "2 investments as of December 2026, all in the last 18 months. Portfolio includes Enerlink and Neocrop Technologies.",
+   "es": "2 inversiones a diciembre de 2026, todas en los últimos 18 meses. Su portafolio incluye Enerlink y Neocrop Technologies.",
+   "src": "https://www.descubre.vc/grupo-inder"
+  }
+ },
+ {
+  "name": "Südlich Capital",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Ainwater.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Ainwater.",
+   "src": "https://www.descubre.vc/sdlich-capital"
+  }
+ },
+ {
+  "name": "CMPC",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Strong by Form.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Strong by Form.",
+   "src": "https://www.descubre.vc/cmpc"
+  }
+ },
+ {
+  "name": "The Board Perú",
+  "track": {
+   "en": "2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Leadsales and metaBIX Biotech.",
+   "es": "2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Leadsales y metaBIX Biotech.",
+   "src": "https://www.descubre.vc/the-board-peru"
+  }
+ },
+ {
+  "name": "Progreso-X",
+  "track": {
+   "en": "Founded in 2019. 1 investment as of December 2026, made in the last 18 months. Portfolio includes Uptime Analytics.",
+   "es": "Año de fundación: 2019. 1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Uptime Analytics.",
+   "src": "https://www.descubre.vc/progreso-x",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Sky High",
+  "track": {
+   "en": "Founded in 2020. 2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Biomakers and MamoTest.",
+   "es": "Año de fundación: 2020. 2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Biomakers y MamoTest.",
+   "src": "https://www.descubre.vc/sky-high",
+   "founded": "2020"
+  }
+ },
+ {
+  "name": "Dadneo",
+  "track": {
+   "en": "2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Wheel The World and RoomBeast.",
+   "es": "2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Wheel The World y RoomBeast.",
+   "src": "https://www.descubre.vc/dadneo"
+  }
+ },
+ {
+  "name": "Advent Morro",
+  "track": {
+   "en": "2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Skyone and Olé Life.",
+   "es": "2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Skyone y Olé Life.",
+   "src": "https://www.descubre.vc/advent-morro"
+  }
+ },
+ {
+  "name": "Qapu Ventures",
+  "track": {
+   "en": "Founded in 2021. 2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Avify.",
+   "es": "Año de fundación: 2021. 2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Avify.",
+   "src": "https://www.descubre.vc/qapu-ventures",
+   "founded": "2021"
+  }
+ },
+ {
+  "name": "Valetec Capital",
+  "track": {
+   "en": "Founded in 2010.",
+   "es": "Año de fundación: 2010.",
+   "src": "https://www.descubre.vc/valetec-capital",
+   "founded": "2010"
+  }
+ },
+ {
+  "name": "Reciprocal",
+  "track": {
+   "en": "Founded in 2023. 1 investment as of December 2026, made in the last 18 months. Portfolio includes Batera.",
+   "es": "Año de fundación: 2023. 1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Batera.",
+   "src": "https://www.descubre.vc/reciprocal",
+   "founded": "2023"
+  }
+ },
+ {
+  "name": "DGF",
+  "track": {
+   "en": "Founded in 2001. 3 investments as of December 2026, 2 of them in the last 18 months. Portfolio includes Tractian and Makasí.",
+   "es": "Año de fundación: 2001. 3 inversiones a diciembre de 2026, 2 en los últimos 18 meses. Su portafolio incluye Tractian y Makasí.",
+   "src": "https://www.descubre.vc/dgf-investimentos",
+   "founded": "2001"
+  }
+ },
+ {
+  "name": "Cloud9 Capital",
+  "track": {
+   "en": "1 investment as of December 2026. Portfolio includes Next Fit.",
+   "es": "1 inversión a diciembre de 2026. Su portafolio incluye Next Fit.",
+   "src": "https://www.descubre.vc/cloud9-capital"
+  }
+ },
+ {
+  "name": "DNA Capital",
+  "track": {
+   "en": "Founded in 2013. 1 investment as of December 2026. Portfolio includes Memed.",
+   "es": "Año de fundación: 2013. 1 inversión a diciembre de 2026. Su portafolio incluye Memed.",
+   "src": "https://www.descubre.vc/dna-capital",
+   "founded": "2013"
+  }
+ },
+ {
+  "name": "Nascent",
+  "track": {
+   "en": "Founded in 2018. 2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Clara.",
+   "es": "Año de fundación: 2018. 2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Clara.",
+   "src": "https://www.descubre.vc/nascent",
+   "founded": "2018"
+  }
+ },
+ {
+  "name": "Copel Ventures",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Fu2re.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Fu2re.",
+   "src": "https://www.descubre.vc/copel-ventures"
+  }
+ },
+ {
+  "name": "Explorer Latam",
+  "track": {
+   "en": "Founded in 2023. 1 investment as of December 2026, made in the last 18 months. Portfolio includes Luca.",
+   "es": "Año de fundación: 2023. 1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Luca.",
+   "src": "https://www.descubre.vc/explorer-latam",
+   "founded": "2023"
+  }
+ },
+ {
+  "name": "BR Angels",
+  "track": {
+   "en": "Founded in 2019. 1 investment as of December 2026, made in the last 18 months. Portfolio includes Granto Seguros.",
+   "es": "Año de fundación: 2019. 1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Granto Seguros.",
+   "src": "https://www.descubre.vc/br-angels",
+   "founded": "2019"
+  }
+ },
+ {
+  "name": "Meet Capital",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses.",
+   "src": "https://www.descubre.vc/meet-capital"
+  }
+ },
+ {
+  "name": "Crescera Capital",
+  "track": {
+   "en": "2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes 77Sol and Suridata.",
+   "es": "2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye 77Sol y Suridata.",
+   "src": "https://www.descubre.vc/crescera-capital"
+  }
+ },
+ {
+  "name": "OurCrowd Latam Labs",
+  "track": {
+   "en": "Founded in 2024. 2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Yeda Health and Bookster.",
+   "es": "Año de fundación: 2024. 2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Yeda Health y Bookster.",
+   "src": "https://www.descubre.vc/ourcrowd-latam-labs",
+   "founded": "2024"
+  }
+ },
+ {
+  "name": "Itaú Ventures",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Nagro.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Nagro.",
+   "src": "https://www.descubre.vc/itau-ventures"
+  }
+ },
+ {
+  "name": "Cites",
+  "track": {
+   "en": "2 investments as of December 2026, 1 of them in the last 18 months. Portfolio includes Eolo Pharma and Neocrop Technologies.",
+   "es": "2 inversiones a diciembre de 2026, 1 en los últimos 18 meses. Su portafolio incluye Eolo Pharma y Neocrop Technologies.",
+   "src": "https://www.descubre.vc/cites"
+  }
+ },
+ {
+  "name": "MSW Capital",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Agent.Shop.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Agent.Shop.",
+   "src": "https://www.descubre.vc/msw-capital"
+  }
+ },
+ {
+  "name": "big_bets",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Brendi.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Brendi.",
+   "src": "https://www.descubre.vc/bigbets"
+  }
+ },
+ {
+  "name": "Astella",
+  "track": {
+   "en": "1 investment as of December 2026, made in the last 18 months. Portfolio includes Leapy.",
+   "es": "1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye Leapy.",
+   "src": "https://www.descubre.vc/astella"
+  }
+ },
+ {
+  "name": "Beel Credit",
+  "track": {
+   "en": "Founded in 2018. 1 investment as of December 2026, made in the last 18 months. Portfolio includes VEMO.",
+   "es": "Año de fundación: 2018. 1 inversión a diciembre de 2026, hecha en los últimos 18 meses. Su portafolio incluye VEMO.",
+   "src": "https://www.descubre.vc/beel-credit",
+   "founded": "2018"
+  }
  }
 ]

@@ -18,7 +18,7 @@
     live = {};
     D.forEach(p => {
       if ((activeCats.size && !activeCats.has(p.c)) || (stageSel && !(STAGE[p.n] || "").includes(stageSel)) || (leadOnly && !(TERMS[p.n] && TERMS[p.n].lead))) return;
-      live[p.k] = (live[p.k] || 0) + 1;
+      p.ks.forEach(k => { live[k] = (live[k] || 0) + 1; });  // a fund with several hubs counts in each
     });
   };
   const n = f => live[nm(f)] || 0;
