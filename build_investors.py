@@ -64,9 +64,17 @@ low = lambda t: " ".join(w if w.isupper() else w.lower() for w in t.split())  # 
 norm = lambda s: re.sub(r"[^a-z]", "", unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower())
 
 
+# job-title words: "Ana Pérez, Managing Partner" is one person with a title, not two people (2026-12-16)
+TITLE_W = {"partner", "partners", "director", "manager", "associate", "analyst", "principal", "officer", "ceo", "cfo", "coo", "cio", "cto", "founder", "co-founder", "cofounder",
+           "president", "head", "investor", "member", "lead", "vice", "chief", "managing", "general", "venture", "investment", "investments", "portfolio", "executive", "board",
+           "chair", "chairman", "specialist", "consultant", "professional", "advisor", "fellow", "senior", "deal", "operating", "operational", "founding", "committee", "program",
+           "programme", "scout", "scouting", "coordinator", "secretary", "treasurer", "relations", "strategy", "operations", "fund", "equity", "private", "credit", "vp", "md", "gp"}
+
+
 def is_name(n):
     w = n.split()
-    return 2 <= len(w) <= 7 and not re.search(r"[\d$&/():;]", n) and all(x[0].isupper() or x in PART for x in w)
+    return (2 <= len(w) <= 7 and not re.search(r"[\d$&/():;]", n) and all(x[0].isupper() or x in PART for x in w)
+            and not any(x.lower().strip(".,") in TITLE_W for x in w))
 
 
 def split_people(fund):
